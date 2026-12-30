@@ -1,0 +1,68 @@
+1280 1 10 that_huyen
+1280 7 16 bskt_child_mortal_02 13 14 undefined
+1280 13 22 bskt_y0_mortal_01 13 14 undefined
+1280 13 22 bskt_y0_mortal_02 13 15 undefined
+1280 13 22 bskt_y0_mortal_02 14 15 undefined
+1280 14 23 bskt_y0_mortal_03 14 15 undefined
+1280 14 23 bskt_y0_mortal_03 14 15 undefined
+1280 14 23 bskt_y0_mortal_04 14 16 undefined
+1280 14 23 bskt_y0_mortal_04 17 21 undefined
+1280 17 26 bskt_y4_port_01 17 21 undefined
+1280 17 26 bskt_y4_port_01 21 25 undefined
+1280 21 30 bskt_y4_port_02 21 25 undefined
+1280 21 30 bskt_y4_port_02 25 29 undefined
+1280 25 34 bskt_y4_port_03 25 29 undefined
+1280 25 34 bskt_y4_port_03 31 35 undefined
+1280 31 40 bskt_y17_craft_01 31 35 undefined
+1280 31 40 bskt_y17_craft_01 47 50 undefined
+1280 47 56 bskt_y17_craft_04 47 50 undefined
+1280 47 56 bskt_y17_craft_04 51 55 undefined
+1280 51 60 bskt_y17_craft_05 51 55 undefined
+1280 51 60 bskt_y17_craft_05 54 88 undefined
+1280 54 63 bskt_postdeath_entry 54 88 undefined
+1280 54 63 bskt_postdeath_descendant_ruin 54 88 undefined
+1280 54 63 bskt_postdeath_descendant_ruin 54 88 undefined
+1280 54 63 bskt_postdeath_descendant_ruin 55 88 undefined
+1280 55 64 bskt_postdeath_empty_room_ledger 55 88 undefined
+1280 55 64 bskt_postdeath_empty_room_ledger 56 88 undefined
+1280 56 65 bskt_end_01 56 88 undefined
+1280 56 65 end_bskt_quiet_ferry 56 9007199254740991 true
+PASS 1280 56 65 {
+  port: 'port_thriving_refuge_hamlet',
+  family: 'surname_restored_with_tax_burden',
+  legacy: 'remembered_quiet_mason_guardian'
+}
+390 1 10 that_huyen
+390 7 16 bskt_child_mortal_02 13 14 undefined
+390 13 22 bskt_y0_mortal_01 13 14 undefined
+390 13 22 bskt_y0_mortal_02 13 15 undefined
+390 13 22 bskt_y0_mortal_02 14 15 undefined
+390 14 23 bskt_y0_mortal_03 14 15 undefined
+390 14 23 bskt_y0_mortal_03 14 15 undefined
+390 14 23 bskt_y0_mortal_04 14 16 undefined
+390 14 23 bskt_y0_mortal_04 17 21 undefined
+390 17 26 bskt_y4_port_01 17 21 undefined
+390 17 26 bskt_y4_port_01 21 25 undefined
+390 21 30 bskt_y4_port_02 21 25 undefined
+390 21 30 bskt_y4_port_02 25 29 undefined
+390 25 34 bskt_y4_port_03 25 29 undefined
+390 25 34 bskt_y4_port_03 31 35 undefined
+390 31 40 bskt_y17_craft_01 31 35 undefined
+390 31 40 bskt_y17_craft_01 47 50 undefined
+390 47 56 bskt_y17_craft_04 47 50 undefined
+390 47 56 bskt_y17_craft_04 51 55 undefined
+390 51 60 bskt_y17_craft_05 51 55 undefined
+390 51 60 bskt_y17_craft_05 54 88 undefined
+390 54 63 bskt_postdeath_entry 54 88 undefined
+390 54 63 bskt_postdeath_descendant_ruin 54 88 undefined
+390 54 63 bskt_postdeath_descendant_ruin 54 88 undefined
+390 54 63 bskt_postdeath_descendant_ruin 55 88 undefined
+390 55 64 bskt_postdeath_empty_room_ledger 55 88 undefined
+390 55 64 bskt_postdeath_empty_room_ledger 56 88 undefined
+390 56 65 bskt_end_01 56 88 undefined
+390 56 65 end_bskt_slandered_silence 56 9007199254740991 true
+PASS 390 56 65 {
+  port: 'port_sealed_by_county',
+  family: 'anonymous_shelter_kept',
+  legacy: 'praised_false_hero'
+}

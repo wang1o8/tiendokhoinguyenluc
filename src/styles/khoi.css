@@ -1,0 +1,194 @@
+.tm-shell:has(.tm-title){max-width:none}
+.tm-title{background:linear-gradient(120deg,#081d20ee,#142f32aa 50%,#07191ce6),url('/assets/bg/dongfu.webp') center 38%/cover;align-items:center;justify-content:center;gap:2rem;min-height:100svh}
+.tm-title-art{flex:0 1 auto}
+.tm-title-art svg{max-height:32svh;animation:mist 7s ease-in-out infinite alternate}
+.tm-title-sub{font-size:1rem;letter-spacing:.5em;color:#c2e2ce}
+.tm-title-main{font-size:clamp(1.85rem,6vw,4rem);letter-spacing:.025em;text-align:center;line-height:1.3}
+.tm-title-eng{color:#ddd1b8;letter-spacing:.23em}
+.tm-title-actions{width:min(100%,410px)}
+.tm-title .tm-cta-btn{min-height:56px;background:#e8cf94;color:#1e2925;border:1px solid #ffe6af;box-shadow:inset 0 0 0 4px #dec28b,inset 0 0 0 5px #97753c}
+.tm-title-row button{background:#0b2225ca;min-height:88px}
+.lineage{margin:0 0 12px;border:1px solid #967c53;padding:14px;background:linear-gradient(115deg,#102729,#182124);color:#efe4c8;border-radius:8px;font-size:.94rem;line-height:1.5}
+.lineage h3{color:#edd098;margin:0}
+.lineage button,.tm-btn{min-height:44px}
+.lineage button[aria-pressed=true]{color:#162826;background:#e9ca88}
+.lineage-open{width:100%;text-align:left;background:none;border:0;font:600 1.06rem Georgia,serif;cursor:pointer}
+.tokens{display:flex;justify-content:center;flex-wrap:wrap;gap:6px}
+.tokens button{border-radius:50%;border:1px solid #cdaf71;color:#ffe2a4;min-width:46px;background:#27413c;cursor:pointer}
+.kiem_tu .tokens button{border-radius:2px;height:76px;background:#203446}
+.dan_phu_tu .tokens button{border-radius:45% 45% 10% 10%;background:#61371c}
+.ma_tu .tokens button{background:#712c35}
+.quy_tu .tokens button{background:#423155}
+.tokens button:disabled{opacity:.4}
+button:focus-visible{outline:3px solid #62c7b4;outline-offset:2px}
+.tm-bottom-nav{padding-bottom:max(6px,env(safe-area-inset-bottom))}
+@keyframes mist{to{transform:translateY(-6px)}}
+@media(min-width:850px){
+ .tm-title{flex-direction:row;gap:8vw}
+ .tm-title-art svg{max-height:45vh}
+ .tm-shell:has(.tm-hud){max-width:1060px;display:grid;grid-template-columns:310px minmax(0,1fr);grid-template-rows:1fr auto;align-items:start}
+ .tm-hud{position:sticky;top:0;padding:26px 16px;gap:20px}
+ .tm-body{padding:22px 22px 96px;min-width:0}
+ .tm-bottom-nav{max-width:1060px}
+ .tm-nav-item{min-height:56px}
+}
+@media(prefers-reduced-motion:reduce){.tm-shell *{animation:none!important;transition:none!important}}
+.tm-hud-top{flex-wrap:wrap}
+.tm-hud-name{flex-wrap:wrap}
+.tm-hud-name b{white-space:normal;overflow-wrap:anywhere}
+.tm-bar-row{grid-template-columns:72px 1fr 64px}
+.tm-title-art svg{mask-image:linear-gradient(#000 78%,transparent)}
+.tm-hud .realm-action{padding:10px;border-left:2px solid var(--tm-jade);background:#1b302e;font-size:.85rem;line-height:1.55}
+.realm-action button{margin-top:6px;width:100%;min-height:44px}
+.tm-shell:has(.tm-create){max-width:900px}
+.tm-shell:has(.tm-create) .tm-create{overflow:visible;gap:16px}
+.tm-create-foot,.catalog{position:sticky;z-index:3;background:#112329f7;padding:12px;box-shadow:0 6px 20px #0004}
+.tm-create-foot{bottom:0;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+.catalog{top:0;display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:12px;color:#d4e5cf;font-size:.9rem}
+.catalog>div{grid-column:1/-1;color:#f2d498}
+.tm-create .tm-pick-card{padding:16px;transition:background .15s,border-color .15s}
+.tm-create .tm-pick-card p{font-size:.94rem;line-height:1.5}
+.tm-create .tm-pick-card.sel{border-color:#d7be86;background:linear-gradient(100deg,#23443d,#1b2d2d);box-shadow:inset 4px 0 #d7be86}
+.tm-pick-card:focus-visible{outline:2px solid #8bd5be}
+.portrait{display:none}
+.ritual{position:relative;background:radial-gradient(circle at 90% 0,#344b48,transparent 50%),#101f25}
+.tm-paper .ritual p,.ritual small{color:#dee6d9;font-size:.95rem;line-height:1.6}
+.ritual button{padding:10px 12px;background:#23423e;border:1px solid #bcab7d;color:#ffe7b6;font:inherit;border-radius:7px;min-width:44px;margin:5px 4px 0 0;cursor:pointer}
+.ritual button:disabled{opacity:.42}
+.ritual button:enabled:hover,.tokens button:enabled:hover{background:#45695c}
+.ritual meter{width:70%;height:22px;vertical-align:middle}
+.steps,.wave{display:flex;align-items:center;justify-content:space-between;gap:4px;flex-wrap:wrap}
+.steps{margin:12px 0;color:#acbeb2;font-size:.82rem}
+.steps span{padding:6px 0;border-bottom:2px solid #547267}
+.steps [aria-current]{color:#f5d584;border-color:#f5d584}
+.practice-state{padding:14px;text-align:center;border:1px solid #91b6a446;color:#f2da95;margin-bottom:14px;font-size:1.08rem}
+.lineage:not(.kiem_tu) .tokens button{padding:10px;border-radius:8px}
+.lineage.phap_tu .tokens button,.lineage.quy_tu .tokens button{border-radius:50%;width:48px;height:48px}
+.lineage.quy_tu .practice-state{font-size:1.4rem;color:#dbbfff}
+.lineage.dan_phu_tu .practice-state{background:linear-gradient(45deg,#532b19,#2a2021)}
+.lineage.ma_tu .practice-state{color:#ffacaa}
+@media(min-width:850px){
+ .tm-shell:has(.tm-hud){max-width:1200px;grid-template-columns:340px minmax(0,1fr);background:linear-gradient(#0d1b21df,#0b171cee),url('/assets/bg/dongfu.webp') center/cover fixed}
+ .tm-bottom-nav{max-width:1200px}
+ .tm-hud{background:linear-gradient(165deg,#172e32ee,#101921fa);padding:18px;gap:16px;border-right:1px solid #c4ae7440}
+ .portrait{display:flex;align-items:center;gap:14px}
+ .portrait>div{display:grid;gap:6px;color:#b9d3c6;overflow-wrap:anywhere;min-width:0}
+ .portrait small{letter-spacing:.16em;font-size:.68rem}
+ .portrait strong{font-size:1.32rem;color:#f5dba8}
+ .portrait img{width:92px;height:104px;object-fit:contain;border:1px solid #a79056;border-radius:50% 50% 5px 5px;background:radial-gradient(#517870,#142027)}
+ .tm-hud-name{display:none}
+ .tm-hud-res{width:100%;justify-content:space-between}
+ .tm-body .tm-paper{padding:24px}
+ .tm-bar-row{font-size:.78rem;grid-template-columns:88px 1fr 82px}
+ .tm-menu-list:has([data-testid=btn-explore]){display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ .tm-menu-list:has([data-testid=btn-explore]) .tm-action-btn{min-height:84px}
+ .tm-create>div:has(>.tm-pick-card){display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .tm-create>div:has(>.tm-pick-card)>div:first-child{grid-column:1/-1}
+}
+@media(max-width:480px){.tm-body{padding:8px 8px 96px}.tm-paper .ritual{padding:11px}.wave{font-size:.85rem}.catalog{gap:5px;font-size:.78rem}.steps{font-size:.74rem}}
+@media(prefers-reduced-motion:no-preference){.practice-state,.ritual{animation:reveal .25s ease-out}@keyframes reveal{from{opacity:.3;transform:translateY(5px)}}}
+.recollection{border-top:1px solid #a4c4ad55;padding:18px 0;line-height:1.6}
+.recollection small{color:#d5b67b;letter-spacing:.16em}
+.recollection button{width:100%;text-align:left;margin-bottom:6px;white-space:normal}
+.realm-trigger{display:flex;justify-content:space-between;align-items:center;min-height:44px;background:#0e1d20;border:1px solid #38504a;color:#efd49e;font:inherit;padding:6px 12px;border-radius:6px;cursor:pointer}
+.realm-map{position:fixed;width:min(94vw,530px);max-height:85dvh;color:#eaecd6;background:linear-gradient(155deg,#213b39,#0e1721);border:1px solid #ac966a;border-radius:14px;padding:0 20px 18px;overscroll-behavior:contain}
+.realm-map::backdrop{background:#030b10bd}
+.realm-map>div{position:sticky;top:0;padding:12px 0;background:#203a38}
+.realm-map h2{margin:6px 0;color:#f9d998}
+.realm-map button{float:right}
+.realm-map section{display:grid;gap:4px;padding:12px 16px;border-left:2px solid #4c7069;border-bottom:1px solid #e3ca8f22;font-size:.92rem}
+.realm-map small{color:#b2c3b9}
+.realm-map section[aria-current]{background:#3c5146;border-color:#ebcf8d;color:#ffdf9d}
+.tm-nav-item{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.tm-nav-item svg{flex-shrink:0}
+@media(min-width:850px){.tm-hud{max-height:calc(100dvh - 78px);overflow-y:auto}.tm-nav-item{flex-direction:row;gap:10px}.tm-nav-item span:last-child{font-size:.92rem}}
+@media(max-width:480px){.tm-nav-item span:last-child{font-size:.64rem;letter-spacing:0}.tm-nav-item{padding-inline:1px}}
+/* Vân Tân */
+.tm-title{
+ background:linear-gradient(90deg,transparent 35%,#04221e47 57%,#061a1dcf 100%),url('/assets/bg/van-tan.png') 28% center/cover;
+ justify-content:center;align-items:flex-end;flex-direction:column;padding:5vh 5vw;gap:0
+}
+.title-scroll{width:min(44vw,570px);text-align:center;color:#fff2ce}
+.title-scroll .tm-title-sub{font-size:clamp(18px,1.8vw,32px);letter-spacing:.47em;text-indent:.47em;color:#ffe9b8}
+.title-scroll .tm-title-main{font-weight:500;font-size:clamp(38px,4.4vw,76px);color:#ffedbf;letter-spacing:-.04em;text-shadow:0 3px 14px #001415}
+.title-scroll .tm-title-eng{font-size:.88rem;color:#eddaa9;display:flex;align-items:center;gap:14px;margin:12px 0 38px}
+.title-scroll .tm-title-eng:before,.title-scroll .tm-title-eng:after{content:'';height:1px;width:48px;background:#ecd09b88}
+.title-scroll .tm-title-actions{margin:auto;width:min(100%,370px);gap:14px}
+.title-scroll .tm-cta-btn{background:linear-gradient(110deg,#ecd4a2,#fbe7bc,#debc81);color:#24372c;letter-spacing:.1em;border-radius:4px;font-size:1.15rem;transition:transform .18s}
+.title-scroll .tm-cta-btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.title-scroll .tm-cta-cinnabar+.tm-cta-btn{min-height:42px;font-size:.94rem;background:#0e302dcc;color:#f4d69d;box-shadow:none;border-color:#ecce8677}
+.title-scroll .tm-tile-btn{display:flex;align-items:center;justify-content:center;flex-direction:column;background:#0c211fc9;border-color:#e6c68e55;border-radius:4px;gap:6px;font-size:.92rem;color:#f3e9cd}
+.title-scroll .tm-tile-btn small{color:#b9cebf;font-size:.78rem}
+.title-scroll .tm-tile-btn svg{width:24px;height:24px;color:#ebce90}
+.title-scroll .tm-tile-btn:hover{background:#284d40ed}
+.tm-shell:has(.tm-create){background:#142a2b}
+.tm-shell:has(.tm-create) .tm-create{background:linear-gradient(#0a2225d9,#0a2025fa 65vh),url('/assets/bg/van-tan.png') center top/100% auto no-repeat}
+.ink-panorama{background:linear-gradient(90deg,#10211f00 25%,#122927ac 57%,#071c1ee8),url('/assets/bg/van-tan.png') left 52%/cover;min-height:165px;padding:18px;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;color:#fff4d3;border-radius:6px;gap:6px;text-shadow:0 1px 5px #10221c}
+.ink-panorama h2{font-size:clamp(24px,2.2vw,38px);font-weight:500;line-height:1.24;margin:0}
+.ink-panorama small{letter-spacing:.1em;color:#f2d599}
+.ink-panorama+.tm-menu-list{margin:14px 0}
+.ink-panorama+.tm-menu-list button{gap:12px;border-color:#9f885a6b;border-radius:6px}
+.ink-panorama+.tm-menu-list button>div{flex:1}
+.ink-panorama+.tm-menu-list svg{color:#486459;width:29px;height:29px;flex-shrink:0}
+.tm-shell .ink-panorama+.tm-menu-list b{font-size:1rem;color:#293e34}
+.tm-shell .ink-panorama+.tm-menu-list small{font-size:.85rem;color:#66573f}
+.tm-paper:has(.ink-panorama)>.tm-paper-head{display:none}
+.tm-shell .lineage-open{display:flex;align-items:center;gap:10px;padding:0}
+.lineage-open span{flex:1}
+.lineage-open small{font-weight:400;color:#ddca9e;font-size:.82rem}
+.lineage .ink-crest{width:48px;flex-shrink:0;height:48px}
+.lineage .tm-grid-2 button:has(svg){display:flex;align-items:center;gap:10px;text-align:left}
+.lineage .tm-grid-2 .ink-crest{width:36px;height:36px}
+.dao-call{display:flex;justify-content:space-between;color:#ffe1a6;padding:10px 12px;margin-top:12px;border:1px solid #e3c28c66;border-radius:5px;background:linear-gradient(110deg,#68452e,#36372c);font:inherit;width:100%;cursor:pointer;gap:12px;text-align:left}
+.dao-call span{flex-shrink:0}
+.dao-parts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0;border-block:1px solid #b4b69942;padding:14px 0}
+.dao-parts b{color:#ebcc91}
+.dao-road div{display:flex;flex-wrap:wrap;gap:8px;font-size:.82rem;margin:8px 0}
+.dao-road [aria-current]{color:#97e6c4;border-bottom:1px solid}
+.dao-road small{display:block}
+.dao-art p,.dao-road p{margin:6px 0;font-size:.88rem;line-height:1.5}
+.forecast,.shadow-notice{display:grid;gap:6px;font-size:.9rem;margin:12px 0;padding:12px;background:#26403c;color:#e5ecd8;border-radius:5px}
+.forecast strong{font-size:1.22rem;color:#c8f3db}
+.forecast b{color:#ffc493}
+.tm-shell .tm-hud .portrait{padding:12px 14px;border-radius:8px;background:linear-gradient(90deg,#0920216b,#0f222ce8),url('/assets/bg/dongfu.webp') center/cover}
+@media(max-width:800px){
+ .tm-title{align-items:center;justify-content:flex-end;padding:20px 16px 5svh;background:linear-gradient(180deg,transparent 27%,#0723257f 49%,#071e20f9 73%),url('/assets/bg/van-tan.png') 15% top/auto 68% no-repeat,#071e20}
+ .title-scroll{width:min(100%,440px)}
+ .title-scroll .tm-title-eng{margin:6px 0 18px}
+ .title-scroll .tm-title-main{font-size:clamp(32px,10vw,48px)}
+ .title-scroll .tm-tile-btn{font-size:.84rem}
+ .title-scroll .tm-title-actions{gap:9px}
+ .ink-panorama{min-height:144px;padding:12px}
+ .ink-panorama span{font-size:.78rem}
+ .dao-parts{grid-template-columns:1fr}
+ .lineage-open span{font-size:.94rem}
+ .lineage .tm-grid-2 button:has(svg){font-size:.8rem;gap:5px;padding:6px}
+ .lineage .tm-grid-2 .ink-crest{width:30px;height:30px}
+}
+@media(max-height:550px){.tm-title{background-size:cover;justify-content:center}.title-scroll{background:#061d1fbb;padding:12px;border-radius:10px}}
+@media(prefers-reduced-motion:no-preference){
+ .title-scroll{animation:rise-fog 1s ease both}
+ .ink-crest circle:nth-child(3){animation:orbit 65s linear infinite;transform-origin:center}
+ @keyframes rise-fog{from{opacity:0;transform:translateY(10px)}}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+}
+.lineage .practice-state .companion{display:block;margin:0 auto;max-height:110px;max-width:95%}
+.lamps,.sword-steps{display:flex;gap:6px;justify-content:space-evenly;flex-wrap:wrap}
+.lamps span{display:grid;justify-items:center;color:#928d9a;gap:4px}
+.lamps .lit{color:#ffe4a2;filter:drop-shadow(0 0 8px #ffb45d94)}
+.kiln{margin:15px auto 4px;position:relative;width:90%;height:10px;background:#43281b;border:1px solid #dbae665c;border-radius:10px}
+.kiln i{height:100%;display:block;background:linear-gradient(90deg,#b74124,#fad782);transition:width .24s;border-radius:10px}
+.kiln b{position:absolute;top:-5px;height:18px;width:2px;background:#fff}
+.sword-steps span{margin-top:8px;writing-mode:vertical-rl;text-orientation:upright;background:#273d4f;border:1px solid #90b2cd;padding:8px;font-size:.92rem}
+.sword-steps .good{color:#9deac7;background:#1b473c}
+.sword-steps .bad{color:#ffbfaa;background:#532927}
+.story-banner{display:flex;align-items:center;gap:12px;padding:20px;background:linear-gradient(90deg,#0f272aef,#132b29af),url('/assets/bg/dongfu7.webp') center/cover;border-radius:6px;color:#f3dba7;font-size:.82rem;letter-spacing:.09em}
+.story-banner svg{width:58px;flex-shrink:0}
+.story-banner strong{font-size:1.3rem;display:block;margin-top:6px;letter-spacing:0}
+.tm-paper:has(.story-banner) .tm-event-text{line-height:1.8;font-size:1.06rem}
+.tm-paper:has(.story-banner) .tm-choice-btn{padding:16px}
+.tm-shell .tm-btn:disabled,.tm-shell .tm-action-btn:disabled{opacity:.64}
+.tm-paper .tm-action-btn.shadow{background:linear-gradient(105deg,#1b2633,#364551)}
+.tm-shell .tm-action-btn.shadow b,.tm-shell .tm-action-btn.shadow svg{color:#f4d6a4}
+.tm-shell .tm-action-btn.shadow small{color:#dddcd5}
+@media(max-width:430px){.lineage-open small{font-size:.69rem}.lineage-open .ink-crest{width:36px}.lineage-open{gap:5px}.sword-steps span{padding:7px 5px}}

@@ -1,0 +1,39 @@
+.content-options[open]{max-height:88dvh;overflow-y:auto;overscroll-behavior:contain}
+.content-options .volume{display:grid;gap:6px}
+.content-options .volume input[type=range]{appearance:auto;width:100%;background:none;accent-color:#ddba78;margin:0}
+.content-options .volume input:before{display:none}
+.ink-pulse{position:fixed;z-index:26;pointer-events:none;top:34dvh;left:50%;translate:-50% -50%;display:grid;place-items:center;width:min(320px,80vw);color:#a9f2df;animation:ink-arrive .96s both}
+.ink-pulse svg{width:100%;filter:drop-shadow(0 0 4px #2b806d);animation:ink-wheel .86s ease-out both}
+.ink-pulse strong{position:absolute;white-space:nowrap;color:#fff2cc;font:600 18px/1.6 var(--writing);padding:5px 24px;background:linear-gradient(90deg,transparent,#152524ed 12% 88%,transparent);text-shadow:0 1px 4px #000}
+.ink-pulse.major,.ink-pulse.win,.ink-pulse.critical,.ink-pulse.gift{color:#ffe5a0}
+.ink-pulse.loss,.ink-pulse.fail,.ink-pulse.miss{color:#f49772}
+.ink-pulse.impact{width:190px;top:30dvh;animation-duration:.68s}
+.ink-pulse.impact svg{animation-duration:.54s}
+.ink-pulse.impact strong{font-size:16px}
+.ink-pulse.shield .sweep{display:none}
+.ink-pulse.shield svg{filter:drop-shadow(0 0 3px #125756)}
+.ink-pulse.shield circle{stroke-width:3px}
+.ink-pulse.shield strong{background:#15322ef2;border:1px solid #e0c68a;border-radius:20px}
+#combat-impact .ink-pulse.impact{position:absolute;left:50%;top:50%;width:120px}
+#combat-impact .ink-pulse strong{font-size:14px;padding:3px 15px}
+#combat-impact .ink-pulse.impact{animation-name:ink-impact}
+@keyframes ink-impact{0%,100%{opacity:0}20%,70%{opacity:1}}
+.ink-pulse .ray{animation:ink-ray .65s ease-out both}
+.ink-pulse .sweep{animation:ink-slice .4s ease-out both}
+@media(min-width:980px){.tm-shell:has(.tm-hud) .ink-pulse{left:calc(50% + 172px)}}
+@keyframes ink-arrive{0%{opacity:0;transform:translateY(9px)}15%,65%{opacity:1}100%{opacity:0;transform:translateY(-22px)}}
+@keyframes ink-wheel{from{transform:scale(.45) rotate(-31deg)}70%{opacity:.86}to{transform:scale(1.1) rotate(12deg);opacity:0}}
+@keyframes ink-slice{from{transform:translate(-90px,54px)}to{transform:translate(50px,-30px)}}
+@keyframes ink-ray{0%{transform:translateY(48px)}100%{transform:translateY(-8px);opacity:0}}
+@keyframes ink-reveal{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes mist-move{0%{transform:translateX(-25%)}100%{transform:translateX(35%)}}
+@media(prefers-reduced-motion:no-preference){
+ html:not(.still) :is(.tm-paper,.atlas,.kin,.craft-hall,.ritual,.tm-outcome-card,.tm-dice-box){animation:ink-reveal .22s ease-out}
+ html:not(.still) .ink-panorama{position:relative;isolation:isolate;overflow:hidden}
+ html:not(.still) .ink-panorama:after{content:'';position:absolute;inset:25% -30% -15%;background:radial-gradient(ellipse,#c9dfd444,transparent 68%);pointer-events:none;z-index:-1;animation:mist-move 18s ease-in-out infinite alternate}
+ html:not(.still) :is(.tm-action-btn,.tm-choice-btn,.combat-art,.tm-btn,.tm-cta-btn):enabled:active{transform:scale(.98)}
+ html:not(.still) .tm-bar-track i{transition:width .27s ease-out}
+}
+html.still #root *,html.still #root *:before,html.still #root *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.still .ink-pulse{display:none}
+@media(prefers-reduced-motion:reduce){#root *,#root *:before,#root *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.ink-pulse{display:none}}

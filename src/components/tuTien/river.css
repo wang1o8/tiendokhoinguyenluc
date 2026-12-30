@@ -1,0 +1,52 @@
+.river-open,.river{color:#faebce;background:#0a2228;border:1px solid #b9995b;line-height:1.5}
+.river-open{display:flex;align-items:center;gap:12px;width:100%;margin:12px 0;padding:8px 14px;cursor:pointer;text-align:left;border-radius:8px;background:linear-gradient(90deg,#0b2b30 30%,#103337a1),url('/assets/bg/van-tan.png') 70% 52%/cover}
+.river-open span{font:600 1.12rem var(--writing)}.river-open small,.river small{display:block;color:#c0d8d2;font:400 .82rem/1.6 var(--interface);margin:4px 0}
+.river-open i{margin-left:auto;font-size:25px}.river-open svg{width:45px}
+.river{margin:auto;box-sizing:border-box;width:min(930px,97vw);max-height:94dvh;overscroll-behavior:contain;padding:clamp(12px,2vw,25px);border-radius:15px;background:radial-gradient(ellipse at 80% 0%,#254749,transparent 55%),#091f25;box-shadow:inset 0 0 0 5px #0a2024, inset 0 0 0 6px #b89b5c4a;overflow:auto}
+.river::backdrop{background:#041419d9;backdrop-filter:blur(4px)}
+.river header,.river-tabs,.boat-stats,.dial,.river-tools{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.river header{position:sticky;top:-12px;z-index:6;background:#112c31;border-radius:7px;padding-left:10px}
+.river h2{font-size:1.5rem;margin:0;color:#ffd88d}
+.river button{font-size:.9rem;line-height:1.5;color:#f4e1b8;background:#18383c;border:1px solid #81988b66;padding:8px;border-radius:6px;min-height:42px;cursor:pointer}
+.river button:disabled{opacity:.52;cursor:default}
+.river header button,.river .dial button{font-size:22px;width:45px;padding:4px}
+.river-tabs,.river-tools{margin:10px 0}.river-tabs button,.river-tools button{flex:auto}
+.river button[aria-pressed=true],.river .river-gold{background:linear-gradient(#ffe6aa,#d6ac67);color:#19292b;font-weight:600}
+.river .river-gold{width:100%}
+.river-layout{display:grid;grid-template-columns:1.15fr 1fr;align-items:start;gap:clamp(12px,3vw,32px);margin-top:12px}
+.boat-stats{font-size:.85rem;margin-bottom:8px}.boat-stats b{color:#ffd589}
+.river-grid{display:grid;grid-template-columns:repeat(5,1fr);aspect-ratio:1;position:relative;background:linear-gradient(#11434bd6,#0c3844ed),url('/assets/bg/van-tan.png') center/cover;border:2px solid #998555;box-shadow:0 0 0 4px #cfb57419;border-radius:6px;overflow:hidden}
+.river .river-grid button{position:relative;display:grid;place-items:center;padding:0;min-height:0;background:repeating-radial-gradient(ellipse at 30% 110%,transparent 0 8px,#b3e6d807 9px 10px);border:1px solid #aacfc419;border-radius:0;cursor:default;min-width:0}
+.river-grid button.allowed{box-shadow:inset 0 0 0 2px #a6eed0;background-color:#82d8b32b;cursor:pointer}
+.river-grid button.storm{background-color:#ae3f38aa}
+.river-grid button.soon:before{content:'';position:absolute;inset:5px;border:1px dashed #ffac81;border-radius:3px}
+.river-grid button.landing,.river-grid button.allowed:hover{background-color:#e0ab4861;box-shadow:inset 0 0 0 2px #ffdf85}
+.river-grid button em{position:absolute;bottom:1px;right:1px;font:600 12px var(--interface);color:white;background:#a03522;padding:1px 3px;border-radius:4px}
+.river-grid button svg{width:85%;position:absolute}
+.river-icon.lamp{filter:drop-shadow(0 0 7px #ff9d4b99)}.river-icon.ore{filter:drop-shadow(0 0 6px #54e4de77)}
+.river-grid .flow-arrow{font:normal clamp(23px,5vw,38px) var(--interface);color:#aadae2}
+.skiff{position:absolute;width:20%;translate:-50% -50%;pointer-events:none;transition:top .34s,left .34s;filter:drop-shadow(0 3px 5px #081a26)}
+.skiff svg{display:block}.wake{position:absolute;inset:0;pointer-events:none;width:100%}
+.river-story p{margin:6px 0 12px;font-size:.9rem}.river summary{cursor:pointer;color:#ffda94}
+.river-key{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid #86a09a45;margin:12px 0;padding:8px 0}
+.river-key span{display:flex;align-items:center;font-size:.8rem;gap:4px}
+.river-key svg{width:34px;flex:none}.river-key i{width:24px;height:20px;background:#993d34;border:1px dashed #ffbe94;margin:4px}
+.river-note,.seal-card{background:#162f33;padding:10px;border-left:2px solid #f1c172;color:#ffe3aa;font-size:.88rem;margin:10px 0}
+.astrolabe svg{display:block;width:min(100%,330px);margin:auto;background:radial-gradient(closest-side,#452f26,#07191c 90%,transparent)}
+.dial{text-align:center;margin:8px 0}.dial small{margin:0}.seal-card i{display:inline-block;padding:3px 10px;margin:5px 4px 0 0;font:24px serif;background:#0c2226;border-radius:4px}
+.seal-card .hit{color:#95f6dc;background:#276356}.seal-card.match{outline:1px solid #fee3a9}
+@media(max-width:690px){.river-layout{grid-template-columns:1fr}.river{padding:14px}.river-grid{max-width:420px;margin:auto;width:98%}.river button{font-size:13px}.river-open span{font-size:1rem}}
+@media(prefers-reduced-motion:no-preference){html:not(.still) .river-grid .lamp{animation:lantern 2.7s ease infinite alternate}html:not(.still) .skiff svg{animation:lantern 1.9s ease infinite alternate}}
+@keyframes lantern{to{transform:translateY(-3px) rotate(3deg)}}
+
+.astrolabe svg{touch-action:none;user-select:none;cursor:grab}
+.astrolabe svg:active{cursor:grabbing}
+.ring-spin{transition:transform .32s cubic-bezier(.2,.75,.36,1)}
+.seal-targets{display:flex;justify-content:space-evenly;gap:8px;text-align:center;margin-bottom:6px;font-size:.83rem}
+.seal-targets b{display:block;font:21px serif;letter-spacing:.18em}
+.seal-targets i{font-style:normal;color:#e3c99a}
+.seal-targets i.hit{color:#82fada;text-shadow:0 0 6px #5aceaf}
+@media(max-width:690px){.astrolabe svg{max-width:260px}.river .dial button{min-height:42px;font-size:20px}.dial{margin:3px 0}}
+
+.river button.oath{width:100%;margin:0 0 9px;color:#ffc998;background:#512e29;border:1px solid #b26d4f}
+.river button.oath[aria-pressed=true]{color:#fbe2ac;background:#264b45}

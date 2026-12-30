@@ -1,0 +1,67 @@
+
+> tien-do-khoi-nguyen-luc@1.0.0 test
+> vitest run
+
+
+ RUN  v3.2.7 D:/idle
+
+ ✓ tests/unit/orchestra-data.test.ts (3 tests) 38ms
+ ✓ tests/unit/combat_crafting.test.ts (10 tests) 26ms
+ ✓ tests/unit/cultivation.test.ts (14 tests) 42ms
+ ✓ tests/unit/challenger_probes.test.ts (18 tests) 180ms
+ ✓ tests/unit/formulas.test.ts (50 tests) 244ms
+ ✓ tests/unit/kin.test.ts (5 tests) 13ms
+ ✓ tests/unit/world.test.ts (4 tests) 17ms
+ ✓ tests/unit/workshop.test.ts (10 tests) 12ms
+ ✓ tests/unit/expedition.test.ts (3 tests) 39ms
+ ✓ tests/unit/heaven.test.ts (9 tests) 62ms
+ ✓ tests/unit/river.test.ts (3 tests) 201ms
+ ✓ tests/unit/khoi.test.ts (10 tests) 275ms
+ ✓ tests/unit/khoi-progress.test.ts (3 tests) 32ms
+ ✓ tests/unit/dossier.test.ts (6 tests) 285ms
+ ✓ tests/unit/dao.test.ts (10 tests) 40ms
+ ✓ tests/unit/duel.test.ts (3 tests) 31ms
+stdout | tests/unit/confluence.test.ts > manifest, all EX files, location gates, chain targets and item effects
+packs 103 events 2798 EX 473
+
+stdout | tests/unit/confluence.test.ts > all four bell perspectives and all three war perspectives through the normal calendar
+muoi_ba_tieng_mo kiem_tu 57 end_vs_noncombat_balance undefined
+muoi_ba_tieng_mo ngu_thu_tu 57 end_yt_wild_migration undefined
+muoi_ba_tieng_mo merchant 57 end_tn_crew_coop undefined
+muoi_ba_tieng_mo undefined 57 end_kd_debt_cleared undefined
+viet_quoc_phong_hoa phap_tu 55 vqph_end_01_kim_dan_hai_ngoai undefined
+viet_quoc_phong_hoa quy_tu 56 vqph_end_01_kim_dan_hai_ngoai undefined
+viet_quoc_phong_hoa undefined 55 vqph_end_01_kim_dan_hai_ngoai undefined
+
+ ✓ tests/unit/confluence.test.ts (11 tests) 475ms
+ ✓ tests/unit/save_offline.test.ts (3 tests) 11ms
+stdout | tests/unit/pathSaga.test.ts > every authored path transition resolves to a real target or an explicit branch closure
+{ links: 1461, closed: 59, fast: 18, targets: 445 }
+
+ ✓ tests/unit/tutien.test.ts (4 tests) 8ms
+ ✓ tests/unit/story.test.ts (6 tests) 7ms
+ ✓ tests/unit/presentation.test.ts (4 tests) 9ms
+ ✓ tests/unit/first-journey.test.ts (3 tests) 7ms
+ ✓ tests/unit/content-settings.test.ts (2 tests) 5ms
+stdout | tests/unit/orchestra.test.ts > ben_song_khong_ten · eight filters, all scenes and endings
+ben_song_khong_ten 48 6 10 []
+
+ ✓ tests/unit/pathSaga.test.ts (12 tests) 1753ms
+   ✓ 8 paths, alternate lives, seasonal dispatch without repeat or early encounter  1003ms
+   ✓ old age settles each path and no active story survives death  624ms
+stdout | tests/unit/orchestra.test.ts > muoi_ba_tieng_mo · eight filters, all scenes and endings
+muoi_ba_tieng_mo 55 15 16 []
+
+stdout | tests/unit/orchestra.test.ts > viet_quoc_phong_hoa · eight filters, all scenes and endings
+viet_quoc_phong_hoa 43 9 12 []
+
+ ✓ tests/unit/orchestra.test.ts (4 tests) 4144ms
+   ✓ ben_song_khong_ten · eight filters, all scenes and endings  2796ms
+   ✓ muoi_ba_tieng_mo · eight filters, all scenes and endings  888ms
+   ✓ viet_quoc_phong_hoa · eight filters, all scenes and endings  452ms
+
+ Test Files  25 passed (25)
+      Tests  210 passed (210)
+   Start at  10:07:37
+   Duration  7.17s (transform 3.14s, setup 0ms, collect 17.68s, tests 7.96s, environment 46.85s, prepare 6.63s)
+

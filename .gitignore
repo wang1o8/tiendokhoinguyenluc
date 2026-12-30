@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.backup/
+story_pipeline/
+storydlc/
+nhatniem.zip
+.env*

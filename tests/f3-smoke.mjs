@@ -1,0 +1,37 @@
+import {createServer} from 'vite'
+import {chromium} from '@playwright/test'
+import assert from 'node:assert/strict'
+const server=await createServer({server:{host:'127.0.0.1',port:5724}})
+await server.listen()
+const browser=await chromium.launch({channel:'chrome',args:['--disable-background-networking']})
+try{
+const ctx=await browser.newContext({viewport:{width:1280,height:820}})
+const base=server.resolvedUrls.local[0]
+await ctx.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort())
+ctx.on('page',p=>{p.on('pageerror',e=>console.log('ERROR',e.message))})
+const p=await ctx.newPage()
+ctx.setDefaultTimeout(60000)
+await p.goto(base,{waitUntil:'domcontentloaded'})
+await p.getByTestId('btn-new-journey').click()
+for(let i=0;i<4;i++)await p.getByTestId('btn-create-next').click()
+const read=()=>p.evaluate(()=>localStorage.getItem('pham_nhan_tu_tien_lo.v2'))
+const old=await read()
+assert.ok(old)
+await p.keyboard.press('F3')
+await p.locator('.lab3[open]').waitFor()
+console.log('F3 open')
+await p.locator('.lab3 select').nth(1).selectOption('2')
+const [lab]=await Promise.all([ctx.waitForEvent('page'),p.locator('.lab3 section').first().locator('a').nth(1).click()])
+await lab.setViewportSize({width:390,height:820})
+await lab.getByTestId('start9').waitFor()
+const run=()=>lab.evaluate(()=>JSON.parse(sessionStorage.getItem('tien-do.f3.v1')).run)
+console.log(lab.url(),(await run()).arts.game);assert.equal((await run()).arts.game.s,2)
+console.log('maze variant 3')
+await lab.reload()
+await lab.getByTestId('start9').waitFor()
+await lab.locator('.f3key').click()
+await lab.locator('.lab3 section').nth(1).locator('a').first().click()
+await lab.waitForFunction(()=>JSON.parse(sessionStorage.getItem('tien-do.f3.v1')).run.activeCombat)
+assert.equal(await read(),old)
+console.log('combat, reload, unchanged main save')
+}finally{await browser.close();await server.close()}

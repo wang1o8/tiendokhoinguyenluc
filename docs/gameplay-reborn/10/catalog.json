@@ -1,0 +1,56 @@
+{
+  "ancient_sites.jsonl": {
+    "rows": 25,
+    "unique": 25
+  },
+  "battlefields.jsonl": {
+    "rows": 20,
+    "unique": 20
+  },
+  "connections.jsonl": {
+    "rows": 52,
+    "unique": 52
+  },
+  "creatures.jsonl": {
+    "rows": 54,
+    "unique": 54
+  },
+  "factions.jsonl": {
+    "rows": 59,
+    "unique": 59
+  },
+  "methods.jsonl": {
+    "rows": 76,
+    "unique": 76
+  },
+  "places.jsonl": {
+    "rows": 116,
+    "unique": 116
+  },
+  "realms.jsonl": {
+    "rows": 131,
+    "unique": 131
+  },
+  "realm_comparisons.jsonl": {
+    "rows": 60,
+    "unique": 0
+  },
+  "recipes.jsonl": {
+    "rows": 25,
+    "unique": 25
+  },
+  "resources.jsonl": {
+    "rows": 38,
+    "unique": 38
+  },
+  "treasures.jsonl": {
+    "rows": 70,
+    "unique": 70
+  },
+  "catalogs": [
+    "backgrounds_v3_bskt.json",
+    "endings_v3_bskt.json",
+    "talents_v3_bskt.json",
+    "v3_bskt_id_map.json"
+  ]
+}

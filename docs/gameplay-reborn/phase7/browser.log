@@ -1,0 +1,50 @@
+1280 0 bskt_child_mortal_01 -12 true descendant undefined
+1280 1 bskt_child_mortal_02 -6 true descendant undefined
+1280 2 bskt_y0_mortal_01 0 true descendant undefined
+1280 3 bskt_y0_mortal_02 0 true descendant undefined
+1280 4 bskt_y0_mortal_03 1 true descendant undefined
+1280 5 bskt_y0_mortal_03 1 true descendant undefined
+1280 6 bskt_y0_mortal_04 1 true descendant undefined
+1280 7 bskt_y4_port_01 4 true descendant undefined
+1280 8 bskt_y4_port_02 8 true descendant undefined
+1280 9 bskt_y4_port_03 12 true descendant undefined
+1280 10 bskt_y17_craft_01 18 true descendant undefined
+1280 11 bskt_y17_craft_04 33 true descendant undefined
+1280 12 bskt_y17_craft_05 36 true descendant undefined
+1280 13 bskt_postdeath_entry 41 false descendant undefined
+1280 14 bskt_postdeath_descendant_ruin 41 false descendant undefined
+1280 15 bskt_postdeath_descendant_ruin 41 false descendant publish
+1280 16 bskt_postdeath_descendant_ruin 41 false descendant publish
+1280 17 bskt_postdeath_empty_room_ledger 42 false descendant publish
+1280 18 bskt_end_01 43 false descendant publish
+1280 19 end_bskt_quiet_ferry 43 false descendant publish
+locked 1280 13 {
+  port: 'port_thriving_refuge_hamlet',
+  family: 'restored_debt_paid',
+  legacy: 'remembered_quiet_mason_guardian'
+}
+390 0 bskt_child_mortal_01 -12 true descendant undefined
+390 1 bskt_child_mortal_02 -6 true descendant undefined
+390 2 bskt_y0_mortal_01 0 true descendant undefined
+390 3 bskt_y0_mortal_02 0 true descendant undefined
+390 4 bskt_y0_mortal_03 1 true descendant undefined
+390 5 bskt_y0_mortal_03 1 true descendant undefined
+390 6 bskt_y0_mortal_04 1 true descendant undefined
+390 7 bskt_y4_port_01 4 true descendant undefined
+390 8 bskt_y4_port_02 8 true descendant undefined
+390 9 bskt_y4_port_03 12 true descendant undefined
+390 10 bskt_y17_craft_01 18 true descendant undefined
+390 11 bskt_y17_craft_04 33 true descendant undefined
+390 12 bskt_y17_craft_05 36 true descendant undefined
+390 13 bskt_postdeath_entry 41 false descendant undefined
+390 14 bskt_postdeath_descendant_ruin 41 false descendant undefined
+390 15 bskt_postdeath_descendant_ruin 41 false descendant hide
+390 16 bskt_postdeath_descendant_ruin 41 false descendant hide
+390 17 bskt_postdeath_empty_room_ledger 42 false descendant hide
+390 18 bskt_end_01 43 false descendant hide
+390 19 end_bskt_slandered_silence 43 false descendant hide
+locked 390 13 {
+  port: 'port_thriving_refuge_hamlet',
+  family: 'anonymous_shelter_kept',
+  legacy: 'praised_false_hero'
+}

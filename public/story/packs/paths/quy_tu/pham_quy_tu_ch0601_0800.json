@@ -1,0 +1,2716 @@
+{
+  "pack_id": "pham_quy_tu_ch0601_0800",
+  "world": "pham_gioi",
+  "source_chapters": "ch0601_0800",
+  "events": [
+    {
+      "id": "pham_tn5_ch0601_khoan_tien_vong_troi_chu",
+      "type": "one_off",
+      "title": "Lưới Tiên Tự Trói",
+      "weight": 8,
+      "text": "Lão giả lùn Hoàng Ngọc mắt trợn trừng, cùng đường bèn vung tấm Khổn Tiên Võng xanh biếc rợp trời, hò hét điên cuồng muốn bắt ngươi luyện thành Tiên Vệ. Nào ngờ linh tính cổ bảo phản chủ, dải thanh mang xoay tròn giữa trời rồi chụp ngược xuống trói nghiến lấy chính lão, dâng thẳng tới trước chân ngươi. Trong tay lão rớt ra cây Điểm Tiên Bút và mảnh ngọc giản ấm áp của Vũ Chi Tiên Giới.",
+      "trigger": {
+        "min_realm": 4,
+        "max_realm": 5
+      },
+      "choices": [
+        {
+          "label": "Tước đoạt tiên bút, mở cấm chế ngọc giản",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 17
+          },
+          "on_success": {
+            "log": "Ngươi giật lấy tiên bút phác họa đạo phù văn ba nét, kim quang xé tan mây đen. Thức hải ngươi chấn động tiếp thu Định Thân Thuật cùng bí pháp Tiên Vệ.",
+            "effects": {
+              "tu_vi": 850,
+              "linh_thach": 600,
+              "ngo_tinh": 1,
+              "add_flags": ["tn5_co_dinh_than_thuat"]
+            }
+          },
+          "on_crit": {
+            "log": "Tiên bút dẫn động kim mang thiên đạo, thức hải mở rộng. Ngươi lĩnh ngộ trọn vẹn pháp quyết Định Thân Thuật, ép lão khai trọn bí mật động phủ.",
+            "effects": {
+              "tu_vi": 1200,
+              "linh_thach": 1000,
+              "ngo_tinh": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_co_dinh_than_thuat"]
+            }
+          },
+          "on_fail": {
+            "log": "Tiên khí trên ngọc giản phản chấn làm chấn động kinh mạch, ngươi chỉ kịp ghi nhớ nửa bộ khẩu quyết Định Thân.",
+            "effects": {
+              "hp": -150,
+              "spirit": -60,
+              "gauge_key": "linh_luc_loan",
+              "gauge_delta": 18
+            }
+          },
+          "on_fumble": {
+            "log": "Cấm chế trên ngọc giản bùng nổ kim diễm thiêu sém đầu ngón tay, tiên lực hỗn loạn suýt làm rách đan điền.",
+            "effects": {
+              "hp": -230,
+              "spirit": -80,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 25
+            }
+          }
+        },
+        {
+          "label": "Rút phách luyện hồn, ném vào Tôn Hồn Phiên",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Ngươi không nhiều lời vô ích, rút thẳng nguyên thần Anh Biến của lão quăng vào cờ đen nuôi dưỡng lệ quỷ, thu trọn túi trữ vật.",
+            "effects": {
+              "tu_vi": 650,
+              "rep_ma": 4,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20
+            }
+          }
+        },
+        {
+          "label": "Lấy máu nữ thi áo trắng giải khai phong ấn ngọc giản",
+          "require_flags": ["tn4_ket_anh_thanh"],
+          "on_success": {
+            "log": "Giọt máu của thi thể Thanh Sương nhỏ xuống, ngọc giản phát ra tiếng rạn vỡ. Toàn bộ bản đồ động phủ Tiên Đế Thanh Lâm hiện rõ mồn một.",
+            "effects": {
+              "tu_vi": 950,
+              "than_thuc": 1,
+              "add_flags": ["tn5_biet_dong_phu_thanh_lam"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0604_dinh_than_tien_thuat_thu_nghiem",
+      "type": "one_off",
+      "title": "Một Chữ Định Trời",
+      "weight": 8,
+      "text": "Bên ngoài Luyện Hồn Bộ Lạc, hai vị phó soái Thủy Yêu và Lôi Yêu dẫn mười vạn yêu binh vây hãm tầng mây đen hòng san phẳng sơn trại. Đại hán Lôi Yêu cả người lượn sấm sét sải bước đấm nứt hắc vụ, cười gằn tiến về bảo tháp trung tâm. Ngươi từ trong tháp cao chậm rãi bước ra, áo trắng phiêu dật giữa sương gió, tay áo nâng lên khẽ nhả một chữ âm vang như chuông cổ.",
+      "trigger": {
+        "min_realm": 4,
+        "max_realm": 5
+      },
+      "choices": [
+        {
+          "label": "Thi triển Định Thân Thuật, bất động càn khôn",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 17
+          },
+          "on_success": {
+            "log": "Một chữ Định thốt ra, thiên địa ngưng đọng! Đại hán Lôi Yêu đông cứng giữa không trung, bị ngươi phất tay áo hất văng ra trăm trượng nôn máu như mưa.",
+            "effects": {
+              "tu_vi": 800,
+              "than_thuc": 1,
+              "rep_giang_ho": 5,
+              "gauge_key": "am_khi",
+              "gauge_delta": 10
+            }
+          },
+          "on_crit": {
+            "log": "Định Thân Thuật dung hợp thiên địa chi lực, toàn bộ mười vạn yêu binh bên ngoài đứng chết trân. Tiếng sấm gầm kinh hoàng mở đường cho Luyện Hồn Tộc quét sạch địch quân.",
+            "effects": {
+              "tu_vi": 1200,
+              "linh_thach": 1200,
+              "ngo_tinh": 1,
+              "reroll_token": 1
+            }
+          },
+          "on_fail": {
+            "log": "Định Thân Thuật chưa thuần thục khiến tiên nguyên phản phệ, ngươi định cứng được đại hán nhưng ngực tức nghẹn thổ huyết.",
+            "effects": {
+              "hp": -160,
+              "spirit": -50,
+              "gauge_key": "linh_luc_loan",
+              "gauge_delta": 15
+            }
+          },
+          "on_fumble": {
+            "log": "Tiên lực cạn kiệt nửa chừng, lôi đình của đối phương phản chấn xé rách tay áo, khiến ngươi phải lùi sâu vào hắc vụ.",
+            "effects": {
+              "hp": -240,
+              "spirit": -80,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 22
+            }
+          }
+        },
+        {
+          "label": "Thúc động Tam Tài Kiếm Trận trảm sát phó soái Thủy Yêu",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Ba thanh tà kiếm Tý Thử, Hợi Trư, Mạt Dương hóa thành huyết mang xuyên thủng tim nữ phó soái Thủy Yêu, câu trọn tàn hồn nuốt vào cờ đen.",
+            "effects": {
+              "tu_vi": 900,
+              "rep_ma": 5,
+              "gauge_key": "am_khi",
+              "gauge_delta": 25,
+              "add_items": ["yeu_dan"]
+            }
+          }
+        },
+        {
+          "label": "Thu liễm hắc vụ, củng cố phòng ngự sơn môn",
+          "on_success": {
+            "log": "Ngươi đóng chặt đại trận Luyện Hồn, dùng vạn quỷ cắn nuốt đám yêu binh xung kích, bảo toàn căn cơ bộ lạc chờ Cổ Yêu ước hẹn.",
+            "effects": {
+              "tu_vi": 450,
+              "linh_thach": 400,
+              "gauge_key": "am_khi",
+              "gauge_delta": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0606_tram_van_sat_luc",
+      "type": "milestone",
+      "title": "Trăm Vạn Sát Cơ Phá Thành",
+      "weight": 12,
+      "text": "Trước đô thành Hỏa Yêu Quận nhuộm đỏ máu tươi trăm năm, màn yêu khí phong tỏa dày đặc ngăn cản mọi tu sĩ bước vào. Nhớ lời ước hẹn với Cổ Yêu Bối La, ngươi đứng trước cổng thành vắng tanh, tóc dài bay múa giữa mùi tanh tưởi, ngửa mặt chỉ tay lên trời cao khẽ gọi: 'Sát Lục Chi Khí, tụ!'. Mười vạn vệt khói xám từ khắp các chiến trường gào thét bay về tụ lại quanh thân ngươi.",
+      "trigger": {
+        "min_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Phân hóa trăm vạn sát khí, oanh kích phá tan yêu trận",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Mười vạn phân hai mươi, hai mươi phân trăm vạn! Trăm vạn vệt kiếm xám tựa mưa rào giáng xuống, đập tan nát màn yêu khí của Cổ Yêu Hỏa Quận.",
+            "effects": {
+              "tu_vi": 1100,
+              "ngo_tinh": 1,
+              "gauge_key": "am_khi",
+              "gauge_delta": 30,
+              "add_flags": ["tn5_tram_van_sat_luc"]
+            }
+          },
+          "on_crit": {
+            "log": "Trăm vạn sát cơ ngưng tụ thành một vệt sát ý thực chất kinh thiên, chẳng những phá toạc màn phong ấn mà còn chấn lui phân thân Cổ Yêu ba trượng.",
+            "effects": {
+              "tu_vi": 1600,
+              "ngo_tinh": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_tram_van_sat_luc"]
+            }
+          },
+          "on_fail": {
+            "log": "Yêu khí phản phệ dữ dội làm rách nát vài đạo sát khí, ngươi nén ngụm máu bầm mới cưỡng ép phá tan lớp rào chắn ngoài thành.",
+            "effects": {
+              "hp": -180,
+              "spirit": -70,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_tram_van_sat_luc"]
+            }
+          },
+          "on_fumble": {
+            "log": "Yêu sát đánh ngược vào đan điền, trăm vạn sát khí mất kiểm soát cắn rách huyết nhục khiến ngươi quỳ sụp dưới thềm đá.",
+            "effects": {
+              "hp": -260,
+              "spirit": -100,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 30
+            }
+          }
+        },
+        {
+          "label": "Mặc Tán Ma Khải Giáp, ngưng tụ Hóa Ma Chỉ nghênh địch",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Tơ đen bao phủ biến thành ma giáp dữ tợn, một chỉ Hóa Ma bùng nổ ma khí ngập trời cuốn sạch lớp yêu vụ chắn đường.",
+            "effects": {
+              "tu_vi": 1000,
+              "rep_ma": 5,
+              "gauge_key": "am_khi",
+              "gauge_delta": 25,
+              "add_flags": ["tn5_tram_van_sat_luc"]
+            }
+          }
+        },
+        {
+          "label": "Thúc động kiếm khí Lăng Thiên Hầu chém vỡ tượng đá yêu thần",
+          "on_success": {
+            "log": "Kiếm quang bá đạo xé rách màn yêu vụ, chém đứt cánh tay tượng đá Cổ Yêu, mở toang lối vào Yêu Cốc bên trong thành.",
+            "effects": {
+              "tu_vi": 850,
+              "rep_giang_ho": 4,
+              "add_flags": ["tn5_tram_van_sat_luc"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0609_sat_luc_tien_quyet_di_bien",
+      "type": "threshold",
+      "title": "Bẫy Ngầm Sát Lục",
+      "weight": 15,
+      "text": "Sau trận đại chiến đoạt xương Cổ Yêu, ngươi chìm vào mộng cảnh truyền thừa Cổ Yêu hòa làm một cùng bóng người áo xám. Ngay khoảnh khắc sát khí đạt tới cực hạn ngàn vạn, Sinh Chi Lạc Ấn bỗng nhiên mất khống chế đâm thẳng vào mi tâm, cắt đứt hoàn toàn liên hệ giữa nguyên thần và nhục thân, điên cuồng cắn nuốt sinh cơ tựa như muốn hóa thành một con cổ trùng phá xác chui ra!",
+      "trigger": {
+        "condition": "am_khi >= 80"
+      },
+      "choices": [
+        {
+          "label": "Chém đứt liên kết ngàn vạn, ghìm sát khí về mức an toàn",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Ngươi nhận ra dã tâm thâm độc của Thiên Vận Tử áo xám, dứt khoát chặt đứt mầm mống ngàn vạn sát cơ, giữ vững đạo tâm thanh minh.",
+            "effects": {
+              "tu_vi": 900,
+              "ngo_tinh": 2,
+              "gauge_key": "am_khi",
+              "gauge_delta": -40,
+              "add_flags": ["tn5_nhin_thau_thien_van_tu"]
+            }
+          },
+          "on_crit": {
+            "log": "Đạo tâm sắc lạnh như dao nguội, ngươi mổ xẻ trọn vẹn sơ hở Sát Lục Tiên Quyết, đảo ngược sát niệm thành hộ thân cương khí bất hoại.",
+            "effects": {
+              "tu_vi": 1300,
+              "ngo_tinh": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_nhin_thau_thien_van_tu"]
+            }
+          },
+          "on_fail": {
+            "log": "Khí tức cổ trùng cắn rách một mảng thức hải trước khi bị ép lùi, ngươi tỉnh dậy giữa mồ hôi lạnh ngắt sau lưng.",
+            "effects": {
+              "hp": -190,
+              "spirit": -80,
+              "gauge_key": "am_khi",
+              "gauge_delta": -15
+            }
+          },
+          "on_fumble": {
+            "log": "Sát ý phản phệ xé rách kinh mạch toàn thân, máu tươi trào ướt áo trắng, suýt nữa trở thành tế phẩm sống cho phân thân Thiên Vận.",
+            "effects": {
+              "hp": -280,
+              "spirit": -110,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 30
+            }
+          }
+        },
+        {
+          "label": "Chuyển toàn bộ sát khí thừa ký thác vào khôi lỗi",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Ngươi rút sạch tia sát cơ dị biến rót vào thân thể thi khôi, biến nó thành tấm bia đỡ đòn thay bản thân gánh chịu nhân quả.",
+            "effects": {
+              "tu_vi": 750,
+              "can_co": 1,
+              "gauge_key": "am_khi",
+              "gauge_delta": -35
+            }
+          }
+        },
+        {
+          "label": "Ngưng thần nhập định, dùng Hoàng Tuyền cuốn trôi tạp niệm",
+          "on_success": {
+            "log": "Sông Hoàng Tuyền chảy xiết trong đan điền gột sạch mùi tanh tưởi, tạm thời đè ép mầm họa sát lục xuống đáy vực sâu.",
+            "effects": {
+              "hp": -100,
+              "tu_vi": 500,
+              "gauge_key": "am_khi",
+              "gauge_delta": -25
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0611_phi_trung_thau_quang",
+      "type": "one_off",
+      "title": "Bẫy Sâu Nuốt Sáng",
+      "weight": 8,
+      "text": "Dưới khe nứt sâu thẳm Triều Tịch, cây cổ thụ khô héo bỗng rã thành đám mây phi trùng biến sắc đen kịt lao tới nuốt cạn linh lực. Đồng môn Đỗ Kiến xảo quyệt định bẫy ngươi làm mồi nhử nhưng bị ngươi vung tay hất văng vào miệng ổ sâu. Đám trùng bu kín người Đỗ Kiến cắn xé ánh sáng phòng hộ, tiếng la hét cầu cứu của gã vang vọng khắp vách đá tối tăm.",
+      "trigger": {
+        "min_realm": 4,
+        "max_realm": 5
+      },
+      "choices": [
+        {
+          "label": "Múa Điểm Tiên Bút vẽ kim phù dẫn dụ bầy sâu",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 17
+          },
+          "on_success": {
+            "log": "Kim phù rực rỡ như mặt trời thu hút trọn vẹn bầy sâu nuốt sáng. Ngươi thong dong bắt sống Đỗ Kiến, phong ấn ném vào túi trữ vật chuẩn bị luyện Tiên Vệ.",
+            "effects": {
+              "tu_vi": 700,
+              "linh_thach": 500,
+              "ngo_tinh": 1,
+              "add_flags": ["tn5_bat_song_do_kien"]
+            }
+          },
+          "on_crit": {
+            "log": "Nét bút thần sầu điểm hóa mười đạo kim phù bao quanh thân thể, bầy sâu ngoan ngoãn bu quanh biến thành tấm khiên phòng ngự kỳ lạ cho ngươi.",
+            "effects": {
+              "tu_vi": 1050,
+              "linh_thach": 800,
+              "reroll_token": 1,
+              "add_flags": ["tn5_bat_song_do_kien"]
+            }
+          },
+          "on_fail": {
+            "log": "Bầy sâu hung hãn xé rách vạt áo trước khi kim phù kịp hoàn thành, ngươi đành tung chưởng kích lui cứu mạng Đỗ Kiến trong chật vật.",
+            "effects": {
+              "hp": -150,
+              "spirit": -50,
+              "gauge_key": "linh_luc_loan",
+              "gauge_delta": 15
+            }
+          },
+          "on_fumble": {
+            "log": "Kim phù gãy nét, bầy sâu điên cuồng cắn nuốt hộ thể linh quang khiến bả vai ngươi tê dại tím tái vì độc khí.",
+            "effects": {
+              "hp": -220,
+              "spirit": -70,
+              "gauge_key": "dan_doc",
+              "gauge_delta": 20
+            }
+          }
+        },
+        {
+          "label": "Phóng Hoàng Tuyền cuốn trọn bầy sâu và Đỗ Kiến",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Dòng sông vàng u ám quét sạch mọi thứ vào lòng nước lạnh, nuốt cạn độc khí bầy trùng và bắt gọn Đỗ Kiến hấp hối.",
+            "effects": {
+              "tu_vi": 800,
+              "rep_ma": 4,
+              "gauge_key": "am_khi",
+              "gauge_delta": 18,
+              "add_flags": ["tn5_bat_song_do_kien"]
+            }
+          }
+        },
+        {
+          "label": "Bỏ mặc Đỗ Kiến chịu nạn, nhanh chóng lặn sâu xuống vực",
+          "on_success": {
+            "log": "Ngươi lạnh lùng quay lưng lặn xuống đáy khe nứt, để mặc tiếng gào thét của Đỗ Kiến chìm dần trong miệng bầy sâu đói khát.",
+            "effects": {
+              "tu_vi": 400,
+              "rep_giang_ho": -2,
+              "gauge_key": "am_khi",
+              "gauge_delta": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0614_cuu_chu_dat_phong_an",
+      "type": "chain",
+      "title": "Khe Nứt Kiếm Hồn",
+      "weight": 9,
+      "text": "Sâu trong vách đá ngầm Triều Tịch, kiếm ý bá đạo của Lăng Thiên Hầu khóa chết một thạch thất bí mật. Bên trong, linh thể Chu Dật nhuộm màu tím ngắt của tử khí, hai mắt trống rỗng cầu chết bên trên trận pháp hút linh của Thủy Yêu. Thần niệm Lăng Thiên Hầu huyễn hóa thành cự kiếm sắc nhọn từ trên trời bổ xuống, thề diệt sạch mọi kẻ dám cả gan tới giải phong.",
+      "trigger": {
+        "min_realm": 4,
+        "max_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Vẽ phù văn bảy nét, dốc toàn lực đối kháng kiếm ý Lăng Thiên",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Nguyên thần chia làm bảy luồng rót vào phù văn kim sắc, đập tan thần niệm Lăng Thiên Hầu thành trăm ngàn đốm sáng, mở toang thạch thất.",
+            "effects": {
+              "tu_vi": 950,
+              "than_thuc": 1,
+              "rep_giang_ho": 5,
+              "add_flags": ["tn5_cuu_chu_dat"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0616_ban_menh_kiem_tuc_vu",
+              "delay_turns": 2
+            }
+          },
+          "on_crit": {
+            "log": "Kim mang chấn vỡ kiếm niệm của Kiếm Tôn, mảnh vụn thần thức quay ngược bồi bổ đan điền khiến thức hải ngươi trong vắt như hồ băng.",
+            "effects": {
+              "tu_vi": 1350,
+              "ngo_tinh": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_cuu_chu_dat"]
+            }
+          },
+          "on_fail": {
+            "log": "Kiếm niệm quá mức bá đạo xé rách sáu luồng nguyên thần, ngươi hộc máu tươi nhưng vẫn gượng mở được khe hở tiến vào cứu người.",
+            "effects": {
+              "hp": -200,
+              "spirit": -80,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_cuu_chu_dat"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0616_ban_menh_kiem_tuc_vu",
+              "delay_turns": 2
+            }
+          },
+          "on_fumble": {
+            "log": "Bá đạo kiếm ý đâm xuyên mi tâm, nguyên thần chao đảo kịch liệt suýt nữa nứt vỡ dưới trận pháp của Thủy Yêu.",
+            "effects": {
+              "hp": -290,
+              "spirit": -110,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 30
+            }
+          }
+        },
+        {
+          "label": "Tung bảo tháp thi thể Thanh Sương đánh thức sinh niệm Chu Dật",
+          "on_success": {
+            "log": "Nhìn thấy di thể người thương trong tháp, ánh mắt Chu Dật bừng lên tia sáng rực rỡ, bản mệnh kiếm khí bùng nổ tự phá trận pháp bước ra.",
+            "effects": {
+              "tu_vi": 800,
+              "rep_chinh": 4,
+              "add_flags": ["tn5_cuu_chu_dat"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0616_ban_menh_kiem_tuc_vu",
+              "delay_turns": 2
+            }
+          }
+        },
+        {
+          "label": "Lùi lại né tránh, không can dự ân oán với Kiếm Tôn",
+          "on_success": {
+            "log": "Trước uy áp đáng sợ của Lăng Thiên Hầu, ngươi nén lòng thu kiếm lui bước, từ bỏ việc cứu gỡ nhân quả của tiền bối.",
+            "effects": {
+              "tu_vi": 350,
+              "gauge_key": "am_khi",
+              "gauge_delta": -10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0616_ban_menh_kiem_tuc_vu",
+      "type": "chain",
+      "title": "Tước Kiếm Tặng Duyên",
+      "weight": 10,
+      "text": "Đứng trước mặt ngươi, Chu Dật vung bản mệnh kiếm khí chém nát dư niệm của Lăng Thiên Hầu, hóa thành tinh quang rót đầy tử phủ giúp ngươi khôi phục nguyên thần. Lão nhìn thanh tiên kiếm trong tay ngươi rồi tung một chưởng đánh tan lạc ấn truyền thừa muôn đời của Tiên Giới, cắt đứt vĩnh viễn mối liên kết giữa thanh tiên kiếm thứ tư này với Vũ Chi Kiếm Linh, biến nó thành vật độc quyền của riêng ngươi.",
+      "trigger": {
+        "require_flags": ["tn5_cuu_chu_dat"],
+        "min_realm": 4,
+        "max_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Cung kính bái tạ, tiếp nhận đại lễ truyền kiếm",
+          "on_success": {
+            "log": "Từ nay về sau Vũ Chi Tiên Kiếm chỉ còn ba thanh, thanh thứ tư vĩnh viễn thuộc về ngươi. Kiếm linh Hứa Lập Quốc cũng được hưởng ké kiếm ý viễn cổ.",
+            "effects": {
+              "tu_vi": 1000,
+              "rep_chinh": 5,
+              "add_flags": ["tn5_chem_dut_vu_chi_kiem"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0624_trieu_tich_cuop_lenh_bai",
+              "delay_turns": 2
+            }
+          }
+        },
+        {
+          "label": "Dẫn dắt kiếm khí Chu Dật dung nhập vào thể phách",
+          "roll": {
+            "stat": "can_co",
+            "dc": 17
+          },
+          "on_success": {
+            "log": "Một tia bản mệnh kiếm ý sắc bén chảy dọc kinh mạch, tôi luyện cốt cách ngươi thêm phần kiên cố trước mọi đạo pháp.",
+            "effects": {
+              "tu_vi": 1200,
+              "can_co": 1,
+              "than_thuc": 1,
+              "add_flags": ["tn5_chem_dut_vu_chi_kiem"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0624_trieu_tich_cuop_lenh_bai",
+              "delay_turns": 2
+            }
+          },
+          "on_crit": {
+            "log": "Kiếm ý viễn cổ khai thông toàn bộ khiếu huyệt, kiếm phôi trong đan điền ngươi chớm thành hình, sắc lẹm vô song.",
+            "effects": {
+              "tu_vi": 1600,
+              "ngo_tinh": 1,
+              "reroll_token": 1,
+              "add_flags": ["tn5_chem_dut_vu_chi_kiem"]
+            }
+          },
+          "on_fail": {
+            "log": "Kiếm khí viễn cổ quá mức bén nhọn cứa rách mạch máu khiến ngươi ho ra máu bầm, phải mất hồi lâu mới áp chế nổi.",
+            "effects": {
+              "hp": -170,
+              "spirit": -60,
+              "gauge_key": "am_khi",
+              "gauge_delta": 15,
+              "add_flags": ["tn5_chem_dut_vu_chi_kiem"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0624_trieu_tich_cuop_lenh_bai",
+              "delay_turns": 2
+            }
+          },
+          "on_fumble": {
+            "log": "Kiếm ý xung đột với âm khí trong cơ thể tạo thành cơn lốc cắt xé tử phủ, làm tổn hại sinh cơ nặng nề.",
+            "effects": {
+              "hp": -250,
+              "spirit": -90,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 25
+            }
+          }
+        },
+        {
+          "label": "Hỏi thăm tin tức thanh đại kiếm Cự Phú dưới đáy vực",
+          "on_success": {
+            "log": "Chu Dật chỉ tay xuống đáy vực xoáy nước, báo cho ngươi biết thanh đại kiếm năm xưa nay đang kẹt giữa kẽ đá rạn nứt.",
+            "effects": {
+              "tu_vi": 600,
+              "khi_van": 1,
+              "add_flags": ["tn5_biet_tin_cu_phu"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0624_trieu_tich_cuop_lenh_bai",
+              "delay_turns": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0620_van_thu_trieu_tich_cu_ngu",
+      "type": "one_off",
+      "title": "Bầy Thú Trong Tử Vụ",
+      "weight": 7,
+      "text": "Lần theo lối ra Hỏa Yêu Quận, một biển sương mù màu tím đặc quánh phong tỏa toàn bộ hẻm núi. Bên ngoài sương tím, hàng vạn con Văn Thú mắt đỏ khát máu đập cánh rợp trời, vòi nhọn như rừng kích sắt chĩa thẳng vào màn khói. Tham Lang cùng đám đệ tử Đại La Kiếm Tông đang bị giam hãm bên trong suốt trăm năm, không khí căng thẳng chực bùng nổ thành một trận huyết chiến.",
+      "trigger": {
+        "min_realm": 4,
+        "max_realm": 5
+      },
+      "choices": [
+        {
+          "label": "Thả Văn Thú con của mình ra cảm ứng đồng loại",
+          "roll": {
+            "stat": "khi_van",
+            "dc": 17
+          },
+          "on_success": {
+            "log": "Văn Thú màu tím của ngươi bay vọt vào bầy thú rít lên vang dội, uy áp huyết mạch thượng cổ khiến bầy hung thú lùi bước nhường đường cho ngươi tiến vào.",
+            "effects": {
+              "tu_vi": 800,
+              "khi_van": 1,
+              "add_flags": ["tn5_van_thu_nhan_dong"]
+            }
+          },
+          "on_crit": {
+            "log": "Tiếng rít của Văn Thú màu tím khiến vương thú trong bầy run rẩy khuất phục, bầy thú ngàn trượng mở lối trang nghiêm nghênh đón.",
+            "effects": {
+              "tu_vi": 1200,
+              "khi_van": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_van_thu_nhan_dong"]
+            }
+          },
+          "on_fail": {
+            "log": "Văn Thú lạ mặt bị bầy thú điên cuồng tấn công xua đuổi, ngươi phải tung kiếm khí bảo vệ thu hồi lại thú con trong chật vật.",
+            "effects": {
+              "hp": -150,
+              "spirit": -60,
+              "gauge_key": "thu_hon_loan",
+              "gauge_delta": 18
+            }
+          },
+          "on_fumble": {
+            "log": "Hàng trăm chiếc vòi nhọn đâm xuyên qua hộ thể quang mang làm rách nát da thịt trước khi ngươi kịp lẩn vào kẽ đá.",
+            "effects": {
+              "hp": -230,
+              "spirit": -80,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 22
+            }
+          }
+        },
+        {
+          "label": "Mượn bóng kiếm Chu Dật che chắn lén lọt vào tử vụ",
+          "on_success": {
+            "log": "Kiếm ý lạnh buốt của Chu Dật xé rách một khe hở nhỏ trong tử vụ, đưa ngươi êm thấm bước vào trận thế của Tham Lang.",
+            "effects": {
+              "tu_vi": 550,
+              "than_phap": 1,
+              "gauge_key": "am_khi",
+              "gauge_delta": 10
+            }
+          }
+        },
+        {
+          "label": "Bố trí cấm chế mai phục nơi cửa ra hẻm núi",
+          "require_paths": ["dan_phu_tu", "quy_tu"],
+          "on_success": {
+            "log": "Ngươi nén sát ý, chôn giấu hàng trăm lá bùa ngầm dưới nền đá hẹp, chuẩn bị sẵn mồi câu chờ kẻ bên trong thoát ra.",
+            "effects": {
+              "tu_vi": 600,
+              "linh_thach": 500,
+              "add_flags": ["tn5_mai_phuc_trieu_tich"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0624_trieu_tich_cuop_lenh_bai",
+      "type": "chain",
+      "title": "Càn Khôn Đoạt Bài",
+      "weight": 10,
+      "text": "Sương tím co rút chỉ còn bảy thước, tấm lệnh bài cổ phác tỏa kim mang mở động phủ Tiên Đế Thanh Lâm rực sáng giữa hư không. Thần Long cùng Tham Lang điên cuồng lao tới cướp đoạt, Tham Lang tung đỉnh Cổ Thần Càn Khôn nghịch chuyển đảo lộn trời đất ép ngươi rơi vào màn khói xanh, còn Thần Long đã chạm tay vào lệnh bài chuẩn bị phá không tẩu thoát.",
+      "trigger": {
+        "require_flags": ["tn5_chem_dut_vu_chi_kiem"],
+        "min_realm": 4,
+        "max_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Thi triển Định Thân Thuật, cướp đoạt lệnh bài trước mũi Tham Lang",
+          "roll": {
+            "stat": "than_phap",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Một tiếng 'Định' khóa cứng thân hình Thần Long, tiên kiếm rít gió lướt qua chộp trọn tấm lệnh bài màu tím vào tay áo.",
+            "effects": {
+              "tu_vi": 1100,
+              "linh_thach": 900,
+              "than_phap": 1,
+              "add_flags": ["tn5_co_lenh_bai_dong_phu"]
+            }
+          },
+          "on_crit": {
+            "log": "Định Thân Thuật xuất kỳ bất ý định trụ cả Tham Lang trong nửa nhịp thở, ngươi đoạt lệnh bài còn tiện tay vơ luôn một thanh kiếm Kiếm Tiêu rơi vãi.",
+            "effects": {
+              "tu_vi": 1500,
+              "linh_thach": 1400,
+              "ngo_tinh": 1,
+              "reroll_token": 1,
+              "add_flags": ["tn5_co_lenh_bai_dong_phu"]
+            }
+          },
+          "on_fail": {
+            "log": "Đỉnh Cổ Thần xoay ngược hất văng ngươi ra vách đá nôn máu, may sao lúc ngã nhào vẫn chộp dính góc lệnh bài giấu kín vào ngực áo.",
+            "effects": {
+              "hp": -190,
+              "spirit": -70,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_co_lenh_bai_dong_phu"]
+            }
+          },
+          "on_fumble": {
+            "log": "Càn khôn điên đảo dập nát hộ giáp trước ngực, Tham Lang tung chưởng đánh sượt vai làm ngươi văng sâu xuống vực xoáy tối đen.",
+            "effects": {
+              "hp": -270,
+              "spirit": -95,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 28
+            }
+          }
+        },
+        {
+          "label": "Nhờ Chu Dật chắn mũi nhọn, ôm lệnh bài lao vào hố sâu",
+          "on_success": {
+            "log": "Chu Dật hóa kiếm mang cản đường đệ nhị nguyên thần Tham Lang, yểm trợ ngươi ôm chặt lệnh bài rơi thẳng xuống đáy hố sâu Triều Tịch.",
+            "effects": {
+              "tu_vi": 800,
+              "gauge_key": "am_khi",
+              "gauge_delta": 15,
+              "add_flags": ["tn5_co_lenh_bai_dong_phu"]
+            }
+          }
+        },
+        {
+          "label": "Tung sát lục chi khí chém gục ba đệ tử Đại La Kiếm Tông đoạt kiếm",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Lợi dụng lúc hỗn loạn, ngươi tung mười vạn sát cơ gọt gãy cổ ba tên đệ tử Kiếm Tiêu, đoạt ba thanh tà kiếm bỏ túi rồi tháo chạy.",
+            "effects": {
+              "tu_vi": 950,
+              "rep_ma": 5,
+              "gauge_key": "am_khi",
+              "gauge_delta": 30
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0626_thon_phe_loi_long",
+      "type": "hidden",
+      "title": "Nuốt Lôi Long Dị Biến",
+      "weight": 3,
+      "text": "Rơi xuống hốc đá sâu ngàn trượng dưới đáy hố xoáy, lực hút cuồng loạn xé rách mọi thứ. Đệ nhị nguyên thần của Tham Lang hóa thành Thái Cổ Lôi Long gầm thét đuổi tới định nuốt chửng ngươi, nhưng con thú bị lực hút xé đứt làm đôi thân thể. Nửa đoạn Lôi Long mang lôi uy cuồng bạo lao vào khe đá nơi ngươi ẩn nấp, chớp mắt sinh tử kề cận.",
+      "trigger": {
+        "require_flags": ["tn5_co_lenh_bai_dong_phu"],
+        "min_realm": 4,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Vận chuyển Thôn Hồn Thuật, nuốt sống nửa đoạn Thái Cổ Lôi Long",
+          "roll": {
+            "stat": "can_co",
+            "dc": 19
+          },
+          "on_success": {
+            "log": "Nguyên thần ngươi hóa to bằng trời nuốt chửng nửa đoạn Lôi Long! Sấm sét rèn lại thức hải biến dị thành Lôi Chi Nguyên Thần chưa từng có trong vạn cổ.",
+            "effects": {
+              "tu_vi": 1500,
+              "can_co": 2,
+              "than_thuc": 1,
+              "gauge_key": "am_khi",
+              "gauge_delta": -25,
+              "add_flags": ["tn5_nguyen_than_uan_loi"]
+            }
+          },
+          "on_crit": {
+            "log": "Nguyên thần uẩn lôi viên mãn, gột sạch tạp chất phàm thai. Toàn thân ngươi tỏa ra lôi uy của Thái Cổ Lôi Long, chưởng khống thiên lôi thế gian.",
+            "effects": {
+              "tu_vi": 2000,
+              "ngo_tinh": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_nguyen_than_uan_loi"]
+            }
+          },
+          "on_fail": {
+            "log": "Lôi đình xé toạc kinh mạch suýt làm nát đan điền, ngươi cắn rách môi phong ấn một nửa Lôi Long vào sâu trong tử phủ mang đầy thương tích.",
+            "effects": {
+              "hp": -210,
+              "spirit": -80,
+              "gauge_key": "linh_luc_loan",
+              "gauge_delta": 25,
+              "add_flags": ["tn5_nguyen_than_uan_loi"]
+            }
+          },
+          "on_fumble": {
+            "log": "Thiên lôi bạo liệt làm cháy sém lục phủ ngũ tạng, nguyên thần ngươi ngất lịm trong lôi hỏa suốt nhiều ngày giữa hang tối.",
+            "effects": {
+              "hp": -300,
+              "spirit": -120,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 30
+            }
+          }
+        },
+        {
+          "label": "Dùng Cấm Phiên khóa cứng Lôi Long, chém nát đoạt lôi tinh",
+          "on_success": {
+            "log": "Không mạo hiểm nuốt hồn thú, ngươi vung cấm khí chém đứt Lôi Long thu được mấy khối lôi tinh thượng phẩm bồi bổ đan dược.",
+            "effects": {
+              "tu_vi": 700,
+              "linh_thach": 800,
+              "gauge_key": "am_khi",
+              "gauge_delta": 10
+            }
+          }
+        },
+        {
+          "label": "Định Thân Thuật trì hoãn, đẩy Lôi Long rơi xuống đáy hố đen",
+          "on_success": {
+            "log": "Một chỉ Định Thân khiến Lôi Long khựng lại, lực hút đáy hố lập tức cuốn trọn nó xuống hư vô vĩnh hằng.",
+            "effects": {
+              "tu_vi": 500,
+              "than_phap": 1,
+              "gauge_key": "am_khi",
+              "gauge_delta": -5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0633_hoa_truc_huong_gia_dong_lam",
+      "type": "one_off",
+      "title": "Bức Họa Tiên Vực",
+      "weight": 7,
+      "text": "Dưới đáy sâu thẳm Triều Tịch, bức họa trục cổ xưa trong túi trữ vật bỗng tự bung mở, bóng lưng nữ tử yểu điệu tỏa tử quang khẽ thốt lời kêu gọi: 'Xuống dưới... đưa ta về La Thiên... ta chỉ cho ngươi cách cứu sống tàn hồn thê tử trong thạch châu...'. Trước mặt là vòng xoáy thông sang tinh vực xa lạ, sau lưng là đại nạn vạn năm.",
+      "trigger": {
+        "min_realm": 4,
+        "max_realm": 5
+      },
+      "choices": [
+        {
+          "label": "Tra hỏi lai lịch Thiên Nghịch Châu và bí mật Hướng gia Đông Lâm",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Nàng ta buộc phải hé lộ bí mật Thiên Nghịch rơi từ Viễn Cổ Tiên Vực xuống La Thiên cùng thế lực của Hướng gia ở Đông Lâm Tinh trước khi bị ngươi khóa chặt.",
+            "effects": {
+              "tu_vi": 900,
+              "ngo_tinh": 1,
+              "than_thuc": 1,
+              "add_flags": ["tn5_biet_bi_mat_dong_lam"]
+            }
+          },
+          "on_crit": {
+            "log": "Ngươi nhìn thấu tâm cơ giảo quyệt của tàn hồn, ép nàng giao ra một đạo phù văn phá giải cấm chế cổ xưa của La Thiên Tinh Vực.",
+            "effects": {
+              "tu_vi": 1300,
+              "ngo_tinh": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_biet_bi_mat_dong_lam"]
+            }
+          },
+          "on_fail": {
+            "log": "Dao động mê hoặc từ bức họa suýt làm thức hải ngươi rung chuyển, phải cắn đầu lưỡi vận lôi uy mới trấn áp nổi.",
+            "effects": {
+              "hp": -140,
+              "spirit": -60,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 18
+            }
+          },
+          "on_fumble": {
+            "log": "Hồn lực trong tranh phản kích dữ dội khiến mi tâm nhức nhối như kim châm, bức họa tự cuộn lại phong tỏa.",
+            "effects": {
+              "hp": -210,
+              "spirit": -80,
+              "gauge_key": "am_khi",
+              "gauge_delta": 22
+            }
+          }
+        },
+        {
+          "label": "Đánh trăm đạo cấm chế, phong ấn bức họa vĩnh viễn vào vách đá",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Không để yêu hồn dẫn dắt tâm trí, ngươi chôn vùi bức họa sâu trong kẽ đá Triều Tịch, cắt đứt tai họa khôn lường.",
+            "effects": {
+              "tu_vi": 700,
+              "rep_ma": 4,
+              "gauge_key": "am_khi",
+              "gauge_delta": -20
+            }
+          }
+        },
+        {
+          "label": "Ghi nhớ phương vị vòng xoáy rồi thu họa trục vào túi",
+          "on_success": {
+            "log": "Ngươi nén tò mò, cất kỹ bức tranh chuẩn bị cho chuyến vượt giới sang La Thiên tìm kiếm cơ duyên phục sinh cố nhân.",
+            "effects": {
+              "tu_vi": 450,
+              "khi_van": 1,
+              "add_flags": ["tn5_biet_bi_mat_dong_lam"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0635_pha_gioi_la_thien",
+      "type": "milestone",
+      "title": "Xé Gió Nhảy Vòng Xoáy",
+      "weight": 12,
+      "text": "Thiên Vận Tử bấm tay định vị, Lăng Thiên Hầu kiếm khí ngút trời, Huyết Tổ mang theo sát cơ ngập tràn đồng loạt giáng lâm cửa vực Triều Tịch đòi bắt sống ngươi đoạt lệnh bài và tung tích Diêu Tích Tuyết. Đứng trước vòng xoáy tinh không nối liền hai bờ tinh vực, một bước nhảy xuống là sinh tử chưa rõ, ở lại là hồn phi phách tán dưới tay ba đại lão quái.",
+      "trigger": {
+        "min_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Gieo câu ly gián Huyết Tổ rồi nhảy thẳng vào lốc xoáy",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Một câu 'Hư phủ có bốn tòa' làm ba lão quái gườm nhau khựng lại nửa nhịp. Ngươi tung người lao vào vòng xoáy biến mất khỏi Liên Minh Tinh Vực.",
+            "effects": {
+              "tu_vi": 1200,
+              "rep_giang_ho": 6,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_sang_la_thien"]
+            }
+          },
+          "on_crit": {
+            "log": "Ly gián hoàn hảo khiến Huyết Tổ và Thiên Vận Tử suýt động thủ tại chỗ, ngươi mượn dư ba xung kích vượt giới trót lọt không vướng nửa vết xước.",
+            "effects": {
+              "tu_vi": 1600,
+              "khi_van": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_sang_la_thien"]
+            }
+          },
+          "on_fail": {
+            "log": "Một chỉ cách không của Huyết Tổ đâm rách hộ giáp sau lưng, ngươi phun máu tươi văng lọt qua khe nứt không gian sang bờ bên kia.",
+            "effects": {
+              "hp": -220,
+              "spirit": -80,
+              "gauge_key": "am_khi",
+              "gauge_delta": 25,
+              "add_flags": ["tn5_sang_la_thien"]
+            }
+          },
+          "on_fumble": {
+            "log": "Kiếm ý Lăng Thiên chém đứt nửa tà áo xé nát kinh mạch, ngươi rơi vào cơn bão không gian trong mê man bất tỉnh.",
+            "effects": {
+              "hp": -320,
+              "spirit": -110,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 30
+            }
+          }
+        },
+        {
+          "label": "Kích nổ toàn bộ kiếm khí ngăn cản thần niệm truy kích",
+          "on_success": {
+            "log": "Bản mệnh kiếm khí của Chu Dật bùng nổ cản đường thần thức ba lão quái trong ba hơi thở, bảo vệ ngươi rơi vào tinh không La Thiên an toàn.",
+            "effects": {
+              "tu_vi": 800,
+              "rep_ma": 4,
+              "add_flags": ["tn5_sang_la_thien"]
+            }
+          }
+        },
+        {
+          "label": "Giao nộp túi trữ vật giả nghi binh rồi độn thổ sang giới",
+          "on_success": {
+            "log": "Chiếc túi trữ vật nổ tung giữa không trung làm rối loạn thần thức đối phương, ngươi mượn thế trượt vào vòng xoáy thoát thân.",
+            "effects": {
+              "tu_vi": 600,
+              "linh_thach": -500,
+              "add_flags": ["tn5_sang_la_thien"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0638_thanh_truc_cac_nguy_tien_bao",
+      "type": "one_off",
+      "title": "Ẩn Danh Thanh Trúc Các",
+      "weight": 8,
+      "text": "Đặt chân lên Nhiễm Vân Tinh ở La Thiên Bắc Vực, ngươi đổi tên thành Hứa Mộc, nén tu vi xuống Kết Đan vào trọ ở bắc thành. Cần lượng lớn Tiên Ngọc để tu luyện, ngươi tự tay luyện ba món ngụy tiên bảo khắc ý cảnh Tuế Nguyệt và phù văn thuấn di mang tới Thanh Trúc Các giao dịch. Lão trưởng lão Anh Biến mắt sáng như đuốc nhìn thanh phi kiếm thuấn di liền hít sâu một hơi kinh ngạc.",
+      "trigger": {
+        "min_realm": 4,
+        "max_realm": 5
+      },
+      "choices": [
+        {
+          "label": "Ra giá đoạt lấy Tiên Ngọc, ép bán cấm chế truyền thừa",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 17
+          },
+          "on_success": {
+            "log": "Ngươi ném ra tấm gương đồng ngụy truyền thừa đòi năm vạn Tiên Ngọc, khiến lão trưởng lão cắn răng dốc sạch túi gia tài mua lấy bảo vật.",
+            "effects": {
+              "tu_vi": 800,
+              "linh_thach": 1500,
+              "ngo_tinh": 1,
+              "add_flags": ["tn5_co_tien_ngoc_nhiem_van"]
+            }
+          },
+          "on_crit": {
+            "log": "Thủ pháp ngụy truyền thừa xảo diệu khiến lão xem như chí bảo vô giá, chẳng những đưa đủ Tiên Ngọc mà còn dâng tặng một lò đan cổ.",
+            "effects": {
+              "tu_vi": 1100,
+              "linh_thach": 2500,
+              "reroll_token": 1,
+              "add_flags": ["tn5_co_tien_ngoc_nhiem_van"]
+            }
+          },
+          "on_fail": {
+            "log": "Lão trưởng lão sinh nghi ép giá xuống còn một nửa, ngươi đành nhận lấy Tiên Ngọc rồi lặng lẽ rời đi.",
+            "effects": {
+              "linh_thach": 800,
+              "gauge_key": "am_khi",
+              "gauge_delta": 10
+            }
+          },
+          "on_fumble": {
+            "log": "Lộ sơ hở cấm chế làm thanh kiếm nứt một góc, lão trưởng lão chê bai chỉ ném cho ít linh thạch vụn.",
+            "effects": {
+              "hp": -80,
+              "spirit": -30,
+              "gauge_key": "am_khi",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Tống tiền Tôn gia hai mươi vạn Tiên Ngọc trừ hậu họa",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Bị kẻ theo đuôi cản đường, ngươi đánh thẳng tới tổ trạch Tôn gia, dùng khí thế Vấn Đỉnh ép lão tổ Tôn Tích dâng đủ hai mươi vạn Tiên Ngọc bồi tội.",
+            "effects": {
+              "tu_vi": 1000,
+              "linh_thach": 3000,
+              "rep_ma": 4,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_co_tien_ngoc_nhiem_van"]
+            }
+          }
+        },
+        {
+          "label": "Lặng lẽ giao dịch bình ổn, không lộ sơ hở",
+          "on_success": {
+            "log": "Thu lấy ba ngàn Tiên Ngọc an toàn, ngươi thu liễm khí tức quay về căn nhà trọ ở bắc thành tĩnh tọa.",
+            "effects": {
+              "tu_vi": 500,
+              "linh_thach": 600
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0645_ton_thai_la_rung_ve_coi",
+      "type": "one_off",
+      "title": "Tàn Dương Tro Cốt",
+      "weight": 7,
+      "text": "Trước đại hội đấu giá Bảo Hợp Lâu, ngươi ném một viên Tiên Ngọc mua đứt viên Thứ Thần Đan bát phẩm khiến quần hùng ngơ ngác. Đang bước đi trên con hẻm vắng thì một bóng dáng lưng còng tang thương tập tễnh bước theo sau: Đại trưởng lão Thi Âm Tông Tôn Thái năm xưa nay đã thành ông lão Hóa Thần dầu cạn đèn tắt, run rẩy dâng túi Tiên Ngọc cầu xin ngươi mang tro cốt mình về chôn dưới chân Thiên Sơn ở Ám Nguyệt Tinh.",
+      "trigger": {
+        "min_realm": 4,
+        "max_realm": 5
+      },
+      "choices": [
+        {
+          "label": "Nhận lời ủy thác đưa tang, cảm ngộ nhân quả sinh tử",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 17
+          },
+          "on_success": {
+            "log": "Ngươi gật đầu nhận túi Tiên Ngọc và lời thề đưa tro cốt cố nhân về cội. Đạo tâm chấn động, một tia nhân quả ý cảnh chớm nở sâu trong linh hồn.",
+            "effects": {
+              "tu_vi": 900,
+              "ngo_tinh": 2,
+              "rep_chinh": 4,
+              "add_flags": ["tn5_nhan_qua_y_canh_vien_man"]
+            }
+          },
+          "on_crit": {
+            "log": "Nhìn ánh tà dương đổ bóng trên lưng Tôn Thái, ngươi thấu triệt ranh giới giữa nhân và quả, đạo niệm thăng hoa vượt bậc tiến gần tới viên mãn.",
+            "effects": {
+              "tu_vi": 1400,
+              "ngo_tinh": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_nhan_qua_y_canh_vien_man"]
+            }
+          },
+          "on_fail": {
+            "log": "Tiếng thở dài của Tôn Thái khơi dậy nỗi nhớ quê hương Chu Tước Tinh, tâm thần ngươi trĩu nặng buồn thương suốt đêm dài.",
+            "effects": {
+              "hp": -100,
+              "spirit": -50,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 15
+            }
+          },
+          "on_fumble": {
+            "log": "Tử khí từ người Tôn Thái lây lan làm tắc nghẽn kinh mạch, ngươi ho khan ra đờm đen tanh nồng.",
+            "effects": {
+              "hp": -180,
+              "spirit": -70,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20
+            }
+          }
+        },
+        {
+          "label": "Gạn hỏi bí mật ba đại gia tộc ở Đông Lâm Tinh",
+          "on_success": {
+            "log": "Tôn Thái kể lại trăm năm làm nô bộc cho Lữ gia ở Đông Lâm Tinh, phơi bày chốn địa ngục đẫm máu mà kẻ tu đạo không thể không biết.",
+            "effects": {
+              "tu_vi": 600,
+              "than_thuc": 1,
+              "add_flags": ["tn5_biet_bi_mat_dong_lam"]
+            }
+          }
+        },
+        {
+          "label": "Lạnh nhạt từ chối, cắt đứt ân oán phàm trần",
+          "on_success": {
+            "log": "Ngươi quay lưng rảo bước trong ráng chiều, bỏ mặc ông lão đứng ngơ ngác giữa ngõ tối cô tịch.",
+            "effects": {
+              "tu_vi": 350,
+              "rep_ma": 2,
+              "gauge_key": "am_khi",
+              "gauge_delta": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0650_huyen_dong_giang_lam",
+      "type": "one_off",
+      "title": "Trảm Sứ Huyễn Gia",
+      "weight": 7,
+      "text": "Bầu trời Nhiễm Vân Tinh nứt toác, tộc vệ nhị phẩm Huyễn Đông từ Thiên Huyễn Tinh cưỡi gió giáng lâm, quát tháo ép ba lão tổ quỳ lạy chịu chết vì vụ án mạng bốn năm trước. Khí thế hung hãn của tu sĩ Vấn Đỉnh trung kỳ chấn vỡ kinh mạch vô số đệ tử cấp thấp trong thành, tiếng cười ngạo mạn vang rền khắp các rặng núi.",
+      "trigger": {
+        "min_realm": 4,
+        "max_realm": 5
+      },
+      "choices": [
+        {
+          "label": "Tung Tịch Diệt Lôi Chỉ, bẻ gãy nhuệ khí Huyễn Đông",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Hắc mang lôi đình xé toạc trời cao đâm thủng hộ thân quang mang của Huyễn Đông. Thất Tinh Kiếm Trận khóa chặt y ném xuống đất như chó chết.",
+            "effects": {
+              "tu_vi": 950,
+              "rep_ma": 4,
+              "add_flags": ["tn5_chem_huyen_dong"]
+            }
+          },
+          "on_crit": {
+            "log": "Lôi uy Thái Cổ nghiền nát kim kiếm của Huyễn Đông trong một chiêu, tiện tay bắt sống nguyên thần đối phương lục soát ký ức.",
+            "effects": {
+              "tu_vi": 1350,
+              "linh_thach": 1000,
+              "reroll_token": 1,
+              "add_flags": ["tn5_chem_huyen_dong"]
+            }
+          },
+          "on_fail": {
+            "log": "Đối phương nổ tung ngọc phù phòng thân phản kích khiến vai áo ngươi rách toạc, phải tung thêm kiếm khí mới hạ gục nổi kẻ địch.",
+            "effects": {
+              "hp": -180,
+              "spirit": -60,
+              "gauge_key": "am_khi",
+              "gauge_delta": 15,
+              "add_flags": ["tn5_chem_dong"]
+            }
+          },
+          "on_fumble": {
+            "log": "Kim kiếm đối phương chém lệch sườn làm đổ máu tươi, ngươi phải mượn bóng ma khôi lỗi mới trói chặt được đối thủ.",
+            "effects": {
+              "hp": -260,
+              "spirit": -90,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 25
+            }
+          }
+        },
+        {
+          "label": "Sưu hồn Huyễn Đông, tìm kiếm tin tức Liễu Mi",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Ngươi bóp nát thiên linh Huyễn Đông moi sạch ký ức: cố nhân Liễu Mi ở Chu Tước Tinh năm xưa nay đã thành nghĩa nữ được lão tổ Huyễn gia đổi máu.",
+            "effects": {
+              "tu_vi": 800,
+              "rep_ma": 5,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_chem_huyen_dong"]
+            }
+          }
+        },
+        {
+          "label": "Đứng ngoài quan sát, để ba lão tổ nghênh chiến",
+          "on_success": {
+            "log": "Ba lão tổ Nhiễm gia hợp lực chống trả, chém giết tơi bời làm rung chuyển non sông trước khi phân định thắng bại.",
+            "effects": {
+              "tu_vi": 400,
+              "gauge_key": "am_khi",
+              "gauge_delta": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0655_van_huyen_tam_ma_loan",
+      "type": "threshold",
+      "title": "Ảo Ảnh Cố Nhân",
+      "weight": 15,
+      "text": "Liễu Mi áo trắng như tiên nữ giáng lâm Nhiễm Vân Tinh, thi triển Vạn Huyễn Thiên Ma Đạo câu hồn đoạt phách. Trước mắt ngươi, Lý Mộ Uyển mỉm cười dịu dàng, cha mẹ đứng bên thềm nhà gọi tên Thiết Trụ thuở nhỏ, Độn Thiên sư tôn ân cần dặn dò... Hàng ngàn bóng hình thân yêu ùa vào lồng ngực tựa như muốn châm ngòi ngọn lửa thiêu rụi đạo tâm ngươi.",
+      "trigger": {
+        "condition": "tam_ma >= 75"
+      },
+      "choices": [
+        {
+          "label": "Bóp nát ảo ảnh, giữ vững đạo tâm sắt đá",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 19
+          },
+          "on_success": {
+            "log": "Thứ nên tan thì hãy để nó tan! Ngươi lạnh lùng bóp nát luồng khói xanh trong lòng bàn tay, phá tan Vạn Huyễn Ma Đạo làm Liễu Mi thổ huyết lui bước.",
+            "effects": {
+              "tu_vi": 1200,
+              "ngo_tinh": 2,
+              "gauge_key": "tam_ma",
+              "gauge_delta": -45
+            }
+          },
+          "on_crit": {
+            "log": "Nguyên thần uẩn lôi bộc phát sấm sét đánh tan mọi tâm ma ảo giác, đạo tâm ngươi sáng quắc như gương cổ soi thấu vạn pháp.",
+            "effects": {
+              "tu_vi": 1700,
+              "khi_van": 2,
+              "reroll_token": 1
+            }
+          },
+          "on_fail": {
+            "log": "Tiếng gọi 'Thiết Trụ' của mẹ khiến tay ngươi run rẩy, một đạo ma diễm nhân cơ hội xộc vào tử phủ làm ho ra máu bầm.",
+            "effects": {
+              "hp": -220,
+              "spirit": -90,
+              "gauge_key": "tam_ma",
+              "gauge_delta": -15
+            }
+          },
+          "on_fumble": {
+            "log": "Chìm trong ảo ảnh Uyển Nhi, tâm ma bùng nổ dữ dội suýt nữa đảo lộn toàn bộ kinh mạch và đan điền.",
+            "effects": {
+              "hp": -320,
+              "spirit": -120,
+              "gauge_key": "am_khi",
+              "gauge_delta": 25
+            }
+          }
+        },
+        {
+          "label": "Đạo Hóa Hoàng Tuyền cuốn sạch ảo mộng trần thế",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Dòng sông Hoàng Tuyền cuồn cuộn dâng cao nuốt trọn mọi bóng hình giả dối, chôn vùi ma niệm dưới đáy nước u uất lạnh buốt.",
+            "effects": {
+              "tu_vi": 950,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_pha_van_huyen"]
+            }
+          }
+        },
+        {
+          "label": "Nhắm mắt tụng niệm thanh tâm chú nén chặt thức hải",
+          "on_success": {
+            "log": "Ngươi phong tỏa lục thức, dựa vào thể phách cứng rắn chịu đựng ma niệm cắn xé suốt canh giờ dài.",
+            "effects": {
+              "hp": -120,
+              "tu_vi": 600,
+              "gauge_key": "tam_ma",
+              "gauge_delta": -30
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0656_oan_anh_vuong_binh",
+      "type": "chain",
+      "title": "Máu Mủ Oán Anh",
+      "weight": 10,
+      "text": "Bị dồn vào đường cùng, Liễu Mi rút từ túi trữ vật ra một đạo hắc vụ gào thét thê lương mang oán khí ngút trời. Trong làn sương đen, một đôi mắt trẻ thơ đục ngầu chứa đầy hận thù nhìn chằm chằm ngươi, răng nhọn cắn rách ngón tay ngươi hút máu. Liễu Mi cười điên dại: 'Năm xưa ngươi hủy đạo tâm của ta, ta luyện đứa con của hai ta thành Oán Anh suốt trăm năm để nó giết cha nó!'. Trái tim ngươi co thắt nhói đau như bị búa tạ giáng trúng.",
+      "trigger": {
+        "min_realm": 4,
+        "max_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Để con cắn hút máu tươi, nén đau phong ấn Oán Anh",
+          "on_success": {
+            "log": "Ngươi không rút tay lại, ánh mắt dịu dàng nhìn đứa trẻ khẽ nói: 'Tên con là Vương Bình, cha sẽ giúp con tiêu trừ oán hận'. Hắc vụ được thu vào Thiên Nghịch.",
+            "effects": {
+              "hp": -150,
+              "tu_vi": 900,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 25,
+              "add_flags": ["tn5_nuoi_oan_anh_vuong_binh"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0666_mot_doi_dung_tu_dao",
+              "delay_turns": 2
+            }
+          }
+        },
+        {
+          "label": "Tung kiếm khí Lăng Thiên Hầu truy sát bức tử Liễu Mi",
+          "roll": {
+            "stat": "nhuc_than",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Cơn thịnh nộ bùng phát, một kiếm bá đạo của Lăng Thiên Hầu chém nát phân thân lão tổ Huyễn gia, ép Liễu Mi tan thành tro bụi để lại thuốc giải oán khí.",
+            "effects": {
+              "tu_vi": 1200,
+              "rep_ma": 6,
+              "gauge_key": "sat_y",
+              "gauge_delta": 30,
+              "add_flags": ["tn5_nuoi_oan_anh_vuong_binh"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0666_mot_doi_dung_tu_dao",
+              "delay_turns": 2
+            }
+          },
+          "on_crit": {
+            "log": "Kiếm khí xuyên phá hư không đuổi tới tận tổ trạch Huyễn gia chấn vỡ mật thất, khiến lão tổ Huyễn Vô Tình hồn phi phách tán ôm hận lui bước.",
+            "effects": {
+              "tu_vi": 1700,
+              "khi_van": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_nuoi_oan_anh_vuong_binh"]
+            }
+          },
+          "on_fail": {
+            "log": "Phân thân Huyễn Vô Tình kịp xuất thủ cứu thoát Liễu Mi qua vòng xoáy, dư ba đánh bật ngươi lùi lại chấn thương lồng ngực.",
+            "effects": {
+              "hp": -230,
+              "spirit": -80,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_nuoi_oan_anh_vuong_binh"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0666_mot_doi_dung_tu_dao",
+              "delay_turns": 2
+            }
+          },
+          "on_fumble": {
+            "log": "Lão tổ Huyễn gia tung chưởng ấn kích nổ vòng xoáy làm chấn thương nặng nề tử phủ, ngươi ôm lấy Oán Anh phun máu ngã gục.",
+            "effects": {
+              "hp": -320,
+              "spirit": -110,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 35
+            }
+          }
+        },
+        {
+          "label": "Đứng lặng nhìn tro bụi Liễu Mi tan biến theo gió thu",
+          "on_success": {
+            "log": "Nhặt lấy chiếc túi trữ vật chứa thuốc giải oán khí nàng để lại, nhân quả mấy trăm năm giữa ngươi và nàng rốt cuộc khép lại thành nắm đất lạnh.",
+            "effects": {
+              "tu_vi": 600,
+              "gauge_key": "tam_ma",
+              "gauge_delta": -20,
+              "add_flags": ["tn5_nuoi_oan_anh_vuong_binh"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0666_mot_doi_dung_tu_dao",
+              "delay_turns": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0659_thien_quy_tu_kinh_so",
+      "type": "one_off",
+      "title": "Dọa Lui Thiên Quỳ",
+      "weight": 7,
+      "text": "Trên đường tới Thiên Huyễn Tinh diệt cỏ tận gốc, lão tổ Âm Hư Thiên Quỳ Tử của Thiên gia ngồi xếp bằng giữa tinh không chắn đường, đòi ngươi nộp khôi lỗi và bái kiến. Ngươi vung tay áo thả Lôi Thú gầm vang cắn nuốt sạch sành sanh phù văn sấm sét của lão. Nhìn thấy Lôi Thú độc môn của Lôi Tiên Điện, sắc mặt lão giả đại biến, quỳ sụp xuống van xin tha mạng.",
+      "trigger": {
+        "min_realm": 5,
+        "max_realm": 6
+      },
+      "choices": [
+        {
+          "label": "Đòi hỏi Tiên Ngọc bồi thường rồi đuổi lão rời đi",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Ngươi lạnh lùng đòi Tiên Ngọc làm lộ phí, Thiên Quỳ Tử run rẩy dâng trọn túi trữ vật đầy Tiên Ngọc rồi quay đầu bỏ chạy không dám can dự.",
+            "effects": {
+              "tu_vi": 900,
+              "linh_thach": 2000,
+              "rep_giang_ho": 5
+            }
+          },
+          "on_crit": {
+            "log": "Khí thế của ngươi đè bẹp hoàn toàn đạo tâm của đối phương, khiến Thiên Gia lập tức cắt đứt mọi liên minh với Huyễn gia bảo toàn tính mạng.",
+            "effects": {
+              "tu_vi": 1300,
+              "linh_thach": 3000,
+              "reroll_token": 1
+            }
+          },
+          "on_fail": {
+            "log": "Lão giả do dự chần chừ, ngươi phải tung thêm một tia lôi uy mới ép được lão ném túi Tiên Ngọc lui bước.",
+            "effects": {
+              "linh_thach": 1200,
+              "gauge_key": "am_khi",
+              "gauge_delta": 10
+            }
+          },
+          "on_fumble": {
+            "log": "Phù văn lão đánh lén suýt quẹt trúng góc áo, ngươi phải dùng khôi lỗi gạt phăng ám khí mới đẩy lui được lão.",
+            "effects": {
+              "hp": -140,
+              "spirit": -50,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Dùng khí tức Cổ Thần chấn nhiếp tận linh hồn đối phương",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Một tia áp lực thượng cổ tỏa ra từ mắt ngươi khiến Thiên Quỳ Tử kinh hồn bạt vía, lập tức lập lời thề tuyệt không nhúng tay vào ân oán.",
+            "effects": {
+              "tu_vi": 850,
+              "rep_ma": 4,
+              "gauge_key": "am_khi",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Thẳng tiến xông thẳng vào tinh cầu không cần giải thích",
+          "on_success": {
+            "log": "Ngươi cưỡi Lôi Thú xé toạc tinh không lao thẳng vào Thiên Huyễn Tinh, bỏ mặc lão giả đứng chết trân ngoài màn sương.",
+            "effects": {
+              "tu_vi": 500,
+              "than_phap": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0662_tan_ma_xuat_the_pha_tien",
+      "type": "variant",
+      "title": "Ma Thôn Tiên Ảnh",
+      "weight": 3,
+      "text": "Trước tổ trạch Huyễn gia, đại trận hộ tộc vừa vỡ nát thì lão tổ Huyễn Vô Tình thỉnh ra Phúc Trạch Ngọc Giản của tiên tổ thượng cổ. Hư ảnh Tiên Nhân giáng thế mang tiên lực chuyển hóa từ linh mạch cả tinh cầu đè bẹp muôn loài. Lúc sinh tử treo sợi tóc, ngươi thả hồn Tán Ma trong tử phủ ra, giao ước trả tự do để ma đầu nhập thể đánh một trận diệt tiên.",
+      "trigger": {
+        "require_paths": ["quy_tu"],
+        "min_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Điều khiển Tán Ma thi triển Trừu Tinh Chi Hồn nuốt trọn tiên ảnh",
+          "roll": {
+            "stat": "nhuc_than",
+            "dc": 19
+          },
+          "on_success": {
+            "log": "Ma trảo khổng lồ rút trọn tinh hồn Thiên Huyễn Tinh đối chọi với tiên lực! Trong tiếng nổ kinh thiên, tiên ảnh vỡ tan, Tán Ma nuốt chửng Huyễn Vô Tình rồi cuồng tiếu bay đi.",
+            "effects": {
+              "tu_vi": 1600,
+              "nhuc_than": 2,
+              "rep_ma": 6,
+              "gauge_key": "am_khi",
+              "gauge_delta": 35,
+              "add_flags": ["tn5_tan_ma_tro_chien"]
+            }
+          },
+          "on_crit": {
+            "log": "Trận chiến bước thứ hai khai mở cho ngươi cánh cửa thông thiên! Ma đạo dung hợp hoàn mỹ, tước đoạt toàn bộ kho báu Huyễn gia không sót một mảnh.",
+            "effects": {
+              "tu_vi": 2200,
+              "linh_thach": 4000,
+              "ngo_tinh": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_tan_ma_tro_chien"]
+            }
+          },
+          "on_fail": {
+            "log": "Xung kích rút hồn làm rách toạc cơ bắp toàn thân, nhục thân ngươi trọng thương nhưng tiên ảnh và kẻ thù cũng đã tan thành tro bụi.",
+            "effects": {
+              "hp": -250,
+              "spirit": -90,
+              "gauge_key": "am_khi",
+              "gauge_delta": 25,
+              "add_flags": ["tn5_tan_ma_tro_chien"]
+            }
+          },
+          "on_fumble": {
+            "log": "Tán Ma phản phệ suýt nuốt trọn thức hải ngươi trước khi rời xác, để lại chấn thương nguyên thần trầm trọng.",
+            "effects": {
+              "hp": -350,
+              "spirit": -130,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 35
+            }
+          }
+        },
+        {
+          "label": "Tung Trảm La Quyết chém đứt quy tắc tiên trận",
+          "on_success": {
+            "log": "Một nhát chém chém đứt dòng luân chuyển tiên lực, phối hợp ma đầu xé tan hư ảnh tiên nhân thành bụi mây mù.",
+            "effects": {
+              "tu_vi": 1100,
+              "than_thuc": 1,
+              "add_flags": ["tn5_tan_ma_tro_chien"]
+            }
+          }
+        },
+        {
+          "label": "Bảo toàn tộc nhân Huyễn gia, chỉ trảm lão tổ",
+          "on_success": {
+            "log": "Ngươi nén sát nghiệp, buông tha đám tộc nhân run rẩy, thu gọn di vật của Huyễn Vô Tình rồi quay lưng bước vào tinh không.",
+            "effects": {
+              "tu_vi": 800,
+              "rep_chinh": 5,
+              "add_flags": ["tn5_tan_ma_tro_chien"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0666_mot_doi_dung_tu_dao",
+      "type": "chain",
+      "title": "Một Đời Không Tu Đạo",
+      "weight": 10,
+      "text": "Tại Lạc Nguyệt Thôn thanh bình ở Nhiễm Vân Tinh, ngươi hóa thân làm thợ mộc phàm trần nuôi nấng con trai Vương Bình suốt mười mấy năm. Đêm đêm dùng thần thông sấm sét xoa dịu oán khí trong linh hồn con, ngày ngày bầu bạn bên khúc gỗ chạm khắc. Dưới ánh trăng rọi qua hiên tranh, cậu bé Vương Bình mười sáu tuổi ngước nhìn ngươi khẽ hỏi: 'Cha, sao người không cho con học tiên pháp của ông Tôn?'.",
+      "trigger": {
+        "require_flags": ["tn5_nuoi_oan_anh_vuong_binh"],
+        "min_realm": 4,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Nén bi ai vào lòng, kiên quyết cấm con bước vào tiên lộ",
+          "on_success": {
+            "log": "Ngươi xoa đầu con, trầm giọng: 'Tu đạo không thích hợp với con, cha muốn con sống một đời bình phàm an ổn'. Nỗi đau giấu kín dưới làn nước mắt.",
+            "effects": {
+              "tu_vi": 800,
+              "gauge_key": "am_khi",
+              "gauge_delta": -25,
+              "add_flags": ["tn5_cam_con_tu_dao"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0680_sinh_tu_luan_hoi_binh_nhi",
+              "delay_turns": 2
+            }
+          }
+        },
+        {
+          "label": "Dắt con đi khắp danh sơn đại hải tôi rèn ý chí phàm trần",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Tám năm trèo đèo lội suối, ngắm mây trôi sóng cuộn, tâm linh Vương Bình thăng hoa vượt bậc, xua tan gần hết oán khí bẩm sinh mà không cần tu luyện.",
+            "effects": {
+              "tu_vi": 1200,
+              "ngo_tinh": 2,
+              "gauge_key": "am_khi",
+              "gauge_delta": -35,
+              "add_flags": ["tn5_cam_con_tu_dao"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0680_sinh_tu_luan_hoi_binh_nhi",
+              "delay_turns": 2
+            }
+          },
+          "on_crit": {
+            "log": "Đứng trên đỉnh núi nhìn ráng chiều đỏ rực, tình phụ tử hòa vào thiên địa vô biên, giúp ngươi đốn ngộ trọn vẹn chữ Sinh trong vòng luân hồi.",
+            "effects": {
+              "tu_vi": 1800,
+              "ngo_tinh": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_cam_con_tu_dao"]
+            }
+          },
+          "on_fail": {
+            "log": "Ánh mắt khao khát phi kiếm của con trai cứa nhói tim ngươi, chuyến đi kết thúc trong sự trầm mặc lặng lẽ của hai cha con.",
+            "effects": {
+              "hp": -80,
+              "spirit": -40,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 15,
+              "add_flags": ["tn5_cam_con_tu_dao"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0680_sinh_tu_luan_hoi_binh_nhi",
+              "delay_turns": 2
+            }
+          },
+          "on_fumble": {
+            "log": "Một tia oán khí bộc phát trong đêm đông lạnh giá suýt làm rạn nứt tâm mạch đứa trẻ, ngươi thức trắng đêm vận lôi uy cứu mạng.",
+            "effects": {
+              "hp": -160,
+              "spirit": -70,
+              "gauge_key": "am_khi",
+              "gauge_delta": 25
+            }
+          }
+        },
+        {
+          "label": "Cho con ba mươi năm phú quý đỉnh cao nhân gian",
+          "on_success": {
+            "log": "Ngươi thả khôi lỗi hộ thân để Vương Bình chinh chiến sa trường thành tựu hoàng đế Thiên Hành Đế Quốc, nếm đủ mùi vinh hoa trần thế.",
+            "effects": {
+              "tu_vi": 900,
+              "rep_giang_ho": 5,
+              "add_flags": ["tn5_cam_con_tu_dao"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0680_sinh_tu_luan_hoi_binh_nhi",
+              "delay_turns": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0670_tuu_lau_trung_nien_quy_uy",
+      "type": "one_off",
+      "title": "Chén Rượu Tĩnh Nhã Hiên",
+      "weight": 7,
+      "text": "Tại tửu lâu Tĩnh Nhã Hiên ở Kỳ Thủy Thành, gã công tử áo tím Vân Vô Phong buông lời cười nhạo tướng mạo tuấn tú của Vương Bình, lão trưởng lão Kết Đan đi cùng thậm chí vung đũa định phế bỏ hai tay con ngươi. Ngươi đang uống rượu khẽ ngước mắt lên, một ánh nhìn lạnh lẽo như sương giá vạn năm trực tiếp đâm thủng mi tâm lão giả Kết Đan.",
+      "trigger": {
+        "min_realm": 4,
+        "max_realm": 5
+      },
+      "choices": [
+        {
+          "label": "Một ánh mắt chấn vỡ Kim Đan, cảnh cáo toàn thành",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 17
+          },
+          "on_success": {
+            "log": "Ánh mắt như lưỡi đao vô hình nghiền nát đan điền lão giả hộc máu tươi ngã quỵ. Ba vị Nguyên Anh sau đó ập tới cũng bị khí thế ngươi ép lùi không dám thở mạnh.",
+            "effects": {
+              "tu_vi": 700,
+              "than_thuc": 1,
+              "rep_giang_ho": 4
+            }
+          },
+          "on_crit": {
+            "log": "Một ánh nhìn định đoạn càn khôn! Không chỉ phá đan, khí thế bễ nghễ còn khiến cả Tôn Khải Minh run rẩy đến bái tạ dâng lễ chuộc tội.",
+            "effects": {
+              "tu_vi": 1050,
+              "linh_thach": 1000,
+              "reroll_token": 1
+            }
+          },
+          "on_fail": {
+            "log": "Đan khí của lão giả nổ văng làm vỡ nát bàn ghế xung quanh, ngươi thong dong đứng dậy dắt tay Vương Bình bước ra khỏi lầu.",
+            "effects": {
+              "spirit": -20,
+              "linh_thach": -50
+            }
+          },
+          "on_fumble": {
+            "log": "Tiếng hét thảm của lão giả làm kinh động tu sĩ tuần thành, ngươi phải vung tay áo cuốn gió xua tan đám đông mở lối.",
+            "effects": {
+              "hp": -60,
+              "gauge_key": "am_khi",
+              "gauge_delta": 10
+            }
+          }
+        },
+        {
+          "label": "Tác thành nhân duyên cho Vương Bình và nữ tu Thanh Nghi",
+          "on_success": {
+            "log": "Nhận thấy sự lương thiện của nữ tử Thanh Nghi, ngươi âm thầm cứu nàng khỏi cạm bẫy gia tộc, tác thành cho nàng bầu bạn bên cạnh Vương Bình.",
+            "effects": {
+              "tu_vi": 500,
+              "rep_chinh": 4,
+              "add_flags": ["tn5_thanh_nghi_theo_vuong_binh"]
+            }
+          }
+        },
+        {
+          "label": "Bình thản uống cạn chén rượu rồi dắt con rời đi",
+          "on_success": {
+            "log": "Ngươi buông một câu 'Chỉ lần này, không có lần sau' rồi dắt Vương Bình cất bước rời quán rượu trong sự chết lặng của chư phái.",
+            "effects": {
+              "tu_vi": 400,
+              "gauge_key": "am_khi",
+              "gauge_delta": -10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0678_loi_dao_tu_huyet_chien",
+      "type": "one_off",
+      "title": "Chém Sứ Giả Lôi Điện",
+      "weight": 8,
+      "text": "Sứ giả cấp hai của Lôi Tiên Điện là Lôi Đạo Tử cưỡi Lôi Thú giáng lâm Nhiễm Vân Tinh, phóng thần thức làm chấn thương Vương Bình đang hấp hối. Chạm phải nghịch lân phụ tử, ngươi tóc bạc bay múa giữa tầng mây, lôi uy nguyên thần bùng nổ vượt cấp chiến đấu với cường giả Âm Hư. Đối phương thi triển Nguyên Lực Lôi Đỉnh biến trời đất thành lò luyện khổng lồ hòng luyện hóa ngươi.",
+      "trigger": {
+        "min_realm": 5,
+        "max_realm": 6
+      },
+      "choices": [
+        {
+          "label": "Mở phong ấn thứ ba Xạ Thần Xa, Trảm La Quyết phá đỉnh",
+          "roll": {
+            "stat": "nhuc_than",
+            "dc": 19
+          },
+          "on_success": {
+            "log": "Tia sét đen hủy diệt bùng nổ cùng hai nhát Trảm La Quyết chém nát lôi đỉnh trời đất! Lôi Đạo Tử nôn máu tháo chạy bị ngươi truy sát đoạt lệnh bài.",
+            "effects": {
+              "tu_vi": 1500,
+              "can_co": 1,
+              "rep_ma": 5,
+              "add_flags": ["tn5_danh_bai_loi_dao_tu"]
+            }
+          },
+          "on_crit": {
+            "log": "Đại ấn mảnh vỡ giáng thế đè bẹp hoàn toàn nguyên lực của Lôi Đạo Tử, thu trọn ngọc giản Lôi Nguyên Thuật cùng túi trữ vật đầy Tiên Ngọc.",
+            "effects": {
+              "tu_vi": 2200,
+              "linh_thach": 5000,
+              "ngo_tinh": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_danh_bai_loi_dao_tu"]
+            }
+          },
+          "on_fail": {
+            "log": "Trảm La Quyết tiêu hao cạn kiệt nguyên lực làm ngươi ho khan ra huyết ứ, nhưng đối phương cũng gãy nát xương sườn cuống cuồng đào tẩu.",
+            "effects": {
+              "hp": -240,
+              "spirit": -90,
+              "gauge_key": "linh_luc_loan",
+              "gauge_delta": 25,
+              "add_flags": ["tn5_danh_bai_loi_dao_tu"]
+            }
+          },
+          "on_fumble": {
+            "log": "Lôi hỏa phản chấn đánh rách bả vai phải, nguyên thần suýt nữa rơi rớt cảnh giới trước khi kịp phá tan lôi đỉnh.",
+            "effects": {
+              "hp": -340,
+              "spirit": -120,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 30
+            }
+          }
+        },
+        {
+          "label": "Nguyên Thần Thái Cổ Lôi Long nuốt sạch lôi kiếp của đối phương",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Lôi Chi Nguyên Thần há miệng nuốt gọn sấm sét thiên địa, dập tắt ngọn lửa thiêu đốt và cướp luôn con Lôi Thú của đối phương.",
+            "effects": {
+              "tu_vi": 1300,
+              "than_thuc": 1,
+              "gauge_key": "am_khi",
+              "gauge_delta": -20,
+              "add_flags": ["tn5_danh_bai_loi_dao_tu"]
+            }
+          }
+        },
+        {
+          "label": "Dùng phù văn tám nét Điểm Tiên Bút oanh kích phá vỡ lồng giam",
+          "on_success": {
+            "log": "Bát nét kim phù rực rỡ như mặt trời xé toạc đại đỉnh, đưa Vương Bình và Thanh Nghi lui về vùng an toàn.",
+            "effects": {
+              "tu_vi": 900,
+              "linh_thach": 800,
+              "add_flags": ["tn5_danh_bai_loi_dao_tu"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0680_sinh_tu_luan_hoi_binh_nhi",
+      "type": "chain",
+      "title": "Tàn Đèn Sinh Tử",
+      "weight": 10,
+      "text": "Bảy mươi hai tuổi, Vương Bình nằm bên bếp lửa tàn, nhìn hàng trăm bức tượng gỗ khắc bóng dáng ngươi suốt một đời. Hắn hiểu ra thân xác mình chỉ là kiếm khí do ngươi dùng tiên thuật duy trì, mỉm cười thanh thản: 'Cha ơi, con sớm đã tha thứ cho người rồi... kiếp sau con lại làm con của cha...'. Kiếm khí tan biến, linh hồn thuần khiết của con trai hiện ra giữa hai hàng lệ nóng của ngươi.",
+      "trigger": {
+        "require_flags": ["tn5_cam_con_tu_dao"],
+        "min_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Ôm trọn đốm linh hồn con vào Thiên Nghịch bên cạnh Uyển Nhi",
+          "on_success": {
+            "log": "Sợi oán khí cuối cùng tan biến, ngươi nhẹ nhàng đưa linh hồn con trai vào viên châu cạnh Lý Mộ Uyển: 'Từ nay về sau, mẹ của con là Uyển Nhi...'.",
+            "effects": {
+              "tu_vi": 1500,
+              "ngo_tinh": 2,
+              "gauge_key": "tam_ma",
+              "gauge_delta": -50,
+              "add_flags": ["tn5_vuong_binh_vien_tich"]
+            }
+          }
+        },
+        {
+          "label": "Dung hợp tình phụ tử, đẩy ý cảnh Sinh Tử lên Đại Viên Mãn",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 19
+          },
+          "on_success": {
+            "log": "Một kiếp phàm nhân khép lại, mái tóc hoa râm của ngươi chậm rãi đen nhánh trở lại. Đạo tâm viên mãn tuyệt đối, chính thức bước chân lên Vấn Đỉnh Đại Viên Mãn!",
+            "effects": {
+              "tu_vi": 2000,
+              "ngo_tinh": 2,
+              "khi_van": 1,
+              "add_flags": ["tn5_vuong_binh_vien_tich"]
+            }
+          },
+          "on_crit": {
+            "log": "Tình sâu không hối hận! Nhân quả ý cảnh từ trong bi thương tột cùng thăng hoa thành thực chất, phá tan mọi gông cùm trần thế.",
+            "effects": {
+              "tu_vi": 2600,
+              "ngo_tinh": 3,
+              "reroll_token": 1,
+              "add_flags": ["tn5_vuong_binh_vien_tich"]
+            }
+          },
+          "on_fail": {
+            "log": "Nỗi đau mất con xé nát lồng ngực làm ngươi quỳ gục bên đống tro tàn, phải mất nhiều ngày mới gượng dậy thu hồi tàn hồn.",
+            "effects": {
+              "hp": -150,
+              "spirit": -80,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_vuong_binh_vien_tich"]
+            }
+          },
+          "on_fumble": {
+            "log": "Bi thương quá độ dẫn động tâm ma suýt nữa đánh nát đạo cơ vừa thành hình, máu tươi trào ướt vạt áo.",
+            "effects": {
+              "hp": -250,
+              "spirit": -110,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 30
+            }
+          }
+        },
+        {
+          "label": "Thu nhận linh hồn Thanh Nghi không hối hận cùng đi",
+          "on_success": {
+            "log": "Thanh Nghi rơi lệ quỳ lạy xin theo cùng kiếp hoàng tuyền, ngươi thở dài thu phách nàng vào ngọc bội để đôi trẻ mãi bên nhau.",
+            "effects": {
+              "tu_vi": 800,
+              "rep_chinh": 4,
+              "add_flags": ["tn5_vuong_binh_vien_tich"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0682_le_luyen_de_nhi_tien_ve",
+      "type": "one_off",
+      "title": "Ngân Cực Tiên Thể",
+      "weight": 7,
+      "text": "Bắt sống Lôi Đạo Tử mang về tinh cầu bỏ hoang, ngươi rút khoáng thạch kim loại dưới lòng đất hòa cùng lôi đình để cải tạo nhục thân lão thành Đệ Nhị Tiên Vệ. Quá trình dung hợp nguyên thần cuối cùng gặp sự bài xích mãnh liệt dẫn tới thất bại, nhưng ngươi quyết đoán chặt đứt liên kết, giữ lại được cỗ nhục thân đạt tới Ngân Cực đỉnh phong cứng như kim cương.",
+      "trigger": {
+        "min_realm": 5,
+        "max_realm": 6
+      },
+      "choices": [
+        {
+          "label": "Dùng Cổ Thần Quyết tôi luyện nhục thân khôi lỗi",
+          "roll": {
+            "stat": "nhuc_than",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Nhục thân Ngân Cực tuy không có linh tính tự chủ, nhưng sức mạnh thân xác vượt xa tu sĩ Dương Thực, trở thành chiếc khiên chắn vô giá của ngươi.",
+            "effects": {
+              "tu_vi": 900,
+              "nhuc_than": 1,
+              "can_co": 1,
+              "add_flags": ["tn5_co_nhuc_than_ngan_cuc"]
+            }
+          },
+          "on_crit": {
+            "log": "Ngân mang chói lòa hòa quyện khí tức viễn cổ, nhục thân khôi lỗi biến thành binh khí sát phạt đáng sợ bậc nhất.",
+            "effects": {
+              "tu_vi": 1300,
+              "khi_van": 1,
+              "reroll_token": 1,
+              "add_flags": ["tn5_co_nhuc_than_ngan_cuc"]
+            }
+          },
+          "on_fail": {
+            "log": "Phản lực từ thi thể nứt vỡ đánh chấn động cánh tay phải, ngươi đành thu hồi khôi lỗi vào túi trữ vật tiếp tục điều dưỡng.",
+            "effects": {
+              "hp": -140,
+              "spirit": -50,
+              "gauge_key": "linh_luc_loan",
+              "gauge_delta": 15
+            }
+          },
+          "on_fumble": {
+            "log": "Lôi quang nổ ngược làm nứt vỡ một góc đan điền, khiến ngươi mất nửa tháng điều tức mới đẩy hết tạp khí ra ngoài.",
+            "effects": {
+              "hp": -220,
+              "spirit": -80,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 22
+            }
+          }
+        },
+        {
+          "label": "Luyện hóa Lôi Nguyên Thuật tìm cách hấp thu nguyên lực",
+          "on_success": {
+            "log": "Khắc ghi bí thuật từ ngọc giản của Lôi Đạo Tử, ngươi nắm được cách rút thiên địa nguyên lực từ thiên lôi để nuôi dưỡng nguyên thần.",
+            "effects": {
+              "tu_vi": 800,
+              "than_thuc": 1,
+              "add_flags": ["tn5_co_loi_nguyen_thuat"]
+            }
+          }
+        },
+        {
+          "label": "Tĩnh tâm đả tọa, hấp thu lượng lớn Tiên Ngọc của đối phương",
+          "on_success": {
+            "log": "Mở túi trữ vật của Lôi Đạo Tử, lượng Tiên Ngọc khổng lồ như núi giúp ngươi giải tỏa cơn khát nguyên khí bấy lâu nay.",
+            "effects": {
+              "tu_vi": 700,
+              "linh_thach": 3000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0684_van_dinh_dai_vien_man",
+      "type": "milestone",
+      "title": "Viên Mãn Bước Đầu",
+      "weight": 12,
+      "text": "Trên vùng hoang mạc vạn dặm của tinh cầu bỏ hoang, gần ba mươi vạn Tiên Ngọc xếp thành đại trận sụp đổ đồng loạt. Cơn bão tiên lực cuộn trào nuốt chửng đất trời, ngươi uống cạn ngụm Tiên Dịch cay nồng cuối cùng, mặc cho sóng tiên cuồn cuộn đẩy tung mọi nút thắt kinh mạch, chính thức bước lên đỉnh cao Vấn Đỉnh Đại Viên Mãn — chạm tay vào ngưỡng cửa bước thứ hai!",
+      "trigger": {
+        "min_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Vẽ phù văn tám nét, kiểm nghiệm cực hạn tiên uy",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 19
+          },
+          "on_success": {
+            "log": "Bát nét kim phù tỏa sáng chói lọi như mặt trời giữa trưa, khí thế áp đảo hoàn toàn mọi cường giả dưới bước thứ hai.",
+            "effects": {
+              "tu_vi": 1500,
+              "ngo_tinh": 2,
+              "rep_giang_ho": 6,
+              "add_flags": ["tn5_van_dinh_vien_man"]
+            }
+          },
+          "on_crit": {
+            "log": "Nét bút như rồng bay phượng múa kết nối thiên địa, nguyên lực trong người đạt tới cảnh giới thông suốt không còn tì vết.",
+            "effects": {
+              "tu_vi": 2200,
+              "khi_van": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_van_dinh_vien_man"]
+            }
+          },
+          "on_fail": {
+            "log": "Tiên lực quá cuồng bạo làm phù văn rạn nứt sớm, nhưng cảnh giới Vấn Đỉnh Đại Viên Mãn đã vững vàng trong tử phủ.",
+            "effects": {
+              "hp": -160,
+              "spirit": -60,
+              "gauge_key": "linh_luc_loan",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_van_dinh_vien_man"]
+            }
+          },
+          "on_fumble": {
+            "log": "Sóng xung kích nổ tung hất văng ngươi ra ngoài hoang mạc, phải điều tức nhiều canh giờ mới ổn định được đan điền.",
+            "effects": {
+              "hp": -250,
+              "spirit": -90,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 25
+            }
+          }
+        },
+        {
+          "label": "Cưỡi Ngân Giác Lôi Thú xuất thế, tìm kiếm Lôi Đỉnh",
+          "on_success": {
+            "log": "Lôi Thú gầm vang xé gió đưa ngươi bay vút vào tinh không La Thiên, nhắm thẳng tới đại hội tranh đoạt Lôi Đỉnh.",
+            "effects": {
+              "tu_vi": 900,
+              "than_phap": 1,
+              "add_flags": ["tn5_van_dinh_vien_man"]
+            }
+          }
+        },
+        {
+          "label": "Thu liễm khí tức vào trong kén lôi đình tĩnh dưỡng",
+          "on_success": {
+            "log": "Ngươi nén lại sắc bén, ẩn mình giữa tầng sấm sét củng cố đạo niệm trước khi bước chân vào trận chiến sinh tử mới.",
+            "effects": {
+              "tu_vi": 600,
+              "can_co": 1,
+              "add_flags": ["tn5_van_dinh_vien_man"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0686_mao_danh_loi_tien_su_gia",
+      "type": "one_off",
+      "title": "Càn Quét Thăng Tiên Quả",
+      "weight": 7,
+      "text": "Ngồi trên lưng Ngân Giác Lôi Thú giáng lâm Thiên Huyễn Tinh, ngươi giơ lệnh bài Lôi Tiên giả mạo chấn nhiếp quần hùng. Nhìn thấy Lôi Thú độc môn, gia chủ Huyễn Phong Thần và Thiên Quỳ Tử đều cúi rạp dâng trọn số Thăng Tiên Quả gia tộc tích lũy ngàn năm hòng mưu cầu sự che chở của ngươi trong ngày mở Lôi Chi Tiên Giới.",
+      "trigger": {
+        "min_realm": 5,
+        "max_realm": 6
+      },
+      "choices": [
+        {
+          "label": "Dọa dẫm uy phong, càn quét toàn bộ Thăng Tiên Quả Bắc Vực",
+          "roll": {
+            "stat": "khi_van",
+            "dc": 18
+          },
+          "on_success": {
+            "log": "Uy danh Lôi Tiên Sứ Giả vang dội khắp các tinh cầu phụ cận, ngươi thu được lượng lớn Thăng Tiên Quả đủ để gây mê quái thú Vọng Nguyệt.",
+            "effects": {
+              "tu_vi": 1000,
+              "linh_thach": 1500,
+              "khi_van": 1,
+              "add_flags": ["tn5_thu_thang_tien_qua"]
+            }
+          },
+          "on_crit": {
+            "log": "Các gia tộc tranh nhau nịnh nọt dâng tặng đan dược quý hiếm, mở đường cho ngươi chuẩn bị trọn vẹn kế hoạch đoạt bảo.",
+            "effects": {
+              "tu_vi": 1500,
+              "linh_thach": 2500,
+              "reroll_token": 1,
+              "add_flags": ["tn5_thu_thang_tien_qua"]
+            }
+          },
+          "on_fail": {
+            "log": "Một vài lão quái sinh nghi thăm dò, ngươi phải điều động sừng Lôi Thú giáng sét uy hiếp mới thu đủ số quả cần thiết.",
+            "effects": {
+              "hp": -100,
+              "spirit": -40,
+              "gauge_key": "am_khi",
+              "gauge_delta": 10,
+              "add_flags": ["tn5_thu_thang_tien_qua"]
+            }
+          },
+          "on_fumble": {
+            "log": "Hộ trận của đại tộc phản chấn suýt làm hất văng Lôi Thú, ngươi phải nhanh chóng thu quả rời đi trước khi bại lộ thân phận.",
+            "effects": {
+              "hp": -180,
+              "spirit": -70,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 20
+            }
+          }
+        },
+        {
+          "label": "Hứa hẹn che chở cho Thiên Gia khi thông đạo mở ra",
+          "on_success": {
+            "log": "Nhận lấy một nửa số quả của Thiên Gia, ngươi để lại ngọc giản hứa hẹn tương trợ rồi lập tức bay về Vân Hà Tinh.",
+            "effects": {
+              "tu_vi": 700,
+              "rep_giang_ho": 3,
+              "add_flags": ["tn5_thu_thang_tien_qua"]
+            }
+          }
+        },
+        {
+          "label": "Lặng lẽ rút lui khi gom đủ lượng quả cần thiết",
+          "on_success": {
+            "log": "Không nán lại chuốc lấy nghi ngờ, ngươi vỗ đầu Lôi Thú xé gió rời khỏi vùng trời Thiên Huyễn Tinh.",
+            "effects": {
+              "tu_vi": 500,
+              "than_phap": 1,
+              "add_flags": ["tn5_thu_thang_tien_qua"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0689_rut_xuong_vong_nguyet",
+      "type": "chain",
+      "title": "Bẫy Ngủ Rút Xương",
+      "weight": 10,
+      "text": "Lặn sâu vào lòng Vân Hà Tinh thực chất là cự thú Vọng Nguyệt ngàn dặm đang ngủ say, ngươi nghiền nát nước ép Thăng Tiên Quả rót vào gốc từng chiếc xúc tu khiến cự thú rơi vào cơn mê hưng phấn. Đứng trước đoạn Kim Viêm xương sống khổng lồ lấp lánh như dãy núi, ngươi điều động Hoàng Tuyền Chi Lực bấu chặt hai đầu gân cốt, gân xanh nổi rộp chuẩn bị rút phăng xương bảo.",
+      "trigger": {
+        "require_flags": ["tn5_thu_thang_tien_qua"],
+        "min_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Vận lực Hoàng Tuyền, bứng trọn dãy xương Kim Viêm",
+          "roll": {
+            "stat": "nhuc_than",
+            "dc": 19
+          },
+          "on_success": {
+            "log": "Tiếng ầm ầm long trời lở đất! Ngươi vác nửa đoạn xương Vọng Nguyệt dài ngàn dặm lên vai xé toạc mặt đất lao vút lên bầu trời tinh không.",
+            "effects": {
+              "tu_vi": 1500,
+              "nhuc_than": 2,
+              "gauge_key": "am_khi",
+              "gauge_delta": 30,
+              "add_flags": ["tn5_co_xuong_vong_nguyet"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0693_co_than_nhat_chi_huy_than",
+              "delay_turns": 2
+            }
+          },
+          "on_crit": {
+            "log": "Tiên Vệ hỗ trợ vác trọn nửa khúc xương còn lại, sức mạnh Cổ Thần bộc phát giúp ngươi bay thẳng qua tầng sương mù Vân Hà Tinh an toàn.",
+            "effects": {
+              "tu_vi": 2200,
+              "khi_van": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_co_xuong_vong_nguyet"]
+            }
+          },
+          "on_fail": {
+            "log": "Xương quá nặng xé rách cơ bắp vai, ngươi nôn máu tươi nhưng vẫn cắn răng ôm chặt nửa đoạn xương phóng vọt lên trên.",
+            "effects": {
+              "hp": -240,
+              "spirit": -90,
+              "gauge_key": "am_khi",
+              "gauge_delta": 25,
+              "add_flags": ["tn5_co_xuong_vong_nguyet"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0693_co_than_nhat_chi_huy_than",
+              "delay_turns": 2
+            }
+          },
+          "on_fumble": {
+            "log": "Cơn đau làm Vọng Nguyệt cựa mình đập sập hang ngầm vùi lấp ngươi, máu huyết nghịch lưu chịu trọng thương.",
+            "effects": {
+              "hp": -350,
+              "spirit": -120,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 35
+            }
+          }
+        },
+        {
+          "label": "Tận dụng cơ hội bứng chiếc đại đỉnh Cổ Thần kẹt trong hang",
+          "on_success": {
+            "log": "Nhìn thấy đại đỉnh mà năm xưa Tham Lang bị kẹt bỏ lại, ngươi tiện tay vung kiếm khí chém đứt xúc tu giật đỉnh tháo chạy.",
+            "effects": {
+              "tu_vi": 900,
+              "linh_thach": 1200,
+              "add_flags": ["tn5_co_xuong_vong_nguyet"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0693_co_than_nhat_chi_huy_than",
+              "delay_turns": 2
+            }
+          }
+        },
+        {
+          "label": "Bỏ bớt phân nửa khúc xương để tăng tốc độ bỏ trốn",
+          "on_success": {
+            "log": "Biết tham thì thâm, ngươi chém đứt bớt một nửa khúc xương ném lại kìm chân cự thú, vác phần còn lại bay vọt ra ngoài.",
+            "effects": {
+              "tu_vi": 700,
+              "than_phap": 1,
+              "add_flags": ["tn5_co_xuong_vong_nguyet"]
+            },
+            "queue_event": {
+              "id": "pham_tn5_ch0693_co_than_nhat_chi_huy_than",
+              "delay_turns": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0693_co_than_nhat_chi_huy_than",
+      "type": "chain",
+      "title": "Cổ Thần Nhất Chỉ",
+      "weight": 10,
+      "text": "Mất xương đau đớn xé ruột xé gan, cự thú Vọng Nguyệt gầm lên tiếng Cổ Thần viễn cổ rúng động tinh không, triệu hoán ra một ngón tay Cổ Thần khổng lồ trăm trượng giáng thẳng xuống. Tham Lang đội Tiên Đế Quan bị đánh văng nôn máu rơi mất vương miện và bình phong Sơn Hà Đồ; ngón tay vô tình chuyển hướng đâm sầm thẳng vào ngực phân thân ngươi.",
+      "trigger": {
+        "require_flags": ["tn5_co_xuong_vong_nguyet"],
+        "min_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Tung kiếm khí Lăng Thiên, chịu nát nhục thân đoạt bảo vật tẩu thoát",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 19
+          },
+          "on_success": {
+            "log": "Nhục thân phân thân vỡ nát thành tro bụi nhưng tầng màng nguyên thần được xé toạc! Nguyên Thần Lôi Long câu trọn Sơn Hà Đồ và Tiên Đế Quan của Tham Lang xé gió chạy thoát sang Nam Vực.",
+            "effects": {
+              "tu_vi": 1800,
+              "than_thuc": 2,
+              "gauge_key": "am_khi",
+              "gauge_delta": 30,
+              "add_flags": ["tn5_thoat_vong_nguyet"]
+            }
+          },
+          "on_crit": {
+            "log": "Phá kén tái sinh! Nguyên Thần Lôi Long ngạo nghễ cuốn trọn xương Vọng Nguyệt cùng toàn bộ bảo vật Tham Lang rơi rớt vượt giới ngoạn mục.",
+            "effects": {
+              "tu_vi": 2500,
+              "khi_van": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_thoat_vong_nguyet"]
+            }
+          },
+          "on_fail": {
+            "log": "Một ngón tay nghiền nát thân xác làm nguyên thần ngươi chấn thương nặng nề, cắn răng kéo theo đống bảo vật trôi dạt vào tinh hà hẻo lánh.",
+            "effects": {
+              "hp": -300,
+              "spirit": -120,
+              "gauge_key": "am_khi",
+              "gauge_delta": 40,
+              "add_flags": ["tn5_thoat_vong_nguyet"]
+            }
+          },
+          "on_fumble": {
+            "log": "Nguyên Thần suýt bị Cổ Thần uy áp xóa sổ hoàn toàn, ngươi rơi vào hôn mê trôi dạt giữa khoảng không lạnh buốt.",
+            "effects": {
+              "hp": -400,
+              "spirit": -150,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 40
+            }
+          }
+        },
+        {
+          "label": "Đẩy Tiên Vệ ra chắn đòn Cổ Thần thay mạng",
+          "on_success": {
+            "log": "Tiên Vệ thứ hai vỡ nát thành bụi mịn cản bớt uy lực ngón tay, mở đường cho Nguyên Thần ngươi thoát khỏi nanh vuốt cự thú.",
+            "effects": {
+              "tu_vi": 1000,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_thoat_vong_nguyet"]
+            }
+          }
+        },
+        {
+          "label": "Ném lại một nửa xương Vọng Nguyệt giảm bớt cơn thịnh nộ",
+          "on_success": {
+            "log": "Cự thú há miệng nuốt lấy nửa khúc xương rơi rụng, ngón tay tan biến giúp ngươi nhặt lấy bình phong Sơn Hà Đồ rồi tháo chạy.",
+            "effects": {
+              "tu_vi": 800,
+              "than_phap": 1,
+              "add_flags": ["tn5_thoat_vong_nguyet"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0694_loi_dinh_nhap_the_tai_sinh",
+      "type": "threshold",
+      "title": "Tái Sinh Lôi Ngục",
+      "weight": 15,
+      "text": "Trôi dạt tới tinh cầu lôi ngục hoang phế ở Nam Vực, nhục thân phân thân đã mất, chỉ còn Nguyên Thần Lôi Long yếu ớt trước bão sấm sét cuồng loạn. Vô vàn tia thiên lôi tự nhiên giáng xuống như kim châm xé rách hồn phách — nếu không lập tức dùng bí thuật Cổ Thần ngưng tụ nhục thân mới từ lôi đình, ngươi sẽ hoàn toàn hóa thành lôi linh mất hết bản tính con người.",
+      "trigger": {
+        "condition": "am_khi >= 80"
+      },
+      "choices": [
+        {
+          "label": "Dùng Cổ Thần Thuật đúc nhục thân bằng thiên lôi và sinh cơ",
+          "roll": {
+            "stat": "can_co",
+            "dc": 19
+          },
+          "on_success": {
+            "log": "Sấm sét hóa xương, sinh cơ đắp thịt! Trải qua một giáp luyện ngục, chiếc kén ba trượng nứt toác, ngươi bước ra với nhục thân lôi đình hoàn toàn mới.",
+            "effects": {
+              "tu_vi": 1600,
+              "can_co": 2,
+              "gauge_key": "am_khi",
+              "gauge_delta": -50,
+              "add_flags": ["tn5_nhuc_than_loi_dinh"]
+            }
+          },
+          "on_crit": {
+            "log": "Nhục thân lôi đình tương hợp tuyệt đối với Nguyên Thần Thái Cổ Lôi Long, da thịt cứng cáp vượt xa tu sĩ đồng giai gấp bội.",
+            "effects": {
+              "tu_vi": 2300,
+              "ngo_tinh": 2,
+              "reroll_token": 1,
+              "add_flags": ["tn5_nhuc_than_loi_dinh"]
+            }
+          },
+          "on_fail": {
+            "log": "Lôi đình thiêu đốt làm da thịt nứt nẻ rỉ máu tươi, thân xác thành hình nhưng để lại nội thương nặng nề.",
+            "effects": {
+              "hp": -250,
+              "spirit": -90,
+              "gauge_key": "am_khi",
+              "gauge_delta": -20
+            }
+          },
+          "on_fumble": {
+            "log": "Kén lôi đình phát nổ giữa chừng làm nguyên thần thương tổn nặng nề, suýt nữa tiêu tán giữa biển sét.",
+            "effects": {
+              "hp": -350,
+              "spirit": -130,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 30
+            }
+          }
+        },
+        {
+          "label": "Vận chuyển Lôi Nguyên Thuật hấp thu lôi lực chuyển hóa nguyên khí",
+          "require_paths": ["quy_tu"],
+          "on_success": {
+            "log": "Lấy độc trị độc, biến sấm sét thành chất dinh dưỡng bồi bổ nguyên thần, làm chậm quá trình tan rã linh hồn.",
+            "effects": {
+              "tu_vi": 1100,
+              "than_thuc": 1,
+              "gauge_key": "am_khi",
+              "gauge_delta": -35
+            }
+          }
+        },
+        {
+          "label": "Ẩn mình sâu dưới lòng đất đợi bão sấm suy giảm",
+          "on_success": {
+            "log": "Ngươi nén đau đớn lặn sâu xuống mạch ngầm nham thạch, từ từ mượn địa nhiệt hồi phục nguyên khí bản thân.",
+            "effects": {
+              "hp": -100,
+              "tu_vi": 600,
+              "gauge_key": "am_khi",
+              "gauge_delta": -25
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0696_thien_nghich_am_duong_hoa",
+      "type": "one_off",
+      "title": "Ngũ Hành Viên Mãn",
+      "weight": 8,
+      "text": "Đặt Thiên Nghịch Châu lên dãy núi xương Vọng Nguyệt, dòng Kim Viêm Khoáng cuối cùng được hút cạn sau ba tháng đằng đẵng. Ngũ hành tròn đầy, Thiên Nghịch Châu tỏa tử quang vạn trượng chiếu rọi cả tinh cầu, một cánh cửa thiên địa khổng lồ sừng sững hiện ra giữa hư không cùng một bàn tay tím vẫy gọi đầy ma lực — triệu hoán người sở hữu bước vào.",
+      "trigger": {
+        "min_realm": 5,
+        "max_realm": 6
+      },
+      "choices": [
+        {
+          "label": "Đứng vững đạo tâm không khuất phục, ném xương thú dò xét cánh tay",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 19
+          },
+          "on_success": {
+            "log": "Cánh tay khổng lồ bóp nát xương Vọng Nguyệt như bùn nhão rồi tan biến! Thiên Nghịch Châu nhận chủ hoàn tất, biến đổi thành hoa văn Âm Dương Nhật Nguyệt.",
+            "effects": {
+              "tu_vi": 1800,
+              "ngo_tinh": 2,
+              "khi_van": 1,
+              "add_flags": ["tn5_thien_nghich_nhan_chu"]
+            }
+          },
+          "on_crit": {
+            "log": "Đạo tâm nghịch thiên chấn lui ma niệm cánh tay, cửa thần bí khép lại để lại bí mật vô biên của bước thứ ba sâu trong thức hải ngươi.",
+            "effects": {
+              "tu_vi": 2500,
+              "ngo_tinh": 3,
+              "reroll_token": 1,
+              "add_flags": ["tn5_thien_nghich_nhan_chu"]
+            }
+          },
+          "on_fail": {
+            "log": "Khí tức cổ xưa từ cánh tay đè nén làm rạn nứt kinh mạch, ngươi ho khan quỳ sụp trước khi cánh cửa khép lại.",
+            "effects": {
+              "hp": -220,
+              "spirit": -80,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_thien_nghich_nhan_chu"]
+            }
+          },
+          "on_fumble": {
+            "log": "Áp lực quy tắc hủy diệt suýt nghiền nát tử phủ, ngươi hộc máu tươi ngất lịm trước khi bảo châu thu liễm tử quang.",
+            "effects": {
+              "hp": -320,
+              "spirit": -110,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 30
+            }
+          }
+        },
+        {
+          "label": "Lấy phù văn Phong Tiên Ấn trấn áp tử quang bảo châu",
+          "on_success": {
+            "log": "Hàng chục vạn kim phù phong tỏa bớt ánh sáng rực rỡ, giúp bảo châu dung nạp êm đẹp vào giữa hai hàng chân mày.",
+            "effects": {
+              "tu_vi": 1000,
+              "can_co": 1,
+              "add_flags": ["tn5_thien_nghich_nhan_chu"]
+            }
+          }
+        },
+        {
+          "label": "Thu hồi Thiên Nghịch Châu, phong kín trong tử phủ",
+          "on_success": {
+            "log": "Không mạo hiểm thăm dò cánh cửa lạ, ngươi thu bảo châu trở về thức hải, bảo toàn tính mạng cho tàn hồn Uyển Nhi.",
+            "effects": {
+              "tu_vi": 700,
+              "gauge_key": "am_khi",
+              "gauge_delta": -15,
+              "add_flags": ["tn5_thien_nghich_nhan_chu"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_tn5_ch0700_mong_canh_tam_dao_buoc_ba",
+      "type": "hidden",
+      "title": "Mộng Cảnh Tầm Đạo",
+      "weight": 2,
+      "text": "Lạc vào khe nứt lôi trì sâu thẳm, khe hở cánh cửa Thiên Nghịch khẽ mở một nhịp kéo nguyên thần ngươi vào không gian hỗn độn vô tận. Ngươi thấy từng tinh cầu sinh ra rồi tan biến trong nháy mắt, thấy cuộc đời trăm năm của phàm nhân trôi qua tựa chớp mắt. Đứng trước ngưỡng cửa bước thứ ba mà ngàn vạn lão quái cả đời tìm kiếm, một ánh mắt nhìn thấu thiên địa đã thành hình.",
+      "trigger": {
+        "require_flags": ["tn5_thien_nghich_nhan_chu"],
+        "min_realm": 5,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Minh ngộ bản chất quy tắc, chạm tay vào Đạo bước thứ ba",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 20
+          },
+          "on_success": {
+            "log": "Kẻ nghe Đạo sớm sinh tối chết! Một ánh mắt của ngươi mang theo uy áp bước thứ ba dọa tu sĩ Dương Thực Thân Công Hổ quỳ rạp xin làm nô bộc quy phụ.",
+            "effects": {
+              "tu_vi": 2500,
+              "ngo_tinh": 3,
+              "rep_giang_ho": 8,
+              "add_flags": ["tn5_dao_dung_thien_dia"]
+            }
+          },
+          "on_crit": {
+            "log": "Thấu triệt chân lý vạn vật, bước chân Súc Địa Thành Thốn thăng hoa thần kỳ, tâm cảnh vượt xa ranh giới phàm nhân tu sĩ.",
+            "effects": {
+              "tu_vi": 3500,
+              "khi_van": 3,
+              "reroll_token": 1,
+              "add_flags": ["tn5_dao_dung_thien_dia"]
+            }
+          },
+          "on_fail": {
+            "log": "Quy tắc vũ trụ quá mức bàng bạc ép thức hải ngươi chấn động rỉ máu mũi, song vẫn lĩnh hội được cốt lõi Súc Địa Thành Thốn.",
+            "effects": {
+              "hp": -250,
+              "spirit": -90,
+              "gauge_key": "am_khi",
+              "gauge_delta": 20,
+              "add_flags": ["tn5_dao_dung_thien_dia"]
+            }
+          },
+          "on_fumble": {
+            "log": "Ý niệm bị kéo giãn suýt không thu hồi được về nhục thân, để lại chấn thương tâm thần nặng nề suốt nhiều tháng.",
+            "effects": {
+              "hp": -380,
+              "spirit": -130,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 35
+            }
+          }
+        },
+        {
+          "label": "Thu nhận Đạo Hồn của Thân Công Hổ làm tôi tớ",
+          "on_success": {
+            "log": "Nhận lấy Đạo Hồn của đệ nhất thiên tài Dương Thực La Thiên, ngươi có thêm một cánh tay đắc lực phụng sự ngàn năm.",
+            "effects": {
+              "tu_vi": 1200,
+              "rep_ma": 5,
+              "add_flags": ["tn5_dao_dung_thien_dia"]
+            }
+          }
+        },
+        {
+          "label": "Lặng lẽ thu liễm tâm thần trở về thực tại",
+          "on_success": {
+            "log": "Khép lại cánh cửa mộng ảo, ngươi mở mắt nhìn Lôi Trì, khí tức quanh thân thâm sâu tựa giếng cổ ngàn năm.",
+            "effects": {
+              "tu_vi": 900,
+              "gauge_key": "am_khi",
+              "gauge_delta": -20
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "proposed_items": [
+    {
+      "id": "diem_tien_but",
+      "name": "Điểm Tiên Bút",
+      "kind": "weapon",
+      "reason": "Bút lông trong suốt của Tiên Đế chế tác từ mười hai ngôi sao mang Thái Âm Chi Lực dùng vẽ phù văn tiên cấm."
+    },
+    {
+      "id": "khoan_tien_vong",
+      "name": "Khổn Tiên Võng",
+      "kind": "accessory",
+      "reason": "Lưới tiên thanh mang có linh trí chuyên trói giữ cường giả trong ba ngày không thể thi triển thần thông."
+    },
+    {
+      "id": "cu_phu_kiem",
+      "name": "Cự Phú Kiếm",
+      "kind": "weapon",
+      "reason": "Thanh đại kiếm bản rộng như cánh cửa mang hồn kỹ Trảm La Quyết của Vũ Chi Kiếm Linh đời trước."
+    },
+    {
+      "id": "thang_tien_qua",
+      "name": "Thăng Tiên Quả",
+      "kind": "material",
+      "reason": "Linh quả màu đỏ có dược lực gây hưng phấn cực độ và tê liệt thần kinh của cự thú Vọng Nguyệt."
+    },
+    {
+      "id": "phong_tien_an",
+      "name": "Phong Tiên Ấn",
+      "kind": "weapon",
+      "reason": "Đại ấn ngưng luyện từ mảnh vỡ Tiên Giới trăm trượng khắc hơn sáu mươi vạn đạo Phong Văn kim quang."
+    },
+    {
+      "id": "tu_mau_dao_kho",
+      "name": "Tử Mẫu Đạo Khô",
+      "kind": "weapon",
+      "reason": "Pháp bảo thú cốt chín đoạn của Tiêu Dao Tử phát ra sát khí hóa đá vạn vật trong nháy mắt."
+    },
+    {
+      "id": "son_ha_binh_phong",
+      "name": "Bình Phong Sơn Hà Đồ",
+      "kind": "accessory",
+      "reason": "Tòa bình phong dập khuôn hình chiếu Sơn Hà Thiên Đạo Đồ của Tiên Giới mang lực lượng rút cạn sơn hà."
+    },
+    {
+      "id": "de_tien_quan",
+      "name": "Tiên Đế Quan",
+      "kind": "armor",
+      "reason": "Vương miện khảm năm viên ngọc ngũ hành và chín ngàn chín trăm chín mươi chín hồn phách đế vương phàm trần."
+    }
+  ],
+  "proposed_flags": [
+    {
+      "id": "tn5_co_dinh_than_thuat",
+      "meaning": "Đã học được hạ phẩm tiên thuật Định Thân Thuật từ ngọc giản của Thanh Sương."
+    },
+    {
+      "id": "tn5_tram_van_sat_luc",
+      "meaning": "Đã ngưng tụ trăm vạn sát lục chi khí chém vỡ yêu trận phong tỏa Hỏa Yêu Quận."
+    },
+    {
+      "id": "tn5_nhin_thau_thien_van_tu",
+      "meaning": "Đã phát giác mưu đồ cổ trùng thôn phệ của phân thân Thiên Vận Tử áo xám."
+    },
+    {
+      "id": "tn5_bat_song_do_kien",
+      "meaning": "Đã bắt sống Đỗ Kiến chuẩn bị cho việc tế luyện Đệ Nhất Tiên Vệ."
+    },
+    {
+      "id": "tn5_cuu_chu_dat",
+      "meaning": "Đã giải trừ phong ấn Lăng Thiên Hầu cứu sống linh thể Chu Dật trong Triều Tịch."
+    },
+    {
+      "id": "tn5_chem_dut_vu_chi_kiem",
+      "meaning": "Chu Dật đã chặt đứt truyền thừa muôn đời, biến thanh Vũ Chi Tiên Kiếm thứ tư thành bảo vật riêng của ngươi."
+    },
+    {
+      "id": "tn5_co_lenh_bai_dong_phu",
+      "meaning": "Đã cướp được khối lệnh bài mở động phủ Tiên Đế Thanh Lâm từ tay Thần Long và Tham Lang."
+    },
+    {
+      "id": "tn5_nguyen_than_uan_loi",
+      "meaning": "Đã nuốt sống nửa đoạn Thái Cổ Lôi Long, dị biến nguyên thần thành Lôi Chi Nguyên Thần."
+    },
+    {
+      "id": "tn5_sang_la_thien",
+      "meaning": "Đã nhảy vào vòng xoáy không gian Triều Tịch thoát khỏi ba đại lão quái sang La Thiên Tinh Vực."
+    },
+    {
+      "id": "tn5_co_tien_ngoc_nhiem_van",
+      "meaning": "Đã dùng ngụy tiên bảo và uy áp bức đoạt hơn hai mươi vạn Tiên Ngọc từ Tôn gia Nhiễm Vân Tinh."
+    },
+    {
+      "id": "tn5_nhan_qua_y_canh_vien_man",
+      "meaning": "Đã nhận lời đưa tang cho Tôn Thái, ngộ ra bản chất của Nhân Quả Ý Cảnh."
+    },
+    {
+      "id": "tn5_nuoi_oan_anh_vuong_binh",
+      "meaning": "Đã nhận lấy Oán Anh từ tay Liễu Mi, đặt tên là Vương Bình và nguyện dùng cả đời hóa giải oán hận cho con."
+    },
+    {
+      "id": "tn5_cam_con_tu_dao",
+      "meaning": "Đã kiên quyết không cho Vương Bình tu tiên, dắt con trải nghiệm trọn vẹn kiếp người phàm trần."
+    },
+    {
+      "id": "tn5_vuong_binh_vien_tich",
+      "meaning": "Vương Bình đã qua đời thanh thản sau một đời phàm nhân viên mãn, tiêu tan sợi oán khí cuối cùng."
+    },
+    {
+      "id": "tn5_co_nhuc_than_ngan_cuc",
+      "meaning": "Đã tế luyện nhục thân Lôi Đạo Tử thành thể phách Ngân Cực đỉnh phong."
+    },
+    {
+      "id": "tn5_van_dinh_vien_man",
+      "meaning": "Đã hoàn tất hấp thu tiên lực, chính thức đạt tới cảnh giới Vấn Đỉnh Đại Viên Mãn."
+    },
+    {
+      "id": "tn5_co_xuong_vong_nguyet",
+      "meaning": "Đã bứng trọn dãy xương Kim Viêm từ trong cơ thể cự thú Vọng Nguyệt."
+    },
+    {
+      "id": "tn5_thoat_vong_nguyet",
+      "meaning": "Đã thoát khỏi Cổ Thần Nhất Chỉ của Vọng Nguyệt, phá kén nguyên thần trôi dạt sang Nam Vực."
+    },
+    {
+      "id": "tn5_thien_nghich_nhan_chu",
+      "meaning": "Thiên Nghịch Châu đã viên mãn ngũ hành, chuyển hóa thành đồ án Âm Dương Nhật Nguyệt nhận chủ hoàn tất."
+    },
+    {
+      "id": "tn5_dao_dung_thien_dia",
+      "meaning": "Đã nhìn thấy Đạo bước thứ ba trong mộng cảnh Thiên Nghịch, nắm giữ thần thông Súc Địa Thành Thốn."
+    }
+  ]
+}

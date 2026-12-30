@@ -1,0 +1,1407 @@
+{
+  "actors": {
+    "npc_bskt_ta_mien": "Tạ Miên",
+    "npc_bskt_bui_tu": "Bùi Tự",
+    "npc_bskt_a_luc": "A Lục (Hạ Kỳ)",
+    "npc_bskt_phung_khiem": "Phùng Khiêm",
+    "npc_bskt_doan_moc": "Đoàn Mộc",
+    "npc_bskt_lu_thanh": "Lữ Thanh",
+    "npc_bskt_tran_tuc": "Trần Túc (đã mất đầu Năm 0)",
+    "coc_duoi_toan_quy": "Cộc Đuôi (Tiểu Toàn Quy)",
+    "npc_bskt_chu_thua": "Chu Thừa",
+    "npc_bskt_luc_duong": "Lục Đường",
+    "npc_mbtm_chu_tu_lan": "Chú Tư Lặn",
+    "npc_mbtm_ly_co": "Lý Cò",
+    "npc_mbtm_tieu_ho": "Tiểu Hổ",
+    "npc_mbtm_ba_hai_khau": "Bà Hai Khâu",
+    "npc_mbtm_cai_tong": "Cai Thầu Tống",
+    "npc_mbtm_my_nuong": "Mỹ Nương",
+    "npc_mbtm_ba_bay": "Bà Bảy (Tống Nghi)",
+    "npc_mbtm_thay_tho_ca": "Lão Thợ Cả Đổng",
+    "npc_mbtm_tu_si_do_an": "Tạ Hành",
+    "npc_mbtm_dan_thuy_toc": "Đàn Thú Sông Tầm",
+    "npc_han_lap": "Hàn Lập",
+    "npc_ma_su_huynh": "Mã sư huynh (Tiểu lão đầu)",
+    "npc_ly_hoa_nguyen": "Lý Hóa Nguyên",
+    "npc_lenh_ho_lao_to": "Lệnh Hồ Lão Tổ",
+    "npc_te_van_tieu": "Tề Vân Tiêu",
+    "npc_tan_nhu_am": "Tân Như Âm",
+    "npc_vuong_thien": "Vương Thiền",
+    "npc_yen_nhu_yen": "Yến Như Yên",
+    "npc_mac_thai_hoan": "Mặc Thải Hoàn",
+    "npc_mac_phuong_vu": "Mặc Phượng Vũ",
+    "npc_ton_nhi_cau": "Tôn Nhị Cẩu",
+    "npc_tieu_chan": "Tiêu Chấn",
+    "npc_co_dong_chu": "Cố đông chủ",
+    "npc_vuong_truong_thanh": "Vương Trường Thanh",
+    "npc_lam_phu_nhan": "Lam phu nhân",
+    "npc_phung_tam_nuong": "Phùng Tam Nương",
+    "npc_o_suu": "Ô Sửu",
+    "npc_pham_tinh_mai": "Phạm Tĩnh Mai"
+  },
+  "records": [
+    {
+      "id": "cre_pntt_tho_thu_thuoc",
+      "name": "Thỏ Rừng Thần Thủ Cốc",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Núi rừng Kính Châu quanh Thanh Ngưu Trấn và Lạc Nhật Phong",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu"
+      ],
+      "links": [
+        "trs_pntt_chuong_thien_binh",
+        "res_pntt_nhan_sam_tram_nam"
+      ]
+    },
+    {
+      "id": "cre_pntt_thuc_kim_thu",
+      "name": "Thực Kim Thử",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Mỏ quặng, vùng núi Việt Quốc (nuôi trong tay áo tán tu Thái Nam)",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": [
+        "trs_pntt_manh_vo_phap_bao_an_khi"
+      ]
+    },
+    {
+      "id": "cre_pntt_huyet_tuyen_giao",
+      "name": "Huyết Tuyến Giao",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Đầm sâu, đại thủy vực ngoài Việt Quốc (chi tiết sinh cảnh cụ thể chưa tả kỹ trong M0001-M0203)",
+      "seasons": [],
+      "links": [
+        "res_pntt_noi_dan_huyet_tuyen_giao"
+      ]
+    },
+    {
+      "id": "cre_pntt_ngu_sac_diep",
+      "name": "Bướm Đêm Ngũ Sắc",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Linh Thú Sơn nuôi dưỡng, thả vào rừng rậm Huyết Sắc Cấm Địa",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu"
+      ],
+      "links": [
+        "cre_pntt_han_bang_thiem"
+      ]
+    },
+    {
+      "id": "cre_pntt_han_bang_thiem",
+      "name": "Hàn Băng Thiềm",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Đầm nước lạnh, vùng hàn khí; được Linh Thú Sơn nuôi dưỡng",
+      "seasons": [
+        "Thu",
+        "Đông"
+      ],
+      "links": [
+        "res_pntt_han_yen_thao"
+      ]
+    },
+    {
+      "id": "cre_pntt_phi_xa_mang_hoang",
+      "name": "Phi Xà Mãng Hoang Sơn",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Mãng Hoang Sơn; được Linh Thú Sơn mang vào Huyết Sắc Cấm Địa",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu"
+      ],
+      "links": [
+        "cre_pntt_hoang_phong_cam_dia"
+      ]
+    },
+    {
+      "id": "cre_pntt_hoang_phong_cam_dia",
+      "name": "Đàn Ong Vàng Khổng Lồ (Linh Thú Sơn)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Linh Thú Sơn nuôi bầy",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu"
+      ],
+      "links": [
+        "cre_pntt_phi_xa_mang_hoang"
+      ]
+    },
+    {
+      "id": "cre_pntt_cu_ngo_cong",
+      "name": "Cự Ngô Công (Rết Khổng Lồ Huyết Cấm)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Sơn động vách đá tím sinh trưởng Tử Hầu Hoa trong Huyết Sắc Cấm Địa",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": [
+        "res_pntt_tu_hau_hoa",
+        "trs_pntt_thanh_linh_tan",
+        "trs_pntt_kim_phu_tu_mau_nhan"
+      ]
+    },
+    {
+      "id": "cre_pntt_bich_thuy_ngac",
+      "name": "Bích Thủy Ngạc",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Đầm sâu gần khu vực linh thảo Huyết Sắc Cấm Địa",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_pntt_phe_kim_trung_v2_gap",
+      "name": "Phệ Kim Trùng (Hồ sơ đối chiếu V2)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "",
+      "seasons": [],
+      "links": []
+    },
+    {
+      "id": "cre_pntt_mac_giao_thu_v2_gap",
+      "name": "Mặc Giao Thú (Hồ sơ đối chiếu V2)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "",
+      "seasons": [],
+      "links": [
+        "res_pntt_noi_dan_huyet_tuyen_giao"
+      ]
+    },
+    {
+      "id": "cre_bskt_coc_duoi_toan_quy",
+      "name": "Cộc Đuôi (Toàn Quy Nuôi Ở Y Quán)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Y quán ven dốc đất đỏ và khe đá vôi Lỗ Cạn (Bến sông không tên, Lam Châu)",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu"
+      ],
+      "links": [
+        "cre_shk_toan_quy_species",
+        "res_bskt_linh_coc_vun",
+        "trs_bskt_chay_dong_sut_mieng"
+      ]
+    },
+    {
+      "id": "cre_bskt_bo_giap_kho_thoc",
+      "name": "Bọ Giáp & Nấm Tơ Xám Khe Ẩm",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Kẽ gạch ẩm tiếp giáp giữa hậu viện y quán và kho thóc ngầm Bến sông không tên",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": [
+        "res_bskt_thoc_cuu_te_luong_huong_lo"
+      ]
+    },
+    {
+      "id": "cre_bskt_ca_tre_le_thuy",
+      "name": "Cá Trê Bãi Bồi Lệ Thủy",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Bãi bồi bùn lầy và rặng lau chi lưu Hương Lỗ",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu"
+      ],
+      "links": [
+        "trs_bskt_luoi_ca_chi_do_va_so_ho_do"
+      ]
+    },
+    {
+      "id": "cre_shk_toan_quy_species",
+      "name": "Toàn Quy (Loài 旋龜)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Sông Hiến Dực (Nam Sơn Kinh), sông Hào Thủy dưới Mật Sơn (Trung Sơn Kinh)",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_shk_phi_di",
+      "name": "Rắn Phì Di (肥遺)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Núi Thái Hoa cao 5.000 nhận (Tây), núi Hồn Tịch không cỏ cây (Bắc)",
+      "seasons": [
+        "Hạ",
+        "Giao_Thoi"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_shk_phu_chu",
+      "name": "Phu Chư (夫諸)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Núi Ngao Ngạn, vùng sông nước Trung Sơn Kinh",
+      "seasons": [
+        "Thu",
+        "Giao_Thoi"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_shk_truong_huu",
+      "name": "Trường Hữu (長右)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Núi Trường Hữu nhiều nước, không cỏ cây",
+      "seasons": [
+        "Hạ",
+        "Thu"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_shk_tinh_ve",
+      "name": "Chim Tinh Vệ (精衛)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Núi Phát Thi (nhiều cây chá) và đường bay tới Đông Hải",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_shk_bao_hao",
+      "name": "Bào Hào (狍鴞)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Núi Câu Ngô (trên nhiều ngọc, dưới nhiều đồng)",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_shk_de_giang",
+      "name": "Đế Giang (帝江)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Núi Thiên Sơn (nhiều vàng ngọc, hùng hoàng xanh, gần sông Anh Thủy chảy vào Thang Cốc)",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_shk_cuu_vi_ho",
+      "name": "Cáo Chín Đuôi Thanh Khâu (九尾狐)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Núi Thanh Khâu (nhiều ngọc, đá thanh hoạch) và nước Thanh Khâu",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_shk_phuong_hoang",
+      "name": "Phượng Hoàng (鳳皇)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Núi Đan Huyệt, núi Nam Ngu, đồng hoang Chư Yêu, phía tây Khai Minh",
+      "seasons": [
+        "Xuân",
+        "Hạ"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_shk_tuong_lieu",
+      "name": "Tương Liễu (相柳氏)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Phương bắc nước Vô Khải (trước khi bị giết), vùng đầm lầy nhiễm độc",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_shk_ung_long",
+      "name": "Ứng Long (應龍)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Hung Lê Thổ Khâu (góc đông bắc Đại Hoang) và cực nam hạ giới",
+      "seasons": [
+        "Hạ"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_shk_thu_quy",
+      "name": "Thú Quỳ (夔)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Đảo Lưu Ba giữa Đông Hải (cách bờ bảy nghìn dặm)",
+      "seasons": [
+        "Hạ",
+        "Thu"
+      ],
+      "links": [
+        "trs_shk_le_khi_ngoc_bich_va_trong_da_quy"
+      ]
+    },
+    {
+      "id": "cre_kl_giao_long_tinh_quai",
+      "name": "Thủy Xà & Hỏa Mãng (Hai Tinh Quái Giao Long)",
+      "world": "hao_nhien_thien_ha",
+      "group": "creatures",
+      "base": "Sông nước vùng nam Đại Tùy -> Trúc lâu núi Lạc Phách",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": [
+        "res_kl_xa_dom_thach_va_su_phoi"
+      ]
+    },
+    {
+      "id": "cre_kl_ban_son_vien",
+      "name": "Bàn Sơn Viên",
+      "world": "hao_nhien_thien_ha",
+      "group": "creatures",
+      "base": "Vùng núi Ly Châu Động Thiên",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_tn_hoa_linh_thu",
+      "name": "Hỏa Linh Thú (Hỏa Phần Quốc)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Lòng dung nham núi lửa dưới Hỏa Phần Quốc",
+      "seasons": [
+        "Hạ"
+      ],
+      "links": [
+        "trs_tn_thien_nghich_chau"
+      ]
+    },
+    {
+      "id": "cre_tn_ma_dau_hua_lap_quoc",
+      "name": "Hứa Lập Quốc (Ma Đầu Luyện Hóa)",
+      "world": "chu_tuoc_tu_ma",
+      "group": "creatures",
+      "base": "Hỏa Phần Quốc -> Tu Ma Hải -> Sở Quốc (theo Vương Lâm)",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_ccn_xuan_thu_thien",
+      "name": "Xuân Thu Thiền (Lục Chuyển Cổ Trùng)",
+      "world": "co_gioi_nam_cuong",
+      "group": "creatures",
+      "base": "Không Khiếu của Cổ Nguyệt Phương Nguyên (duy nhất cùng dòng thời gian)",
+      "seasons": [
+        "Xuân",
+        "Thu"
+      ],
+      "links": [
+        "cre_ccn_cu_xi_kim_ngo"
+      ]
+    },
+    {
+      "id": "cre_ccn_tuu_trung",
+      "name": "Tửu Trùng (Nhất Chuyển → Tứ Vị Tửu Trùng)",
+      "world": "co_gioi_nam_cuong",
+      "group": "creatures",
+      "base": "Hóa thạch trong Đổ thạch phường, mật động cổ sư (Hoa Tửu Hành Giả)",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_ccn_bach_ngoc_co",
+      "name": "Bạch Ngọc Cổ (Nhị Chuyển)",
+      "world": "co_gioi_nam_cuong",
+      "group": "creatures",
+      "base": "Hợp luyện nhân tạo từ Bạch Thỉ cổ + Ngọc Bì cổ",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": [
+        "rec_ccn_hop_luyen_bach_ngoc_co"
+      ]
+    },
+    {
+      "id": "cre_ccn_cu_xi_kim_ngo",
+      "name": "Cứ Xỉ Kim Ngô (Nhị/Tam Chuyển)",
+      "world": "co_gioi_nam_cuong",
+      "group": "creatures",
+      "base": "Khe núi và hang đá Thanh Mao Sơn",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_ccn_cuong_dien_lang",
+      "name": "Cuồng Điện Lang & Giảo Điện Bái (Lang Triều Thanh Mao)",
+      "world": "co_gioi_nam_cuong",
+      "group": "creatures",
+      "base": "Rừng núi Thanh Mao Sơn",
+      "seasons": [
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_nnvh_thiet_dan",
+      "name": "Thiết Đản (Chiến Thú Dục Thú Chủng)",
+      "world": "thong_thien_gioi",
+      "group": "creatures",
+      "base": "Bách Thú Viện Bờ Bắc -> theo Bạch Tiểu Thuần khắp Thông Thiên Giới",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": [
+        "rec_nnvh_duc_thu_chung_thiet_dan"
+      ]
+    },
+    {
+      "id": "cre_nnvh_tho_hoc_luoi",
+      "name": "Thỏ Học Lưỡi (Biến Dị Dược Thú)",
+      "world": "thong_thien_gioi",
+      "group": "creatures",
+      "base": "Linh Khê Tông (Bờ Nam & Bắc) -> Huyết Khê Tông",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": []
+    },
+    {
+      "id": "cre_bltt_dao_trung_mau_hoang",
+      "name": "Đao Trùng Mẫu Hoàng & Hỏa Hạt Sư",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "Hồ dung nham Trùng Triều (tuyến phụ Phần Thiên Đế Quốc)",
+      "seasons": [
+        "Hạ"
+      ],
+      "links": [
+        "res_bltt_dia_tam_hoa_va_phuong_tuong_tinh_thach"
+      ]
+    },
+    {
+      "id": "cre_sm_mac_ta",
+      "name": "Mạc Tà (Nguyệt Quang Hồ → Tà Diễm Lục Vĩ Yêu Hồ)",
+      "world": "hon_sung_gioi",
+      "group": "creatures",
+      "base": "Thanh Yểm Ma Đảo -> Thất Sắc Thành / Hồn Điện",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": [
+        "trs_sm_mat_na_vinh_hang_va_thien_gioi_bi"
+      ]
+    },
+    {
+      "id": "cre_sm_bach_yem_ma",
+      "name": "Bạch Yểm Ma (Ký Sinh Ma Thú)",
+      "world": "hon_sung_gioi",
+      "group": "creatures",
+      "base": "Thanh Yểm Ma Đảo -> ký sinh trong thân thể Sở Mộ",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": [
+        "res_sm_thanh_huyet_bich_tuyen_va_tien_linh"
+      ]
+    },
+    {
+      "id": "cre_sm_thien_thuong_thanh_chap_long",
+      "name": "Thiên Thương Thanh Chập Long",
+      "world": "hon_sung_gioi",
+      "group": "creatures",
+      "base": "Tù Đảo -> theo Sở Mộ ấp nở",
+      "seasons": [
+        "Xuân",
+        "Hạ",
+        "Thu",
+        "Đông"
+      ],
+      "links": [
+        "res_sm_thanh_huyet_bich_tuyen_va_tien_linh"
+      ]
+    },
+    {
+      "id": "cre_user_hon_thu_ban_menh",
+      "name": "Hồn Thú Bản Mệnh (Khung Định Nghĩa Đa Giới)",
+      "world": "hon_sung_gioi",
+      "group": "creatures",
+      "base": "",
+      "seasons": [],
+      "links": []
+    },
+    {
+      "id": "cre_v2_linh_ho",
+      "name": "Bạch Ngọc Linh Hồ (Đối chiếu V2 Catalog)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "",
+      "seasons": [],
+      "links": []
+    },
+    {
+      "id": "cre_v2_thiet_giap_tich",
+      "name": "Thiết Giáp Quy (Đối chiếu V2 Catalog)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "",
+      "seasons": [],
+      "links": []
+    },
+    {
+      "id": "cre_pntt_mac_giao_m0206",
+      "name": "Mặc Giao (Đầm Lầy Thạch Điện M0206)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "pl_thach_dien_cam_dia",
+      "seasons": [],
+      "links": [
+        "cre_pntt_mac_giao_thu_v2_gap"
+      ]
+    },
+    {
+      "id": "cre_pntt_song_dong_thu",
+      "name": "Song Đồng Thử",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "hoang_phong",
+      "seasons": [],
+      "links": [
+        "hoang_phong"
+      ]
+    },
+    {
+      "id": "cre_pntt_huyet_ngoc_tri_thu",
+      "name": "Huyết Ngọc Tri Thù (Bạch Ngọc Tri Thù)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "pl_linh_thach_khoang_co_truyen_tong",
+      "seasons": [],
+      "links": [
+        "rec_pntt_tu_linh_hoan"
+      ]
+    },
+    {
+      "id": "cre_pntt_kim_boi_yeu_lang",
+      "name": "Kim Bối Yêu Lang (Hạng 73 Kỳ Trùng Bảng)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "pl_gia_nguyen_ly_phu",
+      "seasons": [],
+      "links": [
+        "dien_dao_ngu_hanh_tran"
+      ]
+    },
+    {
+      "id": "cre_pntt_anh_ly_thu",
+      "name": "Anh Lý Thú (Cấp 6)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "pl_khoi_tinh_dao",
+      "seasons": [],
+      "links": [
+        "luc_don_thuy_ba_dai_tran"
+      ]
+    },
+    {
+      "id": "cre_pntt_phe_kim_trung_m0387",
+      "name": "Phệ Kim Trùng (Hạng 12 Kỳ Trùng Bảng — Loạn Tinh Hải M0387)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "pl_tieu_hoan_dao",
+      "seasons": [],
+      "links": [
+        "cre_pntt_phe_kim_trung_v2_gap",
+        "res_pntt_nghe_thuong_thao"
+      ]
+    },
+    {
+      "id": "cre_pntt_thien_muc_yeu_ke_quan_giao",
+      "name": "Thiên Mục Yêu (Cấp 5) & Kê Quan Giao (Cấp 6)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "pl_ngung_thuy_dao_hong_ho",
+      "seasons": [],
+      "links": [
+        "res_pntt_nghe_thuong_thao"
+      ]
+    },
+    {
+      "id": "cre_mbtm_thuy_toc_song_tam",
+      "name": "Thủy Tộc Sông Tầm (Hình thái Bơi Dòng Nước)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "",
+      "seasons": [],
+      "links": []
+    },
+    {
+      "id": "cre_mbtm_thu_dao_hang_bai_de",
+      "name": "Thú Đào Hang Bãi Đẻ (Hình thái Rung Chấn Đất)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "",
+      "seasons": [],
+      "links": []
+    },
+    {
+      "id": "cre_mbtm_chim_di_cu_dam_lau",
+      "name": "Chim Di Cư Đầm Lau (Hình thái Luồng Gió Thấp)",
+      "world": "pham_gioi",
+      "group": "creatures",
+      "base": "",
+      "seasons": [],
+      "links": []
+    },
+    {
+      "id": "that_huyen_mon",
+      "name": "Thất Huyền Môn",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "that_huyen",
+      "seasons": [],
+      "links": [
+        "that_huyen",
+        "fac_da_lang_bang"
+      ]
+    },
+    {
+      "id": "fac_da_lang_bang",
+      "name": "Dã Lang Bang",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_thanh_nguu_tran",
+      "seasons": [],
+      "links": [
+        "pl_thanh_nguu_tran",
+        "that_huyen_mon"
+      ]
+    },
+    {
+      "id": "fac_tu_binh_bang",
+      "name": "Tứ Bình Bang",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "gia_nguyen",
+      "seasons": [],
+      "links": [
+        "gia_nguyen",
+        "fac_kinh_giao_hoi"
+      ]
+    },
+    {
+      "id": "fac_kinh_giao_hoi",
+      "name": "Kinh Giao Hội",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "gia_nguyen",
+      "seasons": [],
+      "links": [
+        "gia_nguyen",
+        "pl_dai_van_ha_huong_lo"
+      ]
+    },
+    {
+      "id": "fac_ngu_sac_mon",
+      "name": "Ngũ Sắc Môn",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_huong_gia_tuu_lau",
+      "seasons": [],
+      "links": [
+        "fac_doc_ba_son_trang"
+      ]
+    },
+    {
+      "id": "fac_doc_ba_son_trang",
+      "name": "Độc Bá Sơn Trang",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "gia_nguyen",
+      "seasons": [],
+      "links": [
+        "fac_ngu_sac_mon"
+      ]
+    },
+    {
+      "id": "fac_yen_gia",
+      "name": "Yến Gia Bảo",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "yen_gia",
+      "seasons": [],
+      "links": [
+        "yen_gia"
+      ]
+    },
+    {
+      "id": "hoang_phong_coc",
+      "name": "Hoàng Phong Cốc",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "hoang_phong",
+      "seasons": [],
+      "links": [
+        "hoang_phong",
+        "linh_thu_son",
+        "pl_bach_duoc_vien"
+      ]
+    },
+    {
+      "id": "linh_thu_son",
+      "name": "Linh Thú Sơn",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "thai_nhac",
+      "seasons": [],
+      "links": [
+        "thai_nhac"
+      ]
+    },
+    {
+      "id": "yem_nguyet_tong",
+      "name": "Yểm Nguyệt Tông",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "thai_nhac",
+      "seasons": [],
+      "links": [
+        "thai_nhac"
+      ]
+    },
+    {
+      "id": "fac_thanh_hu_mon",
+      "name": "Thanh Hư Môn",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "thai_nhac",
+      "seasons": [],
+      "links": [
+        "hoang_phong_coc"
+      ]
+    },
+    {
+      "id": "fac_cu_kiem_mon",
+      "name": "Cự Kiếm Môn",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "thai_nhac",
+      "seasons": [],
+      "links": [
+        "hoang_phong_coc"
+      ]
+    },
+    {
+      "id": "fac_hoa_dao_o",
+      "name": "Hóa Đao Ổ",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "thai_nhac",
+      "seasons": [],
+      "links": [
+        "hoang_phong_coc"
+      ]
+    },
+    {
+      "id": "fac_thien_khuyet_bao",
+      "name": "Thiên Khuyết Bảo",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "thai_nhac",
+      "seasons": [],
+      "links": [
+        "hoang_phong_coc"
+      ]
+    },
+    {
+      "id": "fac_van_bao_lau",
+      "name": "Vạn Bảo Lâu",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_phuong_thi_thai_nhac",
+      "seasons": [],
+      "links": [
+        "pl_phuong_thi_thai_nhac"
+      ]
+    },
+    {
+      "id": "quy_linh_mon",
+      "name": "Quỷ Linh Môn",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "hac_moc",
+      "seasons": [],
+      "links": [
+        "hac_moc"
+      ]
+    },
+    {
+      "id": "hop_hoan_tong",
+      "name": "Hợp Hoan Tông",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "hac_moc",
+      "seasons": [],
+      "links": [
+        "hac_moc"
+      ]
+    },
+    {
+      "id": "tinh_cung",
+      "name": "Tinh Cung",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "thien_tinh",
+      "seasons": [],
+      "links": [
+        "thien_tinh"
+      ]
+    },
+    {
+      "id": "fac_bskt_phuong_do_ho_vo_danh",
+      "name": "Phường đò hộ & dân bản địa Bến sông không tên",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "ben_song_khong_ten",
+      "seasons": [],
+      "links": [
+        "ben_song_khong_ten",
+        "fac_bskt_ty_kho_gia_nguyen"
+      ]
+    },
+    {
+      "id": "fac_bskt_ty_kho_gia_nguyen",
+      "name": "Ty Kho Vận & Trạm Bến Gia Nguyên – Lệ Thủy",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "ben_do_le_thuy",
+      "seasons": [],
+      "links": [
+        "ben_do_le_thuy"
+      ]
+    },
+    {
+      "id": "fac_bskt_tan_tu_thai_nhac",
+      "name": "Phường Tán Tu Ngoại Vi Thái Nhạc",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_phuong_thi_thai_nhac",
+      "seasons": [],
+      "links": [
+        "pl_phuong_thi_thai_nhac"
+      ]
+    },
+    {
+      "id": "fac_bskt_truc_canh_gia_nguyen",
+      "name": "Hiệp Hội Thảo Dược & Trúc Cảnh Gia Nguyên",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "gia_nguyen",
+      "seasons": [],
+      "links": [
+        "gia_nguyen",
+        "linh_thu_son"
+      ]
+    },
+    {
+      "id": "fac_shk_cac_nuoc_di_toc",
+      "name": "Các Nước Dị Tộc & Bộ Lạc Sơn Hải Kinh",
+      "world": "son_hai_kinh",
+      "group": "factions",
+      "base": "shk_con_lon_do_thanh",
+      "seasons": [],
+      "links": []
+    },
+    {
+      "id": "fac_kl_trieu_dinh_dai_ly",
+      "name": "Triều Đình Đại Ly",
+      "world": "hao_nhien_thien_ha",
+      "group": "factions",
+      "base": "kl_ly_chau_dong_thien",
+      "seasons": [],
+      "links": [
+        "kl_ly_chau_dong_thien"
+      ]
+    },
+    {
+      "id": "fac_kl_son_nhai_thu_vien",
+      "name": "Sơn Nhai Thư Viện",
+      "world": "hao_nhien_thien_ha",
+      "group": "factions",
+      "base": "kl_ly_chau_dong_thien",
+      "seasons": [],
+      "links": [
+        "kl_ly_chau_dong_thien"
+      ]
+    },
+    {
+      "id": "fac_tn_hang_nhac_phai",
+      "name": "Hằng Nhạc Phái",
+      "world": "chu_tuoc_tu_ma",
+      "group": "factions",
+      "base": "tn_hang_nhac_son",
+      "seasons": [],
+      "links": [
+        "tn_hang_nhac_son"
+      ]
+    },
+    {
+      "id": "fac_cm_o_son_bo",
+      "name": "Ô Sơn Bộ",
+      "world": "man_gioi_cau_ma",
+      "group": "factions",
+      "base": "cm_o_son_bo",
+      "seasons": [],
+      "links": [
+        "cm_o_son_bo"
+      ]
+    },
+    {
+      "id": "fac_cm_thien_han_tong",
+      "name": "Thiên Hàn Tông",
+      "world": "man_gioi_cau_ma",
+      "group": "factions",
+      "base": "cm_ham_son_thanh",
+      "seasons": [],
+      "links": [
+        "cm_ham_son_thanh"
+      ]
+    },
+    {
+      "id": "fac_ccn_co_nguyet_trai",
+      "name": "Cổ Nguyệt Trại",
+      "world": "co_gioi_nam_cuong",
+      "group": "factions",
+      "base": "ccn_thanh_mao_son",
+      "seasons": [],
+      "links": [
+        "ccn_thanh_mao_son"
+      ]
+    },
+    {
+      "id": "fac_ccn_than_bo_thiet_gia",
+      "name": "Thần Bộ Thiết Gia",
+      "world": "co_gioi_nam_cuong",
+      "group": "factions",
+      "base": "ccn_thanh_mao_son",
+      "seasons": [],
+      "links": [
+        "ccn_thanh_mao_son"
+      ]
+    },
+    {
+      "id": "fac_nnvh_linh_khe_tong",
+      "name": "Linh Khê Tông",
+      "world": "thong_thien_gioi",
+      "group": "factions",
+      "base": "nnvh_linh_khe_tong_son",
+      "seasons": [],
+      "links": [
+        "nnvh_linh_khe_tong_son"
+      ]
+    },
+    {
+      "id": "fac_nnvh_huyet_khe_tong",
+      "name": "Huyết Khê Tông",
+      "world": "thong_thien_gioi",
+      "group": "factions",
+      "base": "nnvh_huyet_khe_tong_son",
+      "seasons": [],
+      "links": [
+        "nnvh_huyet_khe_tong_son"
+      ]
+    },
+    {
+      "id": "fac_bltt_thanh_van_tong",
+      "name": "Thanh Vân Tông",
+      "world": "thong_thien_gioi",
+      "group": "factions",
+      "base": "bltt_thanh_van_tong_son",
+      "seasons": [],
+      "links": [
+        "bltt_thanh_van_tong_son"
+      ]
+    },
+    {
+      "id": "fac_sm_hon_dien",
+      "name": "Hồn Điện",
+      "world": "hon_sung_gioi",
+      "group": "factions",
+      "base": "sm_bat_hu_thanh",
+      "seasons": [],
+      "links": [
+        "sm_bat_hu_thanh"
+      ]
+    },
+    {
+      "id": "fac_sm_hon_minh",
+      "name": "Hồn Minh",
+      "world": "hon_sung_gioi",
+      "group": "factions",
+      "base": "sm_ly_thanh",
+      "seasons": [],
+      "links": [
+        "fac_sm_hon_dien"
+      ]
+    },
+    {
+      "id": "fac_tn_huyen_dao_tong",
+      "name": "Huyền Đạo Tông",
+      "world": "chu_tuoc_tu_ma",
+      "group": "factions",
+      "base": "tn_hang_nhac_son",
+      "seasons": [],
+      "links": [
+        "site_tn_khe_nut_vuc_ngoai"
+      ]
+    },
+    {
+      "id": "fac_tn_thi_am_tong",
+      "name": "Thi Âm Tông",
+      "world": "chu_tuoc_tu_ma",
+      "group": "factions",
+      "base": "tn_quyet_minh_coc",
+      "seasons": [],
+      "links": [
+        "site_tn_khe_nut_vuc_ngoai"
+      ]
+    },
+    {
+      "id": "fac_tn_vo_phong_coc",
+      "name": "Vô Phong Cốc",
+      "world": "chu_tuoc_tu_ma",
+      "group": "factions",
+      "base": "tn_quyet_minh_coc",
+      "seasons": [],
+      "links": [
+        "site_tn_khe_nut_vuc_ngoai"
+      ]
+    },
+    {
+      "id": "fac_tn_lien_minh_tu_ma_hai",
+      "name": "Liên Minh Tứ Đại Lão Tu Ma Hải",
+      "world": "chu_tuoc_tu_ma",
+      "group": "factions",
+      "base": "tn_nam_dau_thanh",
+      "seasons": [],
+      "links": [
+        "site_tn_co_than_chi_dia"
+      ]
+    },
+    {
+      "id": "fac_cm_tam_bo_ham_son",
+      "name": "Tam Bộ Hàm Sơn",
+      "world": "man_gioi_cau_ma",
+      "group": "factions",
+      "base": "cm_ham_son_thanh",
+      "seasons": [],
+      "links": [
+        "site_cm_mo_ham_khong"
+      ]
+    },
+    {
+      "id": "fac_bltt_chu_gia",
+      "name": "Chu Gia (Bạch Đế Thành / Ngọc Nữ Phong)",
+      "world": "thong_thien_gioi",
+      "group": "factions",
+      "base": "bltt_thanh_van_tong_son",
+      "seasons": [],
+      "links": [
+        "site_bltt_tien_phu_ngoc_long"
+      ]
+    },
+    {
+      "id": "fac_bltt_gia_cat_gia",
+      "name": "Gia Cát Gia (Phù Lục Thế Gia)",
+      "world": "thong_thien_gioi",
+      "group": "factions",
+      "base": "bltt_thanh_van_tong_son",
+      "seasons": [],
+      "links": [
+        "site_bltt_tien_phu_ngoc_long"
+      ]
+    },
+    {
+      "id": "fac_ngu_linh_tong",
+      "name": "Ngự Linh Tông (Ma Đạo Lục Tông)",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_thien_la_quoc",
+      "seasons": [],
+      "links": [
+        "pl_thien_la_quoc"
+      ]
+    },
+    {
+      "id": "fac_ma_diem_mon",
+      "name": "Ma Diễm Môn (Ma Đạo Lục Tông)",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_thien_la_quoc",
+      "seasons": [],
+      "links": [
+        "pl_thien_la_quoc"
+      ]
+    },
+    {
+      "id": "fac_thien_sat_tong",
+      "name": "Thiên Sát Tông (Ma Đạo Lục Tông)",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_thien_la_quoc",
+      "seasons": [],
+      "links": [
+        "pl_thien_la_quoc"
+      ]
+    },
+    {
+      "id": "fac_hoang_tuyen_tong",
+      "name": "Hoàng Tuyền Tông (Ma Đạo Lục Tông)",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_thien_la_quoc",
+      "seasons": [],
+      "links": [
+        "pl_thien_la_quoc"
+      ]
+    },
+    {
+      "id": "fac_thien_tinh_tong_nvq",
+      "name": "Thiên Tinh Tông (Nguyên Vũ Quốc)",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_phuong_thi_thien_tinh",
+      "seasons": [],
+      "links": [
+        "pl_phuong_thi_thien_tinh"
+      ]
+    },
+    {
+      "id": "fac_thien_truc_giao",
+      "name": "Thiên Trúc Giáo",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_bac_luong_quoc",
+      "seasons": [],
+      "links": [
+        "pl_bac_luong_quoc"
+      ]
+    },
+    {
+      "id": "fac_hac_sat_giao",
+      "name": "Hắc Sát Giáo (Việt Kinh)",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_hoang_cung_viet_kinh",
+      "seasons": [],
+      "links": [
+        "pl_hoang_cung_viet_kinh"
+      ]
+    },
+    {
+      "id": "fac_cuu_quoc_minh",
+      "name": "Cửu Quốc Minh & Thiên Đạo Hội",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_cuu_quoc_minh",
+      "seasons": [],
+      "links": [
+        "pl_cuu_quoc_minh"
+      ]
+    },
+    {
+      "id": "fac_luc_lien_dien",
+      "name": "Lục Liên Điện",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_khoi_tinh_dao",
+      "seasons": [],
+      "links": [
+        "pl_khoi_tinh_dao"
+      ]
+    },
+    {
+      "id": "fac_cuc_am_dao",
+      "name": "Cực Âm Đảo",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_cuc_am_dao",
+      "seasons": [],
+      "links": [
+        "pl_cuc_am_dao"
+      ]
+    },
+    {
+      "id": "fac_dieu_am_mon",
+      "name": "Diệu Âm Môn",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_thien_tinh_thanh",
+      "seasons": [],
+      "links": [
+        "pl_thien_tinh_thanh"
+      ]
+    },
+    {
+      "id": "fac_phong_lac_thuong_minh",
+      "name": "Phong Lạc Thương Minh",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "pl_thien_tinh_thanh",
+      "seasons": [],
+      "links": [
+        "pl_thien_tinh_thanh"
+      ]
+    },
+    {
+      "id": "fac_mbtm_vo_duong_da_lanh",
+      "name": "Võ Đường Đá Lạnh (Bến Hạ Ngạn)",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "vo_duong_da_lanh_ben_ha_ngan",
+      "seasons": [],
+      "links": [
+        "vo_duong_da_lanh_ben_ha_ngan"
+      ]
+    },
+    {
+      "id": "fac_mbtm_phuong_thuyen_ha_ngan",
+      "name": "Phường Thuyền Hạ Ngạn",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "hieu_buon_ben_ha_ngan",
+      "seasons": [],
+      "links": [
+        "hieu_buon_ben_ha_ngan"
+      ]
+    },
+    {
+      "id": "fac_mbtm_nhom_tho_toi_cong",
+      "name": "Nhóm Thợ Tời & Thuyền Viên Cống Tam Nhịp",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "cong_tam_nhip",
+      "seasons": [],
+      "links": [
+        "cong_tam_nhip"
+      ]
+    },
+    {
+      "id": "fac_mbtm_nha_phu_ha_ngan",
+      "name": "Phủ Nha Hạ Ngạn (Tào Huyện Lệnh)",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "cong_duong_phu_nha_ha_ngan",
+      "seasons": [],
+      "links": [
+        "cong_duong_phu_nha_ha_ngan"
+      ]
+    },
+    {
+      "id": "fac_mbtm_bay_thuy_toc_song_tam",
+      "name": "Bầy Thủy Tộc & Thú Bãi Đẻ Sông Tầm",
+      "world": "pham_gioi",
+      "group": "factions",
+      "base": "bai_de_da_mem_song_tam",
+      "seasons": [],
+      "links": [
+        "bai_de_da_mem_song_tam"
+      ]
+    }
+  ]
+}

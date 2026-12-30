@@ -1,0 +1,214 @@
+{
+  "name": "Sơn hà ký",
+  "here": "Đang ở",
+  "find": "Về vị trí hiện tại",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ",
+  "realm": [
+    "Phàm Giới",
+    "Linh Giới"
+  ],
+  "current": "Hiện tại",
+  "seen": "Đã qua",
+  "unseen": "Chưa đến",
+  "locked": "Cần đạt",
+  "road": "Đi theo lộ trình",
+  "fly": "Phi chu",
+  "via": "Qua",
+  "time": "tiết",
+  "year": "Năm",
+  "price": "linh thạch",
+  "arrive": "Đến",
+  "expired": "Không đủ thọ nguyên",
+  "busy": "Hãy hoàn tất cảnh đang diễn ra trước khi rời đi.",
+  "poor": "Thiếu linh thạch",
+  "work": "Nhận việc",
+  "earn": "Nhận {0} linh thạch · 1 tiết",
+  "workLog": "{0} · {1}. Nhận {2} linh thạch.",
+  "jobs": [
+    "Gánh hàng qua đèo",
+    "Chép sổ cho thương đội",
+    "Hái thuốc trong rừng",
+    "Dẫn thuyền qua bãi cạn",
+    "Tu bổ trận văn"
+  ],
+  "trip": "{0} đến {1} qua {2} tiết. Tăng {3} tu vi.",
+  "travel": "Lên đường",
+  "calendar": "Lịch biến cố",
+  "history": "Sử ký",
+  "now": "Đang mở",
+  "later": "Kỳ sau",
+  "go": "Tìm trên bản đồ",
+  "enter": "Tham dự",
+  "remain": "Còn {0} tiết",
+  "miss": "Đã quá hạn nhập cuộc",
+  "late": "Tới nơi sẽ quá hạn",
+  "round": "Chặng",
+  "attempt": "Mỗi lựa chọn tốn 1 tiết. Qua chặng đầu được +3 cho lượt cuối.",
+  "status": [
+    "Điêu tàn",
+    "Khó khăn",
+    "Ổn định",
+    "Sung túc",
+    "Hưng thịnh"
+  ],
+  "market": "Giá hàng",
+  "kind": [
+    "Đại hội",
+    "Thú triều",
+    "Bí cảnh"
+  ],
+  "favor": "Giúp dân · tăng danh vọng, được trợ giúp ở loại biến cố kế tiếp",
+  "gain": "Cầu lợi · linh thạch",
+  "done": "Đã khép lại",
+  "roll": "Gieo",
+  "fail": "Thất bại",
+  "win": "Thành công",
+  "next": "Tiếp diễn",
+  "prize": "{0} linh thạch · {1} danh vọng giang hồ",
+  "empty": "Chưa có biến cố nào khép lại.",
+  "abandon": "Rời nơi này hoặc để quá hạn sẽ bỏ lỡ chặng cuối.",
+  "notice": "Tin thiên hạ",
+  "resolve": "Những nơi khác vừa đổi vận. Xem Sử ký trong Thiên Hạ.",
+  "truce": "Đường buôn yên ổn. Dân chúng sửa sang lại chợ.",
+  "wave": "Đường vận lương tắc nghẽn. Giá hàng trong trấn tăng.",
+  "pick": "Chọn địa danh",
+  "mapHelp": "Kéo bản đồ để xem đường đi. Dấu son chỉ nơi có biến cố.",
+  "discount": "Giá vật phẩm địa phương",
+  "stories": [
+    {
+      "title": "Hội võ qua sông",
+      "open": "Gia Nguyên mở hội chọn người áp tải thóc. Trước giờ thượng đài, đối thủ của ngươi lén giấu một bàn tay đang run. Nếu hắn bị loại, cả nhà mất suất đi làm mùa đông.",
+      "pass": "Hắn chỉ ngươi ván sàn mục, nơi nhiều người đã trượt ngã.",
+      "fail": "Trọng tài không cho hoãn. Mưa bắt đầu nặng hạt.",
+      "final": "Trận cuối, một tấm ván vỡ. Đối thủ mất đà ngay sát mép nước.",
+      "good": "Hai người thay nhau giữ tiêu. Thuyền chở thóc cập bến trước đêm.",
+      "rich": "Ngươi lĩnh cờ, còn chiếc ghế bên cạnh trên thuyền để trống.",
+      "loss": "Đoàn thuyền tìm người khác. Trên bờ còn lá cờ rách vướng chân cầu.",
+      "labels": [
+        "Giúp hắn cố định cổ tay",
+        "Đọc bộ pháp của đối thủ",
+        "Kéo đối thủ lên cùng đứng",
+        "Dồn lực giành cờ đầu"
+      ],
+      "stats": [
+        "nhuc_than",
+        "ngo_tinh",
+        "than_phap",
+        "nhuc_than"
+      ]
+    },
+    {
+      "title": "Rừng trúc dậy sóng",
+      "open": "Chim rời tổ giữa trưa. Dưới dốc, đàn thú từ núi đang ép sát xóm đốt than. Người giữ trạm bảo ngươi thổi sáo gọi viện binh, nhưng trong gió còn tiếng con non.",
+      "pass": "Ngươi tìm được khe núi đủ rộng cho cả đàn lách qua.",
+      "fail": "Một thân trúc gãy ngang, chia đôi đường rút.",
+      "final": "Con đầu đàn húc tung cọc rào. Vết dây siết vẫn hằn trên cổ nó.",
+      "good": "Đường di cư mở lại. Người đốt than dời lò ra xa khe núi.",
+      "rich": "Trạm còn đứng. Thương lái trả hậu cho người bảo vệ đoàn xe.",
+      "loss": "Đàn thú tràn qua kho than. Nhiều nhà phải mua gạo chịu.",
+      "labels": [
+        "Lần theo tiếng con non",
+        "Đưa dân sang đường muối",
+        "Cắt dây, mở lối về rừng",
+        "Chặn đầu đàn để giữ trạm"
+      ],
+      "stats": [
+        "than_thuc",
+        "than_phap",
+        "ngo_tinh",
+        "nhuc_than"
+      ]
+    },
+    {
+      "title": "Kho ngầm Vân Tân",
+      "open": "Bãi bùn lộ một cửa đá cắm đầy thẻ tre. Bên trên có tên những người từng mất tích. Bà lái đò nhận ra chữ của con trai mình. Nước sẽ lên ngay khi gió đổi.",
+      "pass": "Ngươi tìm thấy dây kéo chuông báo lũ thông lên mặt nước.",
+      "fail": "Nước đã ngang ngực. Ngươi chỉ kịp mang một thứ trở ra.",
+      "final": "Trong hốc đá là túi hạt sen còn khô và cuốn sổ ghi đường đi của đoàn dân chạy lũ.",
+      "good": "Đọc đến dòng cuối, bà lão nhờ ngươi viết một lá thư đi xa.",
+      "rich": "Hạt sen nảy mầm trong chậu của một nhà buôn thuốc.",
+      "loss": "Triều lấp kín cửa đá, những tấm thẻ lại chìm dưới bùn.",
+      "labels": [
+        "Chép dấu triều lên mạn đò",
+        "Lặn qua bậc đá sụt",
+        "Cứu cuốn sổ cho người đợi",
+        "Mang túi hạt về bán"
+      ],
+      "stats": [
+        "ngo_tinh",
+        "nhuc_than",
+        "than_phap",
+        "khi_van"
+      ]
+    },
+    {
+      "title": "Luận pháp ngoài quan",
+      "open": "Khách phi thăng phải tranh một suất giữ thành. Người đứng trước ngươi điều khiển kiếm bằng một sợi tóc bạc, mỗi lượt lại quên đi một gương mặt.",
+      "pass": "Sợi tóc chùng xuống. Một khoảng trống mở ra giữa hai vòng kiếm.",
+      "fail": "Trận quang lóa mắt, không còn thấy người bên kia.",
+      "final": "Chuông đã điểm. Ban giám khảo vẫn chưa nhận ra kiếm trận đang hút ký ức của cả khán đài.",
+      "good": "Những người được cứu cùng ký tên bảo lãnh cho ngươi.",
+      "rich": "Ngươi đứng đầu bảng và nhận bổng lộc của quân trấn thủ.",
+      "loss": "Kiếm trận đóng lại. Người xem quên mất tên kẻ thắng.",
+      "labels": [
+        "Chia sẻ phép giữ thần trí",
+        "Nhìn ra chỗ đứt của kiếm",
+        "Dừng trận để cứu người xem",
+        "Phá mắt trận giành suất gác"
+      ],
+      "stats": [
+        "than_thuc",
+        "ngo_tinh",
+        "can_co",
+        "than_phap"
+      ]
+    },
+    {
+      "title": "Thú triều cát bạc",
+      "open": "Lính biên quan mất liên lạc với trạm tiền tiêu. Từ sau thành cát, hàng trăm lưng thú nhô lên. Những vệt sáng dưới chân chúng trùng với trận văn trên cổng.",
+      "pass": "Một dải cát lặng để lộ đường vào trận tâm.",
+      "fail": "Cát lấp mất đường về. Tiếng chuông báo động đột ngột tắt.",
+      "final": "Trận giữ ải đã hút cạn nguồn nước ngầm. Đàn thú đánh hơi thấy giếng cuối cùng dưới tháp.",
+      "good": "Đàn thú theo dòng nước mới. Đường qua quan dần mở lại.",
+      "rich": "Giếng nước được giữ cho đoàn xe, quan quân lập tức trả thưởng.",
+      "loss": "Cổng quan vỡ một góc. Giá tiếp tế tăng theo từng chuyến hàng.",
+      "labels": [
+        "Đọc mạch cát đang chảy",
+        "Đưa lính gác lên gò cao",
+        "Chia nước để dẫn thú đi",
+        "Cố thủ bên giếng cuối"
+      ],
+      "stats": [
+        "ngo_tinh",
+        "nhuc_than",
+        "than_thuc",
+        "can_co"
+      ]
+    },
+    {
+      "title": "Thư khố trong mây",
+      "open": "Giữa lúc sang sông, ngươi thấy một mái thư khố trôi ngược dòng. Người chèo đò nhận ra nơi giữ những lá thư chưa tới hạ giới từ trăm năm trước.",
+      "pass": "Thư khố ngừng xoay trong một nhịp thở.",
+      "fail": "Sàn gỗ đã chìm quá nửa vào mây.",
+      "final": "Trên án có bản đồ vượt giới cùng một túi thư xin nhận lại người thân. Mái nhà bắt đầu tan.",
+      "good": "Nhiều năm muộn, những bức thư vẫn tìm được người đọc.",
+      "rich": "Người dẫn đường trả giá cao cho tấm bản đồ còn nguyên.",
+      "loss": "Thư khố chìm xuống. Trên bến vương mấy sợi chỉ buộc thư.",
+      "labels": [
+        "Cột thuyền theo bóng trăng",
+        "Nghe tiếng niêm phong rạn",
+        "Gửi túi thư về quê cũ",
+        "Giữ bản đồ vượt giới"
+      ],
+      "stats": [
+        "than_phap",
+        "than_thuc",
+        "khi_van",
+        "ngo_tinh"
+      ]
+    }
+  ],
+  "join": "Xem biến cố",
+  "aided": "Người từng chịu ơn đã gửi thư dẫn đường. Vòng đầu giảm 2 DC."
+}

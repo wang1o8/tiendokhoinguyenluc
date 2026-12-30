@@ -1,0 +1,32 @@
+[
+  {
+    "id": "phe_kim_trung",
+    "name": "Phệ Kim Trùng",
+    "quality": "purple",
+    "desc": "Kỳ trùng thượng cổ cắn nuốt vạn vật, không sợ pháp bảo.",
+    "atk": 24,
+    "def": 14,
+    "tuViPct": 10,
+    "price": 380
+  },
+  {
+    "id": "linh_ho",
+    "name": "Bạch Ngọc Linh Hồ",
+    "quality": "green",
+    "desc": "Linh thú thông minh giúp cảm ứng linh dược gần đó.",
+    "atk": 8,
+    "def": 6,
+    "tuViPct": 8,
+    "price": 120
+  },
+  {
+    "id": "thiet_giap_tich",
+    "name": "Thiết Giáp Quy",
+    "quality": "blue",
+    "desc": "Mai rùa vững chắc, hộ thân cực tốt trong các chuyến thám hiểm.",
+    "atk": 10,
+    "def": 20,
+    "tuViPct": 6,
+    "price": 220
+  }
+]

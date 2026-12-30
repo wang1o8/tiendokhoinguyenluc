@@ -1,0 +1,1040 @@
+{
+  "sub_a_luc": {
+    "i": 0,
+    "args": [
+      0,
+      7,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "bskt_child_mortal_01",
+        "Ngồi bên bậc đá thứ ba giúp Bùi Tự xếp thẻ tre cũ, để mắt tới nét mực trên trang sổ năm lũ",
+        15
+      ],
+      [
+        "bskt_child_mortal_02",
+        "Đứng nép bên hiên trạm sổ, nghe lén cuộc mặc cả giữa Phùng Khiêm và Bùi Tự",
+        7
+      ],
+      [
+        "bskt_y0_mortal_01",
+        "Đốt ba nén nhang trắng giữa hai tấm bia lệch nhau mười chín năm, lần hỏi xem cái tên 'Trần Túc' còn ăn suất gạo sống hay đã thành ma",
+        16
+      ],
+      [
+        "bskt_y0_mortal_02",
+        "Gặp riêng Bùi Tự trong trạm gỗ, ép hỏi về hai lần sửa họ và những suất gạo mang tên Trần Túc",
+        14
+      ],
+      [
+        "thread",
+        "ferry",
+        "seal"
+      ],
+      [
+        "bskt_y0_mortal_03",
+        "Lợi dụng lúc Lữ Thanh mải ngắm la bàn, men theo tiếng gõ cộc cộc của Cộc Đuôi lách vào khe đá dưới tấm bia cũ",
+        17
+      ],
+      [
+        "bskt_y0_mortal_04",
+        "Giúp Phùng Khiêm đổ đá lấp cửa kho và niêm phong lại sổ sạch của Bùi Tự",
+        8
+      ],
+      [
+        "bskt_y4_port_01",
+        "Lén mở lại nắp đá dưới bãi lau, dọn sạch kho thóc ngầm chuẩn bị chống trò găm hàng tăng giá của Chu Thừa",
+        14
+      ],
+      [
+        "bskt_y4_port_03",
+        "Mở toang cửa kho thóc ngầm làm nơi cứu đói và trú ẩn công khai cho dân phu cảng",
+        14
+      ],
+      [
+        "bskt_y17_craft_01",
+        "Xông vào trạm sổ đang ngập nước để giành lại sổ hộ tịch gốc và khế ước trước khi người nhà Phùng Khiêm đốt sạch",
+        19
+      ],
+      [
+        "bskt_y17_craft_04",
+        "Chủ động rút đá chống vòm để gian hầm sụp kín xuống bùn, khép lại mọi lòng tham đời sau",
+        3
+      ],
+      [
+        "bskt_y17_craft_05",
+        "Sống độc thân tới cuối đời, gửi lại bản đồ vẽ tay và lời đồn quán trà cho người ngoài hữu duyên",
+        19
+      ],
+      [
+        "bskt_postdeath_entry",
+        "Lần vào với tư cách Người ngoài khảo sát di chỉ Bãi Bia Đôi đổ nát",
+        13
+      ],
+      [
+        "bskt_postdeath_outsider_ruin",
+        "Không đào bới di chỉ; chép lại văn bia và hỏi chuyện người già quanh vùng để viết lại bản sử thật",
+        19
+      ],
+      [
+        "bskt_postdeath_empty_room_ledger",
+        "Bán tin đồn 'động phủ tiên sư' cho thương lái Gia Nguyên để đổi lộ phí bỏ đi nơi khác",
+        8
+      ],
+      [
+        "bskt_end_01",
+        "Khép lại trang sổ cuối cùng bên Bãi Bia Đôi, giao lại tên bến và câu chuyện cho đời sau",
+        17
+      ]
+    ],
+    "end": "end_bskt_slandered_silence",
+    "clues": [
+      "bskt_child_mortal_01",
+      "bskt_child_mortal_02",
+      "bskt_y0_mortal_01",
+      "bskt_y0_mortal_02",
+      "bskt_y0_mortal_03",
+      "bskt_y0_mortal_04",
+      "bskt_y4_port_01",
+      "bskt_postdeath_empty_room_ledger"
+    ]
+  },
+  "sub_phung_khiem_chu_thua": {
+    "i": 0,
+    "args": [
+      0,
+      7,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "bskt_child_mortal_01",
+        "Ngồi bên bậc đá thứ ba giúp Bùi Tự xếp thẻ tre cũ, để mắt tới nét mực trên trang sổ năm lũ",
+        15
+      ],
+      [
+        "bskt_child_mortal_02",
+        "Đứng nép bên hiên trạm sổ, nghe lén cuộc mặc cả giữa Phùng Khiêm và Bùi Tự",
+        7
+      ],
+      [
+        "bskt_y0_mortal_01",
+        "Đốt ba nén nhang trắng giữa hai tấm bia lệch nhau mười chín năm, lần hỏi xem cái tên 'Trần Túc' còn ăn suất gạo sống hay đã thành ma",
+        16
+      ],
+      [
+        "bskt_y0_mortal_02",
+        "Gặp riêng Bùi Tự trong trạm gỗ, ép hỏi về hai lần sửa họ và những suất gạo mang tên Trần Túc",
+        14
+      ],
+      [
+        "thread",
+        "ferry",
+        "seal"
+      ],
+      [
+        "bskt_y0_mortal_03",
+        "Lợi dụng lúc Lữ Thanh mải ngắm la bàn, men theo tiếng gõ cộc cộc của Cộc Đuôi lách vào khe đá dưới tấm bia cũ",
+        17
+      ],
+      [
+        "bskt_y0_mortal_04",
+        "Giúp Phùng Khiêm đổ đá lấp cửa kho và niêm phong lại sổ sạch của Bùi Tự",
+        8
+      ],
+      [
+        "bskt_y4_port_01",
+        "Lén mở lại nắp đá dưới bãi lau, dọn sạch kho thóc ngầm chuẩn bị chống trò găm hàng tăng giá của Chu Thừa",
+        14
+      ],
+      [
+        "bskt_y4_port_03",
+        "Mở toang cửa kho thóc ngầm làm nơi cứu đói và trú ẩn công khai cho dân phu cảng",
+        14
+      ],
+      [
+        "bskt_y17_craft_01",
+        "Xông vào trạm sổ đang ngập nước để giành lại sổ hộ tịch gốc và khế ước trước khi người nhà Phùng Khiêm đốt sạch",
+        19
+      ],
+      [
+        "bskt_y17_craft_04",
+        "Chủ động rút đá chống vòm để gian hầm sụp kín xuống bùn, khép lại mọi lòng tham đời sau",
+        3
+      ],
+      [
+        "bskt_y17_craft_05",
+        "Sống độc thân tới cuối đời, gửi lại bản đồ vẽ tay và lời đồn quán trà cho người ngoài hữu duyên",
+        19
+      ],
+      [
+        "bskt_postdeath_entry",
+        "Lần vào với tư cách Người ngoài khảo sát di chỉ Bãi Bia Đôi đổ nát",
+        13
+      ],
+      [
+        "bskt_postdeath_outsider_ruin",
+        "Không đào bới di chỉ; chép lại văn bia và hỏi chuyện người già quanh vùng để viết lại bản sử thật",
+        19
+      ],
+      [
+        "bskt_postdeath_empty_room_ledger",
+        "Bán tin đồn 'động phủ tiên sư' cho thương lái Gia Nguyên để đổi lộ phí bỏ đi nơi khác",
+        8
+      ],
+      [
+        "bskt_end_01",
+        "Khép lại trang sổ cuối cùng bên Bãi Bia Đôi, giao lại tên bến và câu chuyện cho đời sau",
+        17
+      ]
+    ],
+    "end": "end_bskt_slandered_silence",
+    "clues": [
+      "bskt_child_mortal_01",
+      "bskt_child_mortal_02",
+      "bskt_y0_mortal_01",
+      "bskt_y0_mortal_02",
+      "bskt_y0_mortal_03",
+      "bskt_y0_mortal_04",
+      "bskt_y4_port_01",
+      "bskt_postdeath_empty_room_ledger"
+    ]
+  },
+  "sub_ta_mien": {
+    "i": 0,
+    "args": [
+      0,
+      7,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "bskt_child_mortal_01",
+        "Ngồi bên bậc đá thứ ba giúp Bùi Tự xếp thẻ tre cũ, để mắt tới nét mực trên trang sổ năm lũ",
+        15
+      ],
+      [
+        "bskt_child_mortal_02",
+        "Đứng nép bên hiên trạm sổ, nghe lén cuộc mặc cả giữa Phùng Khiêm và Bùi Tự",
+        7
+      ],
+      [
+        "bskt_y0_mortal_01",
+        "Đốt ba nén nhang trắng giữa hai tấm bia lệch nhau mười chín năm, lần hỏi xem cái tên 'Trần Túc' còn ăn suất gạo sống hay đã thành ma",
+        16
+      ],
+      [
+        "bskt_y0_mortal_02",
+        "Gặp riêng Bùi Tự trong trạm gỗ, ép hỏi về hai lần sửa họ và những suất gạo mang tên Trần Túc",
+        14
+      ],
+      [
+        "thread",
+        "ferry",
+        "seal"
+      ],
+      [
+        "bskt_y0_mortal_03",
+        "Lợi dụng lúc Lữ Thanh mải ngắm la bàn, men theo tiếng gõ cộc cộc của Cộc Đuôi lách vào khe đá dưới tấm bia cũ",
+        17
+      ],
+      [
+        "bskt_y0_mortal_04",
+        "Giúp Phùng Khiêm đổ đá lấp cửa kho và niêm phong lại sổ sạch của Bùi Tự",
+        8
+      ],
+      [
+        "bskt_y4_port_01",
+        "Lén mở lại nắp đá dưới bãi lau, dọn sạch kho thóc ngầm chuẩn bị chống trò găm hàng tăng giá của Chu Thừa",
+        14
+      ],
+      [
+        "bskt_y4_port_03",
+        "Mở toang cửa kho thóc ngầm làm nơi cứu đói và trú ẩn công khai cho dân phu cảng",
+        14
+      ],
+      [
+        "bskt_y17_craft_01",
+        "Xông vào trạm sổ đang ngập nước để giành lại sổ hộ tịch gốc và khế ước trước khi người nhà Phùng Khiêm đốt sạch",
+        19
+      ],
+      [
+        "bskt_y17_craft_04",
+        "Chủ động rút đá chống vòm để gian hầm sụp kín xuống bùn, khép lại mọi lòng tham đời sau",
+        3
+      ],
+      [
+        "bskt_y17_craft_05",
+        "Sống độc thân tới cuối đời, gửi lại bản đồ vẽ tay và lời đồn quán trà cho người ngoài hữu duyên",
+        19
+      ],
+      [
+        "bskt_postdeath_entry",
+        "Lần vào với tư cách Người ngoài khảo sát di chỉ Bãi Bia Đôi đổ nát",
+        13
+      ],
+      [
+        "bskt_postdeath_outsider_ruin",
+        "Không đào bới di chỉ; chép lại văn bia và hỏi chuyện người già quanh vùng để viết lại bản sử thật",
+        19
+      ],
+      [
+        "bskt_postdeath_empty_room_ledger",
+        "Bán tin đồn 'động phủ tiên sư' cho thương lái Gia Nguyên để đổi lộ phí bỏ đi nơi khác",
+        8
+      ],
+      [
+        "bskt_end_01",
+        "Khép lại trang sổ cuối cùng bên Bãi Bia Đôi, giao lại tên bến và câu chuyện cho đời sau",
+        17
+      ]
+    ],
+    "end": "end_bskt_slandered_silence",
+    "clues": [
+      "bskt_child_mortal_01",
+      "bskt_child_mortal_02",
+      "bskt_y0_mortal_01",
+      "bskt_y0_mortal_02",
+      "bskt_y0_mortal_03",
+      "bskt_y0_mortal_04",
+      "bskt_y4_port_01",
+      "bskt_postdeath_empty_room_ledger"
+    ]
+  },
+  "sub_bui_tu": {
+    "i": 0,
+    "args": [
+      0,
+      7,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "bskt_child_mortal_01",
+        "Ngồi bên bậc đá thứ ba giúp Bùi Tự xếp thẻ tre cũ, để mắt tới nét mực trên trang sổ năm lũ",
+        15
+      ],
+      [
+        "bskt_child_mortal_02",
+        "Đứng nép bên hiên trạm sổ, nghe lén cuộc mặc cả giữa Phùng Khiêm và Bùi Tự",
+        7
+      ],
+      [
+        "bskt_y0_mortal_01",
+        "Đốt ba nén nhang trắng giữa hai tấm bia lệch nhau mười chín năm, lần hỏi xem cái tên 'Trần Túc' còn ăn suất gạo sống hay đã thành ma",
+        16
+      ],
+      [
+        "bskt_y0_mortal_02",
+        "Gặp riêng Bùi Tự trong trạm gỗ, ép hỏi về hai lần sửa họ và những suất gạo mang tên Trần Túc",
+        14
+      ],
+      [
+        "thread",
+        "ferry",
+        "seal"
+      ],
+      [
+        "bskt_y0_mortal_03",
+        "Lợi dụng lúc Lữ Thanh mải ngắm la bàn, men theo tiếng gõ cộc cộc của Cộc Đuôi lách vào khe đá dưới tấm bia cũ",
+        17
+      ],
+      [
+        "bskt_y0_mortal_04",
+        "Giúp Phùng Khiêm đổ đá lấp cửa kho và niêm phong lại sổ sạch của Bùi Tự",
+        8
+      ],
+      [
+        "bskt_y4_port_01",
+        "Lén mở lại nắp đá dưới bãi lau, dọn sạch kho thóc ngầm chuẩn bị chống trò găm hàng tăng giá của Chu Thừa",
+        14
+      ],
+      [
+        "bskt_y4_port_03",
+        "Mở toang cửa kho thóc ngầm làm nơi cứu đói và trú ẩn công khai cho dân phu cảng",
+        14
+      ],
+      [
+        "bskt_y17_craft_01",
+        "Xông vào trạm sổ đang ngập nước để giành lại sổ hộ tịch gốc và khế ước trước khi người nhà Phùng Khiêm đốt sạch",
+        19
+      ],
+      [
+        "bskt_y17_craft_04",
+        "Chủ động rút đá chống vòm để gian hầm sụp kín xuống bùn, khép lại mọi lòng tham đời sau",
+        3
+      ],
+      [
+        "bskt_y17_craft_05",
+        "Sống độc thân tới cuối đời, gửi lại bản đồ vẽ tay và lời đồn quán trà cho người ngoài hữu duyên",
+        19
+      ],
+      [
+        "bskt_postdeath_entry",
+        "Lần vào với tư cách Người ngoài khảo sát di chỉ Bãi Bia Đôi đổ nát",
+        13
+      ],
+      [
+        "bskt_postdeath_outsider_ruin",
+        "Không đào bới di chỉ; chép lại văn bia và hỏi chuyện người già quanh vùng để viết lại bản sử thật",
+        19
+      ],
+      [
+        "bskt_postdeath_empty_room_ledger",
+        "Bán tin đồn 'động phủ tiên sư' cho thương lái Gia Nguyên để đổi lộ phí bỏ đi nơi khác",
+        8
+      ],
+      [
+        "bskt_end_01",
+        "Khép lại trang sổ cuối cùng bên Bãi Bia Đôi, giao lại tên bến và câu chuyện cho đời sau",
+        17
+      ]
+    ],
+    "end": "end_bskt_slandered_silence",
+    "clues": [
+      "bskt_child_mortal_01",
+      "bskt_child_mortal_02",
+      "bskt_y0_mortal_01",
+      "bskt_y0_mortal_02",
+      "bskt_y0_mortal_03",
+      "bskt_y0_mortal_04",
+      "bskt_y4_port_01",
+      "bskt_postdeath_empty_room_ledger"
+    ]
+  },
+  "sub_coc_duoi": {
+    "i": 0,
+    "args": [
+      0,
+      7,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "bskt_child_mortal_01",
+        "Ngồi bên bậc đá thứ ba giúp Bùi Tự xếp thẻ tre cũ, để mắt tới nét mực trên trang sổ năm lũ",
+        15
+      ],
+      [
+        "bskt_child_mortal_02",
+        "Đứng nép bên hiên trạm sổ, nghe lén cuộc mặc cả giữa Phùng Khiêm và Bùi Tự",
+        7
+      ],
+      [
+        "bskt_y0_mortal_01",
+        "Đốt ba nén nhang trắng giữa hai tấm bia lệch nhau mười chín năm, lần hỏi xem cái tên 'Trần Túc' còn ăn suất gạo sống hay đã thành ma",
+        16
+      ],
+      [
+        "bskt_y0_mortal_02",
+        "Gặp riêng Bùi Tự trong trạm gỗ, ép hỏi về hai lần sửa họ và những suất gạo mang tên Trần Túc",
+        14
+      ],
+      [
+        "thread",
+        "ferry",
+        "seal"
+      ],
+      [
+        "bskt_y0_mortal_03",
+        "Lợi dụng lúc Lữ Thanh mải ngắm la bàn, men theo tiếng gõ cộc cộc của Cộc Đuôi lách vào khe đá dưới tấm bia cũ",
+        17
+      ],
+      [
+        "bskt_y0_mortal_04",
+        "Giúp Phùng Khiêm đổ đá lấp cửa kho và niêm phong lại sổ sạch của Bùi Tự",
+        8
+      ],
+      [
+        "bskt_y4_port_01",
+        "Lén mở lại nắp đá dưới bãi lau, dọn sạch kho thóc ngầm chuẩn bị chống trò găm hàng tăng giá của Chu Thừa",
+        14
+      ],
+      [
+        "bskt_y4_port_03",
+        "Mở toang cửa kho thóc ngầm làm nơi cứu đói và trú ẩn công khai cho dân phu cảng",
+        14
+      ],
+      [
+        "bskt_y17_craft_01",
+        "Xông vào trạm sổ đang ngập nước để giành lại sổ hộ tịch gốc và khế ước trước khi người nhà Phùng Khiêm đốt sạch",
+        19
+      ],
+      [
+        "bskt_y17_craft_04",
+        "Chủ động rút đá chống vòm để gian hầm sụp kín xuống bùn, khép lại mọi lòng tham đời sau",
+        3
+      ],
+      [
+        "bskt_y17_craft_05",
+        "Sống độc thân tới cuối đời, gửi lại bản đồ vẽ tay và lời đồn quán trà cho người ngoài hữu duyên",
+        19
+      ],
+      [
+        "bskt_postdeath_entry",
+        "Lần vào với tư cách Người ngoài khảo sát di chỉ Bãi Bia Đôi đổ nát",
+        13
+      ],
+      [
+        "bskt_postdeath_outsider_ruin",
+        "Không đào bới di chỉ; chép lại văn bia và hỏi chuyện người già quanh vùng để viết lại bản sử thật",
+        19
+      ],
+      [
+        "bskt_postdeath_empty_room_ledger",
+        "Bán tin đồn 'động phủ tiên sư' cho thương lái Gia Nguyên để đổi lộ phí bỏ đi nơi khác",
+        8
+      ],
+      [
+        "bskt_end_01",
+        "Khép lại trang sổ cuối cùng bên Bãi Bia Đôi, giao lại tên bến và câu chuyện cho đời sau",
+        17
+      ]
+    ],
+    "end": "end_bskt_slandered_silence",
+    "clues": [
+      "bskt_child_mortal_01",
+      "bskt_child_mortal_02",
+      "bskt_y0_mortal_01",
+      "bskt_y0_mortal_02",
+      "bskt_y0_mortal_03",
+      "bskt_y0_mortal_04",
+      "bskt_y4_port_01",
+      "bskt_postdeath_empty_room_ledger"
+    ]
+  },
+  "sub_doan_moc": {
+    "i": 0,
+    "args": [
+      0,
+      7,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "bskt_child_mortal_01",
+        "Ngồi bên bậc đá thứ ba giúp Bùi Tự xếp thẻ tre cũ, để mắt tới nét mực trên trang sổ năm lũ",
+        15
+      ],
+      [
+        "bskt_child_mortal_02",
+        "Đứng nép bên hiên trạm sổ, nghe lén cuộc mặc cả giữa Phùng Khiêm và Bùi Tự",
+        7
+      ],
+      [
+        "bskt_y0_mortal_01",
+        "Đốt ba nén nhang trắng giữa hai tấm bia lệch nhau mười chín năm, lần hỏi xem cái tên 'Trần Túc' còn ăn suất gạo sống hay đã thành ma",
+        16
+      ],
+      [
+        "bskt_y0_mortal_02",
+        "Gặp riêng Bùi Tự trong trạm gỗ, ép hỏi về hai lần sửa họ và những suất gạo mang tên Trần Túc",
+        14
+      ],
+      [
+        "thread",
+        "ferry",
+        "seal"
+      ],
+      [
+        "bskt_y0_mortal_03",
+        "Lợi dụng lúc Lữ Thanh mải ngắm la bàn, men theo tiếng gõ cộc cộc của Cộc Đuôi lách vào khe đá dưới tấm bia cũ",
+        17
+      ],
+      [
+        "bskt_y0_mortal_04",
+        "Giúp Phùng Khiêm đổ đá lấp cửa kho và niêm phong lại sổ sạch của Bùi Tự",
+        8
+      ],
+      [
+        "bskt_y4_port_01",
+        "Lén mở lại nắp đá dưới bãi lau, dọn sạch kho thóc ngầm chuẩn bị chống trò găm hàng tăng giá của Chu Thừa",
+        14
+      ],
+      [
+        "bskt_y4_port_03",
+        "Mở toang cửa kho thóc ngầm làm nơi cứu đói và trú ẩn công khai cho dân phu cảng",
+        14
+      ],
+      [
+        "bskt_y17_craft_01",
+        "Xông vào trạm sổ đang ngập nước để giành lại sổ hộ tịch gốc và khế ước trước khi người nhà Phùng Khiêm đốt sạch",
+        19
+      ],
+      [
+        "bskt_y17_craft_04",
+        "Chủ động rút đá chống vòm để gian hầm sụp kín xuống bùn, khép lại mọi lòng tham đời sau",
+        3
+      ],
+      [
+        "bskt_y17_craft_05",
+        "Sống độc thân tới cuối đời, gửi lại bản đồ vẽ tay và lời đồn quán trà cho người ngoài hữu duyên",
+        19
+      ],
+      [
+        "bskt_postdeath_entry",
+        "Lần vào với tư cách Người ngoài khảo sát di chỉ Bãi Bia Đôi đổ nát",
+        13
+      ],
+      [
+        "bskt_postdeath_outsider_ruin",
+        "Không đào bới di chỉ; chép lại văn bia và hỏi chuyện người già quanh vùng để viết lại bản sử thật",
+        19
+      ],
+      [
+        "bskt_postdeath_empty_room_ledger",
+        "Bán tin đồn 'động phủ tiên sư' cho thương lái Gia Nguyên để đổi lộ phí bỏ đi nơi khác",
+        8
+      ],
+      [
+        "bskt_end_01",
+        "Khép lại trang sổ cuối cùng bên Bãi Bia Đôi, giao lại tên bến và câu chuyện cho đời sau",
+        17
+      ]
+    ],
+    "end": "end_bskt_slandered_silence",
+    "clues": [
+      "bskt_child_mortal_01",
+      "bskt_child_mortal_02",
+      "bskt_y0_mortal_01",
+      "bskt_y0_mortal_02",
+      "bskt_y0_mortal_03",
+      "bskt_y0_mortal_04",
+      "bskt_y4_port_01",
+      "bskt_postdeath_empty_room_ledger"
+    ]
+  },
+  "sub_lu_thanh": {
+    "i": 0,
+    "args": [
+      0,
+      7,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "bskt_child_mortal_01",
+        "Ngồi bên bậc đá thứ ba giúp Bùi Tự xếp thẻ tre cũ, để mắt tới nét mực trên trang sổ năm lũ",
+        15
+      ],
+      [
+        "bskt_child_mortal_02",
+        "Đứng nép bên hiên trạm sổ, nghe lén cuộc mặc cả giữa Phùng Khiêm và Bùi Tự",
+        7
+      ],
+      [
+        "bskt_y0_mortal_01",
+        "Đốt ba nén nhang trắng giữa hai tấm bia lệch nhau mười chín năm, lần hỏi xem cái tên 'Trần Túc' còn ăn suất gạo sống hay đã thành ma",
+        16
+      ],
+      [
+        "bskt_y0_mortal_02",
+        "Gặp riêng Bùi Tự trong trạm gỗ, ép hỏi về hai lần sửa họ và những suất gạo mang tên Trần Túc",
+        14
+      ],
+      [
+        "thread",
+        "ferry",
+        "seal"
+      ],
+      [
+        "bskt_y0_mortal_03",
+        "Lợi dụng lúc Lữ Thanh mải ngắm la bàn, men theo tiếng gõ cộc cộc của Cộc Đuôi lách vào khe đá dưới tấm bia cũ",
+        17
+      ],
+      [
+        "bskt_y0_mortal_04",
+        "Giúp Phùng Khiêm đổ đá lấp cửa kho và niêm phong lại sổ sạch của Bùi Tự",
+        8
+      ],
+      [
+        "bskt_y4_port_01",
+        "Lén mở lại nắp đá dưới bãi lau, dọn sạch kho thóc ngầm chuẩn bị chống trò găm hàng tăng giá của Chu Thừa",
+        14
+      ],
+      [
+        "bskt_y4_port_03",
+        "Mở toang cửa kho thóc ngầm làm nơi cứu đói và trú ẩn công khai cho dân phu cảng",
+        14
+      ],
+      [
+        "bskt_y17_craft_01",
+        "Xông vào trạm sổ đang ngập nước để giành lại sổ hộ tịch gốc và khế ước trước khi người nhà Phùng Khiêm đốt sạch",
+        19
+      ],
+      [
+        "bskt_y17_craft_04",
+        "Chủ động rút đá chống vòm để gian hầm sụp kín xuống bùn, khép lại mọi lòng tham đời sau",
+        3
+      ],
+      [
+        "bskt_y17_craft_05",
+        "Sống độc thân tới cuối đời, gửi lại bản đồ vẽ tay và lời đồn quán trà cho người ngoài hữu duyên",
+        19
+      ],
+      [
+        "bskt_postdeath_entry",
+        "Lần vào với tư cách Người ngoài khảo sát di chỉ Bãi Bia Đôi đổ nát",
+        13
+      ],
+      [
+        "bskt_postdeath_outsider_ruin",
+        "Không đào bới di chỉ; chép lại văn bia và hỏi chuyện người già quanh vùng để viết lại bản sử thật",
+        19
+      ],
+      [
+        "bskt_postdeath_empty_room_ledger",
+        "Bán tin đồn 'động phủ tiên sư' cho thương lái Gia Nguyên để đổi lộ phí bỏ đi nơi khác",
+        8
+      ],
+      [
+        "bskt_end_01",
+        "Khép lại trang sổ cuối cùng bên Bãi Bia Đôi, giao lại tên bến và câu chuyện cho đời sau",
+        17
+      ]
+    ],
+    "end": "end_bskt_slandered_silence",
+    "clues": [
+      "bskt_child_mortal_01",
+      "bskt_child_mortal_02",
+      "bskt_y0_mortal_01",
+      "bskt_y0_mortal_02",
+      "bskt_y0_mortal_03",
+      "bskt_y0_mortal_04",
+      "bskt_y4_port_01",
+      "bskt_postdeath_empty_room_ledger"
+    ]
+  },
+  "sub_dong_phu_tran_tuc": {
+    "i": 0,
+    "args": [
+      0,
+      7,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "bskt_child_mortal_01",
+        "Ngồi bên bậc đá thứ ba giúp Bùi Tự xếp thẻ tre cũ, để mắt tới nét mực trên trang sổ năm lũ",
+        15
+      ],
+      [
+        "bskt_child_mortal_02",
+        "Đứng nép bên hiên trạm sổ, nghe lén cuộc mặc cả giữa Phùng Khiêm và Bùi Tự",
+        7
+      ],
+      [
+        "bskt_y0_mortal_01",
+        "Đốt ba nén nhang trắng giữa hai tấm bia lệch nhau mười chín năm, lần hỏi xem cái tên 'Trần Túc' còn ăn suất gạo sống hay đã thành ma",
+        16
+      ],
+      [
+        "bskt_y0_mortal_02",
+        "Gặp riêng Bùi Tự trong trạm gỗ, ép hỏi về hai lần sửa họ và những suất gạo mang tên Trần Túc",
+        14
+      ],
+      [
+        "thread",
+        "ferry",
+        "seal"
+      ],
+      [
+        "bskt_y0_mortal_03",
+        "Lợi dụng lúc Lữ Thanh mải ngắm la bàn, men theo tiếng gõ cộc cộc của Cộc Đuôi lách vào khe đá dưới tấm bia cũ",
+        17
+      ],
+      [
+        "bskt_y0_mortal_04",
+        "Giúp Phùng Khiêm đổ đá lấp cửa kho và niêm phong lại sổ sạch của Bùi Tự",
+        8
+      ],
+      [
+        "bskt_y4_port_01",
+        "Lén mở lại nắp đá dưới bãi lau, dọn sạch kho thóc ngầm chuẩn bị chống trò găm hàng tăng giá của Chu Thừa",
+        14
+      ],
+      [
+        "bskt_y4_port_03",
+        "Mở toang cửa kho thóc ngầm làm nơi cứu đói và trú ẩn công khai cho dân phu cảng",
+        14
+      ],
+      [
+        "bskt_y17_craft_01",
+        "Xông vào trạm sổ đang ngập nước để giành lại sổ hộ tịch gốc và khế ước trước khi người nhà Phùng Khiêm đốt sạch",
+        19
+      ],
+      [
+        "bskt_y17_craft_04",
+        "Chủ động rút đá chống vòm để gian hầm sụp kín xuống bùn, khép lại mọi lòng tham đời sau",
+        3
+      ],
+      [
+        "bskt_y17_craft_05",
+        "Sống độc thân tới cuối đời, gửi lại bản đồ vẽ tay và lời đồn quán trà cho người ngoài hữu duyên",
+        19
+      ],
+      [
+        "bskt_postdeath_entry",
+        "Lần vào với tư cách Người ngoài khảo sát di chỉ Bãi Bia Đôi đổ nát",
+        13
+      ],
+      [
+        "bskt_postdeath_outsider_ruin",
+        "Không đào bới di chỉ; chép lại văn bia và hỏi chuyện người già quanh vùng để viết lại bản sử thật",
+        19
+      ],
+      [
+        "bskt_postdeath_empty_room_ledger",
+        "Bán tin đồn 'động phủ tiên sư' cho thương lái Gia Nguyên để đổi lộ phí bỏ đi nơi khác",
+        8
+      ],
+      [
+        "bskt_end_01",
+        "Khép lại trang sổ cuối cùng bên Bãi Bia Đôi, giao lại tên bến và câu chuyện cho đời sau",
+        17
+      ]
+    ],
+    "end": "end_bskt_slandered_silence",
+    "clues": [
+      "bskt_child_mortal_01",
+      "bskt_child_mortal_02",
+      "bskt_y0_mortal_01",
+      "bskt_y0_mortal_02",
+      "bskt_y0_mortal_03",
+      "bskt_y0_mortal_04",
+      "bskt_y4_port_01",
+      "bskt_postdeath_empty_room_ledger"
+    ]
+  },
+  "sub_phung_chu_thua_unpunished": {
+    "i": 1,
+    "args": [
+      1,
+      1,
+      0
+    ],
+    "t": {
+      "catastrophe": true,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "bskt_child_herb_01",
+        "Nhìn kỹ bàn tay bỏ hạt cốc và dáng đi của ông lão dưới giọt tranh",
+        6
+      ],
+      [
+        "bskt_child_herb_02",
+        "Theo ghe chở muối vừa cập bến qua trạm ghi sổ, rời khỏi bãi đá của thợ già",
+        12
+      ],
+      [
+        "bskt_y0_mortal_01",
+        "Đứng cạnh bàn Bùi Tự xem lão ghi danh đám lưu dân từ Lạc Nhật Phong vào sổ bến",
+        18
+      ],
+      [
+        "bskt_y0_mortal_02",
+        "Giúp Tạ Miên che tên hai nhà lưu dân bị xóa hộ tịch trước khi nha dịch xuống kiểm bãi lau",
+        6
+      ],
+      [
+        "receipt",
+        "bell",
+        "slips"
+      ],
+      [
+        "bskt_y0_mortal_03",
+        "Lợi dụng lúc Lữ Thanh mải ngắm la bàn, men theo tiếng gõ cộc cộc của Cộc Đuôi lách vào khe đá dưới tấm bia cũ",
+        11
+      ],
+      [
+        "bskt_y0_mortal_04",
+        "Kéo Bùi Tự vào kho chỉ rõ chữ ký giả trên tờ bảo lãnh, cùng lão giấu tập nháp tẩy xóa",
+        4
+      ],
+      [
+        "bskt_y0_mortal_05",
+        "Chắp tay tiễn Lữ Thanh đi Thái Nam Sơn, nhận lấy mái chèo gỗ sồi sống trọn đời phàm nhân tại bến",
+        2
+      ],
+      [
+        "bskt_refuse_01",
+        "Khước từ đường tiên, xin vào ngồi cạnh Bùi Tự làm người ghi sổ và trông coi kho gạo bến",
+        7
+      ],
+      [
+        "bskt_refuse_02",
+        "Cùng Tạ Miên và đám dân bãi cạn dọn nền kho thóc cũ làm hầm giữ khoai sắn và nhà chung tránh bão",
+        19
+      ],
+      [
+        "bskt_refuse_03",
+        "Giao lại rương giấy và di vật cũ cho người kế cận, rồi thanh thản nhắm mắt lúc tuổi già khép lại đời này",
+        4
+      ],
+      [
+        "bskt_postdeath_entry",
+        "Bước tới miệng khe Lỗ Cạn kiểm tra hiện trạng mới sau ngày người xưa khuất núi",
+        6
+      ],
+      "publish",
+      [
+        "bskt_postdeath_shelter_public",
+        "Tôn trọng quy ước hầm chung của làng, chỉ xin phép kiểm tra phần hốc đá cuối cùng và di vật lịch sử",
+        9
+      ],
+      [
+        "bskt_postdeath_empty_room_ledger",
+        "Thu nhận cuốn sổ tre cùng bình men hạt giống, công bố sự thật rửa oan cho hai tấm bia",
+        11
+      ],
+      [
+        "bskt_end_01",
+        "Khép lại trang sổ cuối cùng bên Bãi Bia Đôi, giao lại tên bến và câu chuyện cho đời sau",
+        5
+      ]
+    ],
+    "end": "end_bskt_quiet_ferry",
+    "clues": [
+      "bskt_child_herb_01",
+      "bskt_child_herb_02",
+      "bskt_y0_mortal_01",
+      "bskt_y0_mortal_02",
+      "bskt_y0_mortal_03",
+      "bskt_y0_mortal_04",
+      "bskt_postdeath_empty_room_ledger"
+    ]
+  },
+  "sub_a_luc_unaware": {
+    "i": 4,
+    "args": [
+      1,
+      1,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": true
+    },
+    "steps": [
+      [
+        "bskt_child_herb_01",
+        "Nhặt thử một hạt cốc rơi bên thạp cám, giúp A Lục phơi bã thuốc chống mốc",
+        2
+      ],
+      [
+        "bskt_child_herb_02",
+        "Theo ghe chở muối vừa cập bến qua trạm ghi sổ, rời khỏi bãi đá của thợ già",
+        15
+      ],
+      [
+        "bskt_y0_mortal_01",
+        "Đứng cạnh bàn Bùi Tự xem lão ghi danh đám lưu dân từ Lạc Nhật Phong vào sổ bến",
+        10
+      ],
+      [
+        "bskt_y0_mortal_02",
+        "Giúp Tạ Miên che tên hai nhà lưu dân bị xóa hộ tịch trước khi nha dịch xuống kiểm bãi lau",
+        3
+      ],
+      [
+        "duty",
+        "tide",
+        "tracing"
+      ],
+      [
+        "bskt_y0_mortal_03",
+        "Từ chối lời hỏi thuê phu khuân đồ lên Thái Nam Sơn của Lữ Thanh, quay gót về giữ mái chèo bến cũ",
+        3
+      ],
+      [
+        "bskt_refuse_01",
+        "Bỏ qua cơ hội lên Thái Nam Sơn, sang y quán cầm chày đồng phụ A Lục bốc thuốc trị bệnh cho phu bến",
+        18
+      ],
+      [
+        "bskt_refuse_02",
+        "Ngồi bên bậc đá thứ ba phụ Bùi Tự đóng gói đống sổ cũ những năm cuối đời, quyết định chuyện trả họ thật cho A Lục",
+        18
+      ],
+      [
+        "bskt_refuse_03",
+        "Giao lại rương giấy và di vật cũ cho người kế cận, rồi thanh thản nhắm mắt lúc tuổi già khép lại đời này",
+        20
+      ],
+      [
+        "bskt_postdeath_entry",
+        "Lần vào với tư cách Người ngoài khảo sát di chỉ Bãi Bia Đôi đổ nát",
+        16
+      ],
+      [
+        "bskt_postdeath_outsider_ruin",
+        "Lần theo vệt sụt của nền kho thóc cũ và dấu chân rùa nước để kiểm tra hốc đá cuối vách vôi",
+        5
+      ],
+      [
+        "bskt_postdeath_empty_room_ledger",
+        "Bán tin đồn 'động phủ tiên sư' cho thương lái Gia Nguyên để đổi lộ phí bỏ đi nơi khác",
+        18
+      ],
+      [
+        "bskt_end_01",
+        "Khép lại trang sổ cuối cùng bên Bãi Bia Đôi, giao lại tên bến và câu chuyện cho đời sau",
+        5
+      ]
+    ],
+    "end": "end_bskt_mythologized_immortal",
+    "clues": [
+      "bskt_child_herb_01",
+      "bskt_child_herb_02",
+      "bskt_y0_mortal_01",
+      "bskt_y0_mortal_02",
+      "bskt_y0_mortal_03",
+      "bskt_postdeath_empty_room_ledger"
+    ]
+  }
+}

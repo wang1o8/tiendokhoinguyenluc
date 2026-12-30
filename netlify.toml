@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  VITE_ENABLE_LAB = "false"
+
+[context.deploy-preview.environment]
+  VITE_ENABLE_LAB = "true"
+
+[context.branch-deploy.environment]
+  VITE_ENABLE_LAB = "true"

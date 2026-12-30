@@ -1,0 +1,1722 @@
+{
+  "pack_id": "pham_kiem_tu_ch1181_1235",
+  "world": "pham_gioi",
+  "source_chapters": "ch1181_1235",
+  "events": [
+    {
+      "id": "pham_ch1181_diem_lau_doi_mat",
+      "type": "one_off",
+      "title": "Ánh Nến Quán Điệp Tử",
+      "weight": 9,
+      "text": "Ánh nến trong khách điếm kinh thành hắt bóng nghiêng lên tập hồ sơ viết vội còn chưa ráo mực. Sư phụ đưa ngươi xem hai trang ghi chép về vụ ám sát chốn thanh lâu rồi dặn xem xong phải lập tức quên sạch, bởi tên thích khách lão luyện lại vô tình bị một hoa khôi đánh thức giữa đêm thanh vắng. Sau lớp rèm che ngoài hành lang, một bóng người không tiếng động vừa dừng bước trước cửa phòng ngươi.",
+      "choices": [
+        {
+          "label": "Suy luận sơ hở trong lời khai để sớm đề phòng sát cơ",
+          "on_success": {
+            "log": "Ngươi nhanh chóng nhận ra kẻ ngoài cửa chính là người quen của sư phụ, lòng cảnh giác được nâng cao rõ rệt.",
+            "effects": {
+              "ngo_tinh": 1,
+              "than_thuc": 1,
+              "tu_vi": 40
+            }
+          },
+          "on_crit": {
+            "log": "Mắt ngươi sáng rực, nhìn thấu từng lớp lưới ám tuyến chồng chéo sau bức màn kinh thành, tâm trí sắc bén bội phần.",
+            "effects": {
+              "khi_van": 1,
+              "ngo_tinh": 1,
+              "tu_vi": 60
+            }
+          },
+          "on_fail": {
+            "log": "Ngươi đoán sai thân phận người tới khiến không khí trong phòng trở nên căng thẳng, đành lùi vào góc tối chịu phạt.",
+            "effects": {
+              "gauge_delta": 8,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": -10
+            }
+          },
+          "on_fumble": {
+            "log": "Lời suy đoán thiếu cân nhắc làm kinh động mật thám ngoài hành lang, ngươi bị luồng kình phong cảnh cáo đánh trúng vai.",
+            "effects": {
+              "gauge_delta": 15,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -20,
+              "spirit": -12
+            }
+          },
+          "roll": {
+            "dc": 11,
+            "stat": "ngo_tinh"
+          }
+        },
+        {
+          "label": "Giữ vẻ ngây ngô không hỏi sâu, lặng lẽ lui sang góc giường",
+          "on_success": {
+            "log": "Kẻ ẩn nấp thấy ngươi biết điều giữ lễ liền nhẹ nhàng gõ cửa nói đùa vài câu rồi lui bước.",
+            "effects": {
+              "rep_giang_ho": 8,
+              "spirit": 10,
+              "tu_vi": 20
+            }
+          }
+        },
+        {
+          "label": "Thu liễm toàn bộ kiếm khí, tay đặt hờ lên chuôi kiếm chờ đợi",
+          "on_success": {
+            "log": "Độ tĩnh tại của ngươi khiến vị khách ngoài cửa khẽ gật đầu tán thưởng trước khí chất kiếm tu trầm ổn.",
+            "effects": {
+              "gauge_delta": -10,
+              "gauge_key": "kiem_tam_ton",
+              "than_thuc": 1,
+              "tu_vi": 35
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 2,
+        "min_realm": 1
+      }
+    },
+    {
+      "id": "pham_ch1183_ly_hon_du_ngam",
+      "type": "one_off",
+      "title": "Dư Địa Đồ Ly Hồn",
+      "weight": 8,
+      "text": "Trên bức tường cao chín trượng nơi mật thất treo tấm dư địa đồ ngũ sắc vẽ trọn sông núi, thành trì và mạch chảy bạc trắng của cả vương triều. Ngươi đứng ngắm hồi lâu bỗng thấy hoa mắt chóng mặt, tâm thần như bị hút thẳng vào giữa những dải sông ngòi chằng chịt, quên bẵng bản thân đang đứng ở đâu. Nếu không kịp tỉnh táo lại, hồn phách rất dễ ly thể giữa chốn quan phủ.",
+      "choices": [
+        {
+          "label": "Quát khẽ chấn tỉnh thần hồn, dứt mình khỏi sức hút bản đồ",
+          "on_success": {
+            "log": "Ngươi kịp kéo âm thần trở về thân xác, đồng thời ghi nhớ được vài mạch lạc sơn thủy quan trọng trên bản đồ.",
+            "effects": {
+              "gauge_delta": -12,
+              "gauge_key": "kiem_tam_ton",
+              "than_thuc": 1,
+              "tu_vi": 45
+            }
+          },
+          "on_crit": {
+            "log": "Trong khoảnh khắc thu thần, ngươi chợt ngộ ra phép quán tưởng sơn hà hợp nhất thân người, tâm cảnh mở rộng.",
+            "effects": {
+              "ngo_tinh": 1,
+              "reroll_token": 1,
+              "tu_vi": 65
+            }
+          },
+          "on_fail": {
+            "log": "Hồn phách chao đảo hồi lâu mới trở về, khiến ngươi đau đầu như búa bổ và tinh thần uể oải.",
+            "effects": {
+              "gauge_delta": 10,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": -18
+            }
+          },
+          "on_fumble": {
+            "log": "Thần hồn ly thể suýt lạc lối giữa mê trận sơn hà, phải nhờ người bên cạnh đánh ngã xuống đất mới tỉnh.",
+            "effects": {
+              "gauge_delta": 18,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -22,
+              "spirit": -20
+            }
+          },
+          "roll": {
+            "dc": 11,
+            "stat": "than_thuc"
+          }
+        },
+        {
+          "label": "Nhắm mắt quay lưng bước ra ngoài, không tham lam nhìn thêm nữa",
+          "on_success": {
+            "log": "Ngươi giữ vững chừng mực không tò mò cơ mật, bước ra sân hít thở khí trời trong lành.",
+            "effects": {
+              "can_co": 1,
+              "spirit": 15,
+              "tu_vi": 20
+            }
+          }
+        },
+        {
+          "label": "Mượn kiếm tâm trảm đoạn sợi tơ tham niệm đang níu giữ ánh nhìn",
+          "on_success": {
+            "log": "Tâm kiếm lóe sáng chặt đứt ảo giác, ngươi nhìn tấm bản đồ mà lòng chẳng gợn chút bụi trần.",
+            "effects": {
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "ngo_tinh": 1,
+              "tu_vi": 40
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 2,
+        "min_realm": 1
+      }
+    },
+    {
+      "id": "pham_ch1185_hat_tuong_ban_da",
+      "type": "one_off",
+      "title": "Đài Tuồng Nói Nhân Quả",
+      "weight": 9,
+      "text": "Giữa chợ phiên thành nhỏ không tường, nha thự dựng đài hát tuồng phủ rạp màu đỏ thắm mua vui cho thần linh. Trên đài diễn cảnh núi đao vạc dầu, hai bên cột sào treo cặp đối dài nhắc chuyện thiện ác như bóng theo hình, luân hồi chẳng sót một ai. Dưới đài đông nghịt người xem, một gã lãng tử mặt mày trơ trẽn bỗng lén đưa tay sàm sỡ một thiếu phụ đứng cạnh ngươi.",
+      "choices": [
+        {
+          "label": "Lặng lẽ rẽ đám đông, tung một cước đá ngã gã lãng tử xuống đất",
+          "on_success": {
+            "log": "Gã lãng tử ngã quỵ như quỳ lạy trước đài tuồng khiến bà con xung quanh hả hê, thiếu phụ khẽ gật đầu cảm tạ.",
+            "effects": {
+              "nhuc_than": 1,
+              "rep_chinh": 10,
+              "rep_giang_ho": 8,
+              "tu_vi": 35
+            }
+          },
+          "on_crit": {
+            "log": "Một cước gọn gàng không kinh động triều nha mà dạy cho kẻ xấu bài học nhớ đời, khí huyết ngươi lưu thông sảng khoái.",
+            "effects": {
+              "khi_van": 1,
+              "linh_thach": 40,
+              "tu_vi": 50
+            }
+          },
+          "on_fail": {
+            "log": "Tên lãng tử kịp né tránh rồi lớn tiếng vu vạ ngươi gây rối, khiến ngươi mất tiền bồi thường cho tuần đinh.",
+            "effects": {
+              "linh_thach": -20,
+              "spirit": -10
+            }
+          },
+          "on_fumble": {
+            "log": "Đám tay chân của tên lãng tử ẩn trong đám đông xông lên đâm lén vào hông ngươi rồi bỏ chạy.",
+            "effects": {
+              "gauge_delta": 10,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -20,
+              "spirit": -10
+            }
+          },
+          "roll": {
+            "dc": 10,
+            "stat": "nhuc_than"
+          }
+        },
+        {
+          "label": "Chăm chú xem trọn vở tuồng, ngẫm sâu hai câu đối nhân quả",
+          "on_success": {
+            "log": "Ngươi nhận ra chốn thị tỉnh cũng chính là đạo tràng rèn tâm, tạp niệm trong lòng lắng dịu hẳn.",
+            "effects": {
+              "gauge_delta": -10,
+              "gauge_key": "kiem_tam_ton",
+              "ngo_tinh": 1,
+              "tu_vi": 30
+            }
+          }
+        },
+        {
+          "label": "Ghi nhớ lời răn nhân quả khắc khẽ lên mặt trong vỏ kiếm gỗ",
+          "on_success": {
+            "log": "Mỗi nét khắc đều nhắc nhở ngươi chớ để tâm trí mờ mịt giữa hồng trần, đạo tâm thêm vững vàng.",
+            "effects": {
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "rep_chinh": 8,
+              "tu_vi": 35
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 2,
+        "min_realm": 1
+      }
+    },
+    {
+      "id": "pham_ch1187_chi_so_khong_tuong_xung",
+      "type": "milestone",
+      "title": "Công Đường Chỉ Mặt Ác",
+      "weight": 11,
+      "text": "Trong tòa đại điện vắng tanh đầy khí lạnh, những tên quan lại vừa ngang ngược chà đạp bách tính bỗng chốc mặt cắt không còn giọt máu. Người chủ trì cuộc sát hạch đứng bên ngai vàng lạnh giọng buộc từng kẻ trên điện phải tự khai ra một đồng liêu tội ác tày trời để giữ mạng, bằng không sẽ coi như chính kẻ im lặng nhận tội. Ánh mắt đầy hoảng loạn và oán độc của đám quyền quý đồng loạt đổ dồn về phía ngươi.",
+      "choices": [
+        {
+          "label": "Đứng thẳng chỉ rõ tên kẻ từng tàn hại dân lành, không màng thù oán",
+          "on_success": {
+            "log": "Ánh kiếm lập tức kết liễu tên ác quan, ngươi giữ được mạng sống và tiếng ngay thẳng giữa triều đình.",
+            "effects": {
+              "add_flags": [
+                "khai_quang_cong_dao"
+              ],
+              "rep_chinh": 18,
+              "than_thuc": 1,
+              "tu_vi": 130
+            }
+          },
+          "on_crit": {
+            "log": "Lời tố cáo rành mạch đầy chứng cứ khiến chủ tọa gật đầu tán thưởng, thưởng cho ngươi một khoản linh thạch hộ thân.",
+            "effects": {
+              "add_flags": [
+                "khai_quang_cong_dao"
+              ],
+              "khi_van": 1,
+              "linh_thach": 180,
+              "tu_vi": 180
+            }
+          },
+          "on_fail": {
+            "log": "Lời khai còn thiếu chứng cứ khiến ngươi bị ép phải chỉ thêm ba tên ác bá khác mới qua được cửa ải.",
+            "effects": {
+              "gauge_delta": 12,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": -25
+            }
+          },
+          "on_fumble": {
+            "log": "Kẻ bị chỉ mặt trước khi chết phóng một đạo sát khí đánh trúng ngực ngươi ngay trên đại điện.",
+            "effects": {
+              "gauge_delta": 20,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -55,
+              "spirit": -25
+            }
+          },
+          "roll": {
+            "dc": 13,
+            "stat": "than_thuc"
+          }
+        },
+        {
+          "label": "Cúi đầu lặng im giữ lễ, chờ xem kết cục tự tàn sát của đám quan tham",
+          "on_success": {
+            "log": "Ngươi tránh đứng mũi chịu sào nhưng chứng kiến cảnh đồng liêu bán đứng nhau mà lòng thấy lạnh lẽo.",
+            "effects": {
+              "gauge_delta": 8,
+              "gauge_key": "kiem_tam_ton",
+              "tu_vi": 70
+            }
+          }
+        },
+        {
+          "label": "Rút kiếm chỉ thẳng kẻ ác đứng đầu, đòi một nhát kiếm công bằng",
+          "on_success": {
+            "log": "Mũi kiếm sắc lạnh thay cho lời phán xét, ngươi đòi lại công đạo cho bao oan hồn bị vùi dập.",
+            "effects": {
+              "add_flags": [
+                "khai_quang_cong_dao"
+              ],
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "rep_chinh": 20,
+              "tu_vi": 120
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 3,
+        "min_realm": 2,
+        "once": true
+      }
+    },
+    {
+      "id": "pham_ch1188_van_ngoc_mua_bua",
+      "type": "one_off",
+      "title": "Xấp Bùa Rẻ Cạm Bẫy",
+      "weight": 8,
+      "text": "Dưới hiên quán trà ven núi, một thiếu nữ đội mũ lông chồn hai má ửng hồng đang trải hai xấp phù lục giấy vàng rẻ tiền lên bàn gỗ. Nàng ta khoe đây là Du Tai Phù có thể rút ngắn ngàn dặm đường núi, nhưng lại cố tình vẽ thêm tầng tầng cạm bẫy trận pháp rối rắm để thử lòng kẻ mua. Đám tu sĩ qua đường đều e ngại không dám động vào, chỉ có ngươi nhận ra linh vận ẩn bên trong.",
+      "choices": [
+        {
+          "label": "Thử hóa giải tầng nét vẽ rối rắm để tìm chân ý phù lục ẩn bên dưới",
+          "on_success": {
+            "log": "Ngươi gạt bỏ được ba lớp mê chướng trên lá bùa, lĩnh ngộ phép hóa phồn thành giản đầy tinh diệu.",
+            "effects": {
+              "add_items": [
+                "thien_menh_phu"
+              ],
+              "ngo_tinh": 1,
+              "tu_vi": 45
+            }
+          },
+          "on_crit": {
+            "log": "Đường vân phù hiện rõ như chảy nước, thiếu nữ kinh ngạc vỗ tay tặng ngươi hẳn một xấp phù tốt.",
+            "effects": {
+              "khi_van": 1,
+              "ngo_tinh": 1,
+              "reroll_token": 1,
+              "tu_vi": 65
+            }
+          },
+          "on_fail": {
+            "log": "Ngươi chạm nhầm nét vẽ cạm bẫy khiến lá phù bùng cháy xém tay áo, mất oan tiền đặt cọc.",
+            "effects": {
+              "hp": -12,
+              "linh_thach": -25,
+              "spirit": -10
+            }
+          },
+          "on_fumble": {
+            "log": "Phù trận phản phệ nổ tung ngay trước mặt làm ngươi choáng váng, bị chủ quán cười nhạo một phen.",
+            "effects": {
+              "gauge_delta": 12,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -22,
+              "spirit": -15
+            }
+          },
+          "roll": {
+            "dc": 12,
+            "stat": "ngo_tinh"
+          }
+        },
+        {
+          "label": "Trả linh thạch mua lấy hai lá phòng thân rồi rời đi sớm",
+          "on_success": {
+            "log": "Ngươi không tham dò xét chân truyền, cứ tiền trao cháo múc đổi lấy bùa hộ thân lên đường.",
+            "effects": {
+              "add_items": [
+                "thien_menh_phu"
+              ],
+              "linh_thach": -40,
+              "tu_vi": 20
+            }
+          }
+        },
+        {
+          "label": "Rót một tia kiếm khí thuần túy thử độ bền của phù đảm trên giấy",
+          "on_success": {
+            "log": "Kiếm khí và phù đảm cộng minh tạo thành ngọn lửa trắng thanh khiết, giúp ngươi hiểu thêm cách dẫn linh khí.",
+            "effects": {
+              "gauge_delta": -10,
+              "gauge_key": "kiem_tam_ton",
+              "than_thuc": 1,
+              "tu_vi": 40
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 2,
+        "min_realm": 1
+      }
+    },
+    {
+      "id": "pham_ch1191_dinh_thuy_ca_vang",
+      "type": "one_off",
+      "title": "Thủy Đình Nụ Sen Nở",
+      "weight": 8,
+      "text": "Bên trong tòa thủy đình mây nước giao hòa, hai bên cột khắc cặp đối cổ nhắc chuyện việc trường sinh và người thái bình. Bỗng một con cá vàng vẽ bằng phù lục bơi lượn quanh xà nhà chậm rãi nhả ra một quyển đạo thư phát sáng, đồng thời nụ sen giữa hồ cũng khẽ hé nở hóa thành một tia kiếm quyết sắc bén. Đồng hành bên cạnh ngươi nín thở ngưng thần, chưa dám tự tiện vươn tay ra đón.",
+      "choices": [
+        {
+          "label": "Đứng vững giữ tâm, cung kính tiếp nhận kiếm quyết từ đóa sen xanh",
+          "on_success": {
+            "log": "Hàng ngàn văn tự lộn xộn tự xếp lại trong thức hải ngươi, hóa thành một đường kiếm pháp thanh khiết.",
+            "effects": {
+              "can_co": 1,
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "tu_vi": 130
+            }
+          },
+          "on_crit": {
+            "log": "Kiếm quyết hòa thẳng vào linh đài, thanh âm sấm rền vang vọng giúp ngươi đột phá nhiều tầng khúc mắc.",
+            "effects": {
+              "khi_van": 1,
+              "ngo_tinh": 1,
+              "reroll_token": 1,
+              "tu_vi": 180
+            }
+          },
+          "on_fail": {
+            "log": "Linh uy từ đóa sen quá mạnh khiến ngươi hoa mắt chóng mặt, không thể ghi nhớ trọn vẹn kiếm quyết.",
+            "effects": {
+              "gauge_delta": 10,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": -25
+            }
+          },
+          "on_fumble": {
+            "log": "Tiếng sấm trong kiếm quyết chấn thương thức hải làm ngươi lảo đảo ngã xuống bậc đá thủy đình.",
+            "effects": {
+              "gauge_delta": 18,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -45,
+              "spirit": -30
+            }
+          },
+          "roll": {
+            "dc": 13,
+            "stat": "can_co"
+          }
+        },
+        {
+          "label": "Lùi lại nửa bước, nhường cơ duyên đạo thư cho đồng hành hữu duyên",
+          "on_success": {
+            "log": "Tấm lòng không tranh đoạt khiến đồng hành cảm kích khôn nguôi, kết xuống một đoạn thiện duyên sâu dày.",
+            "effects": {
+              "khi_van": 1,
+              "rep_chinh": 15,
+              "spirit": 20,
+              "tu_vi": 70
+            }
+          }
+        },
+        {
+          "label": "Lắng nghe tiếng sấm ẩn trong hoa sen để đối chiếu đường kiếm bản thân",
+          "on_success": {
+            "log": "Tuy không lấy đi bảo vật nhưng ngươi đã thâu tóm được thần vận của kiếm quyết, kiếm tâm thêm trong sáng.",
+            "effects": {
+              "add_items": [
+                "thanh_phong_kiem"
+              ],
+              "gauge_delta":-12,
+              "gauge_key": "kiem_tam_ton",
+              "tu_vi": 110
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 3,
+        "min_realm": 2
+      }
+    },
+    {
+      "id": "pham_ch1194_hoa_than_nha_le",
+      "type": "chain",
+      "title": "Hội Trà Miếu Hoa Thần",
+      "weight": 9,
+      "text": "Dưới giàn hoa trong biệt viện sau miếu Hoa Thần, hương trà Minh Tiền thanh khiết quyện cùng mùi phấn son nhàn nhạt. Đoàn nữ tiên phương xa tới cầu hòa giải ân oán cũ đang ngồi căng thẳng trước vị chủ nhà lạnh lùng; một lời chưa hợp rất dễ biến cuộc hội ngộ thành trận tranh chấp làm lỡ đại sự trồng hoa hai châu. Vị miếu chúc đứng bên cửa khẽ liếc nhìn sang ngươi như chờ một lời hòa giải.",
+      "choices": [
+        {
+          "label": "Lên tiếng khuyên đôi bên nói lời mất lòng trước để tìm điểm chung",
+          "on_success": {
+            "log": "Lời nói thẳng thắn gãy gọn giúp đôi bên dẹp bỏ tự ái, bắt tay cùng tính kế khơi thông thủy mạch.",
+            "effects": {
+              "add_flags": [
+                "hoa_than_thien_duyen"
+              ],
+              "ngo_tinh": 1,
+              "rep_chinh": 12,
+              "tu_vi": 45
+            },
+            "queue_event": {
+              "delay_turns": 1,
+              "id": "pham_ch1201_bach_hoa_chi_doc"
+            }
+          },
+          "on_crit": {
+            "log": "Đôi bên tâm phục khẩu phục ký kết minh ước ngay trên bàn trà, tặng ngươi một bộ chén hoa thần quý giá.",
+            "effects": {
+              "add_flags": [
+                "hoa_than_thien_duyen"
+              ],
+              "khi_van": 1,
+              "linh_thach": 75,
+              "tu_vi": 60
+            }
+          },
+          "on_fail": {
+            "log": "Khẩu khí hơi cứng khiến hai bên hiểu lầm ngươi thiên vị, buổi trà đàm kết thúc trong lạnh nhạt.",
+            "effects": {
+              "gauge_delta": 8,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": -12
+            }
+          },
+          "on_fumble": {
+            "log": "Một vị khách nổi giận phất tay áo đánh vỡ chén trà nóng, mảnh sứ cứa rách tay ngươi.",
+            "effects": {
+              "gauge_delta": 14,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -18,
+              "spirit": -15
+            }
+          },
+          "roll": {
+            "dc": 11,
+            "stat": "ngo_tinh"
+          }
+        },
+        {
+          "label": "Uống hết chén trà thơm rồi lặng lẽ cáo từ, tránh xen vào chuyện tiên phủ",
+          "on_success": {
+            "log": "Ngươi giữ lễ rời khỏi biệt viện, để mặc chủ khách tự mình phân định nhân duyên ngàn năm.",
+            "effects": {
+              "spirit": 15,
+              "tu_vi": 15
+            }
+          }
+        },
+        {
+          "label": "Dùng kiếm khí dọn sạch bụi trần trên án trà, chứng tỏ thành ý đôi bên",
+          "on_success": {
+            "log": "Áp lực vô hình từ kiếm khí khiến đôi bên lập tức thu lại ngạo khí, đồng ý cùng chung tay hành thiện.",
+            "effects": {
+              "add_flags": [
+                "hoa_than_thien_duyen"
+              ],
+              "gauge_delta": -10,
+              "gauge_key": "kiem_tam_ton",
+              "rep_chinh": 15,
+              "tu_vi": 40
+            },
+            "queue_event": {
+              "delay_turns": 1,
+              "id": "pham_ch1201_bach_hoa_chi_doc"
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 2,
+        "min_realm": 1,
+        "once": true
+      }
+    },
+    {
+      "id": "pham_ch1201_bach_hoa_chi_doc",
+      "type": "chain",
+      "title": "Bách Hoa Ven Dòng Lớn",
+      "weight": 10,
+      "text": "Đoàn người hộ tống các hoa thần mang hạt giống và bản vẽ địa mạch vừa đặt chân tới bờ sông lớn đã thấy chướng khí mù mịt bốc lên từ mặt nước. Dòng sông khô cạn lâu ngày khiến bùn đất nứt nẻ, lại có thủy quái ẩn mình dưới lòng sâu rình rập quấy phá không cho phép gieo trồng. Bầu trời phía tây kéo mây đen nghịt, ngươi phải lập tức mở đường trước khi cơn bão đổ xuống.",
+      "choices": [
+        {
+          "label": "Lướt dọc bờ sông đánh tan chướng khí, bảo vệ hạt giống vừa gieo",
+          "on_success": {
+            "log": "Thân pháp nhanh nhẹn giúp ngươi xua tan mây độc, trăm hoa theo dòng nước bắt đầu bén rễ đâm chồi.",
+            "effects": {
+              "rep_chinh": 15,
+              "than_phap": 1,
+              "tu_vi": 45
+            }
+          },
+          "on_crit": {
+            "log": "Sắc hoa bừng nở khắp hai bờ sông rực rỡ như gấm, công đức lớn lao khiến linh đài ngươi thanh minh.",
+            "effects": {
+              "khi_van": 1,
+              "linh_thach": 70,
+              "tu_vi": 65
+            }
+          },
+          "on_fail": {
+            "log": "Chướng khí nặng nề khiến bước chân ngươi chậm lại, nhiều luống hoa non bị thủy quái dập nát.",
+            "effects": {
+              "hp": -18,
+              "spirit": -12
+            }
+          },
+          "on_fumble": {
+            "log": "Thủy quái bất ngờ phóng luồng nước độc hất ngươi ngã nhào xuống bùn lầy, trúng độc nhẹ.",
+            "effects": {
+              "gauge_delta": 12,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -24,
+              "spirit": -15
+            }
+          },
+          "roll": {
+            "dc": 11,
+            "stat": "than_phap"
+          }
+        },
+        {
+          "label": "Xuất tiền thuê dân phu bản địa khơi thông mương rãnh phụ giúp hoa thần",
+          "on_success": {
+            "log": "Bà con địa phương có công ăn việc làm và nguồn nước mới, hết lòng ca ngợi công đức của ngươi.",
+            "effects": {
+              "linh_thach": -30,
+              "rep_chinh": 15,
+              "tu_vi": 30
+            }
+          }
+        },
+        {
+          "label": "Vạch kiếm chia luồng dòng chảy, chặn đứng thủy quái ngoài cửa sông",
+          "on_success": {
+            "log": "Lằn kiếm khí vĩnh hằng án ngữ lòng sông khiến thủy quái khiếp sợ rút lui, hai bờ từ đó mùa màng tươi tốt.",
+            "effects": {
+              "add_items": [
+                "linh_thao"
+              ],
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "tu_vi": 45
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 2,
+        "min_realm": 1,
+        "once": true,
+        "require_flags": [
+          "hoa_than_thien_duyen"
+        ]
+      }
+    },
+    {
+      "id": "pham_ch1197_ho_cam_thao_tuyet",
+      "type": "one_off",
+      "title": "Rượu Suông Nhà Gạch Xanh",
+      "weight": 8,
+      "text": "Trong căn nhà cổ lát gạch xanh nung từ bùn đáy hồ, hai lão nhân giang hồ một đời lăn lộn đang ngồi đối ẩm bên đĩa lạc rang. Ngoài tường tiếng người huyên náo, trong sân lại vắng lặng đến rợn người; một người vừa tự nguyện rớt cảnh để bảo vệ đạo nghĩa, kẻ kia lại sắp bị thế lực đỉnh núi tính sổ sau mùa thu vì tội cũ chốn dã tu. Ngươi đứng bên hiên cửa nghe trọn cuộc đối thoại ấy.",
+      "choices": [
+        {
+          "label": "Thẳng thắn khuyên kẻ sắp gặp nạn hãy dứt khoát từ bỏ chốn cũ rời đi",
+          "on_success": {
+            "log": "Lời khuyên thấu tình đạt lý khiến vị lão dã tu thức tỉnh, chấp nhận buông bỏ hư danh để tìm đường sống.",
+            "effects": {
+              "rep_giang_ho": 12,
+              "than_thuc": 1,
+              "tu_vi": 110
+            }
+          },
+          "on_crit": {
+            "log": "Lão nhân cảm kích trước ánh nhìn sáng suốt của ngươi, tặng lại một mảnh ngọc bội hộ tâm trước khi rời kinh.",
+            "effects": {
+              "khi_van": 1,
+              "linh_thach": 160,
+              "tu_vi": 150
+            }
+          },
+          "on_fail": {
+            "log": "Lão dã tu đa nghi cho rằng ngươi đang thăm dò tin tức của đối phương, lạnh lùng đuổi ngươi ra ngoài.",
+            "effects": {
+              "gauge_delta": 10,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": -18
+            }
+          },
+          "on_fumble": {
+            "log": "Sát khí dã tu bùng phát khiến chén rượu vỡ tan, mảnh sành tẩm khí kình văng trúng mặt ngươi.",
+            "effects": {
+              "gauge_delta": 15,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -40,
+              "spirit": -20
+            }
+          },
+          "roll": {
+            "dc": 12,
+            "stat": "than_thuc"
+          }
+        },
+        {
+          "label": "Giữ trọn quy củ giang hồ, lặng lẽ rút lui không xen vào ân oán triều đình",
+          "on_success": {
+            "log": "Ngươi không dính líu vào cuộc thanh trừng ngầm, giữ trọn sự bình thản cho đạo tâm.",
+            "effects": {
+              "gauge_delta": -10,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": 15
+            }
+          }
+        },
+        {
+          "label": "Đặt kiếm lên bàn gỗ, nhắc hai lão nhân nhớ lại đạo nghĩa đồng hương năm xưa",
+          "on_success": {
+            "log": "Hơi ấm nghĩa khí làm dịu đi không khí túc sát trong sân, hai lão nhân bật cười cạn chén tri kỷ.",
+            "effects": {
+              "add_items": [
+                "ngoc_boi_an_than"
+              ],
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "tu_vi": 100
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 3,
+        "min_realm": 2
+      }
+    },
+    {
+      "id": "pham_ch1202_son_mon_hai_dong",
+      "type": "variant",
+      "title": "Hậu Bối Giữ Đài Kiếm",
+      "weight": 10,
+      "text": "Trước dãy nhà tranh đơn sơ trên sườn núi, đám kiếm khách lão luyện từ phương xa tới cứ đứng thì thầm to nhỏ, ánh mắt lộ vẻ khinh thường cuộc sống thanh bần của các hậu bối. Bất ngờ một cô bé mặt lạnh bước ra chắn trước cửa, giọng nói sắc như băng tuyên bố sư phụ nàng đã đưa bọn nàng rời quê hương thì sống chết có nhau, chẳng tới lượt người ngoài lên mặt dạy bảo. Không khí trên đài chợt căng như dây đàn.",
+      "choices": [
+        {
+          "label": "Thử xuất một chiêu kiếm gỗ để kiểm tra căn cơ của thiếu nữ",
+          "on_success": {
+            "log": "Chiêu kiếm của thiếu nữ tuy non nớt nhưng kiếm tâm cực kỳ thuần khiết, ngươi mỉm cười gật đầu thu kiếm.",
+            "effects": {
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "than_phap": 1,
+              "tu_vi": 45
+            }
+          },
+          "on_crit": {
+            "log": "Hai đường kiếm giao nhau làm bừng sáng ý chí sơ tâm thuở mới nhập môn, ngươi thu hoạch lớn lao.",
+            "effects": {
+              "ngo_tinh": 1,
+              "reroll_token": 1,
+              "tu_vi": 60
+            }
+          },
+          "on_fail": {
+            "log": "Thiếu nữ dốc toàn lực liều mạng phản kích khiến cổ tay ngươi tê rần, suýt nữa mất mặt trước đám đông.",
+            "effects": {
+              "hp": -15,
+              "spirit": -10
+            }
+          },
+          "on_fumble": {
+            "log": "Ngươi thu lực không kịp làm gãy cành kiếm gỗ, bị đứa trẻ bên cạnh chê bai không thương tiếc.",
+            "effects": {
+              "gauge_delta": 12,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": -18
+            }
+          },
+          "roll": {
+            "dc": 11,
+            "stat": "than_phap"
+          }
+        },
+        {
+          "label": "Mỉm cười vỗ tay tán thưởng khí phách bảo vệ sư trưởng của hậu bối",
+          "on_success": {
+            "log": "Sự công nhận của ngươi khiến đám kiếm khách tiền bối cũng biết thẹn mà thu lại thái độ bề trên.",
+            "effects": {
+              "gauge_delta": -12,
+              "gauge_key": "kiem_tam_ton",
+              "rep_chinh": 12,
+              "tu_vi": 30
+            }
+          }
+        },
+        {
+          "label": "Khuyên bọn trẻ hãy đóng cửa chuyên tâm luyện kiếm, lấy thực lực làm câu trả lời",
+          "on_success": {
+            "log": "Thiếu nữ mặt lạnh khẽ gật đầu nghe lời rồi quay về nhà tranh, tiếng mài kiếm lại vang lên đều đặn.",
+            "effects": {
+              "add_items": [
+                "thanh_truc_kiem"
+              ],
+              "tu_vi": 35
+            }
+          }
+        }
+      ],
+      "trigger": {
+        "max_realm": 2,
+        "min_realm": 1,
+        "require_paths": [
+          "kiem_tu"
+        ]
+      }
+    },
+    {
+      "id": "pham_ch1204_noi_com_ghep_ban",
+      "type": "one_off",
+      "title": "Lão Đạo Ôm Hồ Cầm",
+      "weight": 8,
+      "text": "Trong sân vắng có tiếng hồ cầm réo rắt, một lão đạo sĩ thọt chân gầy guộc đang mỉm cười tiếp đón vị chân nhân danh môn vừa vượt ngàn dặm tìm tới đòi lại bộ lôi pháp chép tay năm xưa. Vị chân nhân chẳng những không trách tội ăn trộm bí kíp, mà còn muốn xin thu nhận luôn tiểu đạo đồng ôm hồ cầm làm truyền nhân duy nhất. Ngươi ngồi bên bàn đá nhìn đứa trẻ nước mắt tèm lem ôm chặt cây đàn không buông.",
+      "choices": [
+        {
+          "label": "Khéo léo khuyên tiểu đạo đồng nên hiểu tấm lòng lo xa của sư phụ",
+          "on_success": {
+            "log": "Đứa trẻ dần nín khóc hiểu ra ân tình hai vị sư trưởng, vị chân nhân vui mừng tặng ngươi một lá bùa cổ.",
+            "effects": {
+              "add_items": [
+                "thien_menh_phu"
+              ],
+              "khi_van": 1,
+              "tu_vi": 40
+            }
+          },
+          "on_crit": {
+            "log": "Vị chân nhân nhìn thấy khí vận thiện lành trên người ngươi bèn chỉ điểm thêm một phép dưỡng sinh thanh tâm.",
+            "effects": {
+              "khi_van": 1,
+              "linh_thach": 60,
+              "tu_vi": 60
+            }
+          },
+          "on_fail": {
+            "log": "Đứa trẻ càng khóc to hơn và lăn ra đất ăn vạ, khiến hai vị đạo nhân dở khóc dở cười.",
+            "effects": {
+              "spirit": -10
+            }
+          },
+          "on_fumble": {
+            "log": "Lời nói vô tình làm tổn thương lòng tự tôn của lão đạo sĩ nghèo, ngươi đành lặng lẽ cáo từ.",
+            "effects": {
+              "gauge_delta": 10,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": -15
+            }
+          },
+          "roll": {
+            "dc": 11,
+            "stat": "khi_van"
+          }
+        },
+        {
+          "label": "Tặng một ít bạc giúp lão đạo sĩ sớm dựng được ngôi miếu nhỏ dưỡng lão",
+          "on_success": {
+            "log": "Ngươi kết xuống một đoạn thiện duyên thanh sạch với mạch đạo gia hành cước phương xa.",
+            "effects": {
+              "linh_thach": -25,
+              "rep_chinh": 15,
+              "tu_vi": 30
+            }
+          }
+        },
+        {
+          "label": "Đứng ngoài giữ lễ quan sát cái nghĩa nhận ơn tất báo của người học đạo",
+          "on_success": {
+            "log": "Cảnh tượng truyền thừa trước mắt khiến ngươi thêm kiên định trên con đường kiếm đạo đầy gian truân.",
+            "effects": {
+              "gauge_delta": -12,
+              "gauge_key": "kiem_tam_ton",
+              "tu_vi": 35
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 2,
+        "min_realm": 1
+      }
+    },
+    {
+      "id": "pham_ch1205_ban_hoanh_thanh_ven_duong",
+      "type": "one_off",
+      "title": "Bát Hoành Thánh Ven Đường",
+      "weight": 9,
+      "text": "Quán hoành thánh ven đường lúc chiều tà chỉ còn vài ngọn đèn dầu leo lét, ngươi tình cờ ngồi đối diện một gã thương nhân giàu nứt đố đổ vách. Hắn vừa nhai miếng bánh thịt vừa khẽ nói muốn giữ khoảng cách với kẻ làm quan để tránh tai bay vạ gió, dù trước đây hai người từng cùng chung cảnh hàn vi. Gió bụi đường phố thổi qua làm chao đảo ngọn đèn, khơi gợi câu chuyện cũ về cách đọc sách như gặp địch ngõ hẹp.",
+      "choices": [
+        {
+          "label": "Luận bàn về đạo lý lấy từ trời đất trả về trời đất, khuyên bạn đọc thêm sách",
+          "on_success": {
+            "log": "Câu chuyện về sát khí trong trị học khiến gã thương nhân sáng mắt, tâm tình hai người lại gần nhau hơn.",
+            "effects": {
+              "ngo_tinh": 1,
+              "spirit": 15,
+              "tu_vi": 45
+            }
+          },
+          "on_crit": {
+            "log": "Thương nhân hào phóng cảm tạ lời khuyên quý báu, ngấm ngầm góp một khoản lớn vào quỹ từ thiện quê nhà.",
+            "effects": {
+              "linh_thach": 70,
+              "ngo_tinh": 1,
+              "tu_vi": 60
+            }
+          },
+          "on_fail": {
+            "log": "Gã thương nhân cho rằng ngươi chỉ nói lý thuyết suông, cười nhạt trả tiền rồi vội vã rời đi.",
+            "effects": {
+              "linh_thach": -15,
+              "spirit": -10
+            }
+          },
+          "on_fumble": {
+            "log": "Bát canh nóng bất ngờ đổ ướt vạt áo khi ngươi mải tranh luận, khiến bữa cơm tan vỡ trong gượng gạo.",
+            "effects": {
+              "hp": -10,
+              "spirit": -15
+            }
+          },
+          "roll": {
+            "dc": 11,
+            "stat": "ngo_tinh"
+          }
+        },
+        {
+          "label": "Tôn trọng lựa chọn tránh hiềm nghi của bạn cũ, ăn xong trả tiền rồi chia tay",
+          "on_success": {
+            "log": "Ngươi hiểu rõ quy luật quyền và tiền khó đi chung, giữ trọn phần giao tình nhạt như nước.",
+            "effects": {
+              "linh_thach": -10,
+              "spirit": 20,
+              "tu_vi": 20
+            }
+          }
+        },
+        {
+          "label": "Mượn câu nói đọc sách như gặp địch ngõ hẹp để mài lại mũi nhọn kiếm tâm",
+          "on_success": {
+            "log": "Ý niệm tiến thủ sắc bén lập tức quét sạch vẻ mệt mỏi, kiếm khí trong người ngưng tụ tinh thuần.",
+            "effects": {
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "than_thuc": 1,
+              "tu_vi": 35
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 2,
+        "min_realm": 1
+      }
+    },
+    {
+      "id": "pham_ch1210_tram_hoa_vo_nat",
+      "type": "chain",
+      "title": "Trâm Hoa Nát Trong Bùn",
+      "weight": 9,
+      "text": "Ngoài tiểu viện bên hồ liễu rủ, một thiếu nữ thị nữ thấp cổ bé họng vừa bị gã công tử hèn nhát thẳng chân giẫm nát bàn tay chỉ vì nàng dám cãi lại kẻ quyền quý ngoại lai đang sỉ nhục quê hương mình. Chiếc trâm hoa nàng dành dụm mãi mới mua được đã vỡ tan trong bùn đất, máu tươi thấm ướt ống tay áo. Tên khách ngoại lai bên cạnh vẫn khẽ cười nhạt, nhìn ngươi đầy vẻ khiêu khích.",
+      "choices": [
+        {
+          "label": "Bước thẳng tới hất văng gã công tử hèn nhát, đòi công đạo cho thị nữ",
+          "on_success": {
+            "log": "Một cú đẩy như núi lở hất ngã gã chủ nhà hèn nhát xuống bùn, buộc kẻ ngoại lai phải thu lại nụ cười ngạo mạn.",
+            "effects": {
+              "add_flags": [
+                "tram_hoa_bao_an"
+              ],
+              "nhuc_than": 1,
+              "rep_chinh": 15,
+              "tu_vi": 110
+            },
+            "queue_event": {
+              "delay_turns": 1,
+              "id": "pham_ch1211_ban_ngay_chem_quy"
+            }
+          },
+          "on_crit": {
+            "log": "Khí thế lẫm liệt chấn nhiếp cả khu vườn, ngươi lập tức bắt giữ kẻ cầm đầu để mở đường truy quét tàn dư.",
+            "effects": {
+              "add_flags": [
+                "tram_hoa_bao_an"
+              ],
+              "khi_van": 1,
+              "linh_thach": 160,
+              "tu_vi": 150
+            }
+          },
+          "on_fail": {
+            "log": "Hộ vệ của tên khách ngoại lai bất ngờ xuất đao chặn đường, làm ngươi bị thương ở cánh tay.",
+            "effects": {
+              "add_flags": [
+                "tram_hoa_bao_an"
+              ],
+              "hp": -35,
+              "spirit": -15
+            }
+          },
+          "on_fumble": {
+            "log": "Luồng đao khí bén nhọn của kẻ hộ vệ chém rách giáp ngực ngươi trước khi chúng kịp rút chạy.",
+            "effects": {
+              "gauge_delta": 15,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -55,
+              "spirit": -20
+            }
+          },
+          "roll": {
+            "dc": 13,
+            "stat": "nhuc_than"
+          }
+        },
+        {
+          "label": "Báo tin khẩn cho nha môn tuần thành mang quân tới phong tỏa cổng vườn",
+          "on_success": {
+            "log": "Kỵ binh nhanh chóng khóa chặt lối ra, giữ đúng vương pháp không để kẻ gây rối chạy thoát.",
+            "effects": {
+              "rep_chinh": 12,
+              "tu_vi": 60
+            }
+          }
+        },
+        {
+          "label": "Rút kiếm chặn ngang cửa viện, ép tên khách ngoại lai lộ rõ chân tướng",
+          "on_success": {
+            "log": "Kiếm khí tỏa ra lạnh buốt buộc con quỷ vật ẩn mình sau lưng tên khách phải hiện nguyên hình.",
+            "effects": {
+              "add_flags": [
+                "tram_hoa_bao_an"
+              ],
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "rep_chinh": 18,
+              "tu_vi": 120
+            },
+            "queue_event": {
+              "delay_turns": 1,
+              "id": "pham_ch1211_ban_ngay_chem_quy"
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 3,
+        "min_realm": 2,
+        "once": true
+      }
+    },
+    {
+      "id": "pham_ch1211_ban_ngay_chem_quy",
+      "type": "chain",
+      "title": "Ban Ngày Chém Quỷ Ác",
+      "weight": 10,
+      "text": "Sát khí từ tên quỷ vật ẩn mình sau lưng kẻ quyền quý bỗng bùng nổ giữa ban ngày, biến cả góc trời thành một quỷ vực âm u mù mịt. Con quỷ cao lớn vung tay tạo thành cây cầu vòm bắc ngang ranh giới âm dương, toan cuốn theo tàn hồn của chủ nhân trốn thẳng về cố thổ xa xôi. Chỉ cần để nó bước qua đầu cầu bên kia, công sức truy sát từ sáng tới giờ sẽ hoàn toàn đổ sông đổ bể.",
+      "choices": [
+        {
+          "label": "Vận hết thần thức và lôi pháp đánh gãy cây cầu vòm giữa không trung",
+          "on_success": {
+            "log": "Cầu vòm sụp đổ thành từng mảnh, quỷ vật bị giam chặt trong ánh mặt trời chói lòa không thể thoát thân.",
+            "effects": {
+              "add_items": [
+                "kim_tuy_dan"
+              ],
+              "rep_chinh": 20,
+              "than_thuc": 1,
+              "tu_vi": 180
+            }
+          },
+          "on_crit": {
+            "log": "Một đòn đánh tan hoàn toàn căn cơ quỷ vực, oán hồn ba ngàn năm hóa thành mưa sáng rực rỡ trả về trời đất.",
+            "effects": {
+              "khi_van": 1,
+              "linh_thach": 240,
+              "ngo_tinh": 1,
+              "tu_vi": 240
+            }
+          },
+          "on_fail": {
+            "log": "Quỷ khí dày đặc phản phệ làm tổn thương thức hải ngươi, nhưng đồng môn kịp thời khép chặt vòng vây.",
+            "effects": {
+              "gauge_delta": 10,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -45,
+              "spirit": -25
+            }
+          },
+          "on_fumble": {
+            "log": "Mái tóc quỷ quấn chặt lấy cổ tay ngươi kéo lún vào âm khí, kinh mạch chấn động dữ dội.",
+            "effects": {
+              "gauge_delta": 18,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -70,
+              "spirit": -35
+            }
+          },
+          "roll": {
+            "dc": 14,
+            "stat": "than_thuc"
+          }
+        },
+        {
+          "label": "Phối hợp cùng đồng môn kết trận tiêu hao đạo lực của quỷ vật từ xa",
+          "on_success": {
+            "log": "Vòng vây bền bỉ khiến quỷ vật cạn kiệt âm khí rồi dần tan biến dưới ánh dương rực rỡ.",
+            "effects": {
+              "rep_chinh": 15,
+              "spirit": 15,
+              "tu_vi": 120
+            }
+          }
+        },
+        {
+          "label": "Vung song kiếm dứt khoát trảm đoạn con đường tà đạo dưới ánh nắng",
+          "on_success": {
+            "log": "Kiếm quang chói lọi như thái dương giáng thế, chém rụng đầu quỷ vật chỉ trong một hơi thở.",
+            "effects": {
+              "add_items": [
+                "huyen_thiet_dao"
+              ],
+              "gauge_delta": -20,
+              "gauge_key": "kiem_tam_ton",
+              "tu_vi": 160
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 3,
+        "min_realm": 2,
+        "once": true,
+        "require_flags": [
+          "tram_hoa_bao_an"
+        ]
+      }
+    },
+    {
+      "id": "pham_ch1214_tinh_thuy_soi_tam",
+      "type": "threshold",
+      "title": "Thần Tính Và Nhân Tâm",
+      "weight": 20,
+      "text": "Kiếm tâm rạn nứt khiến thức hải của ngươi phân chia làm hai nửa đối lập: một bên lạnh lẽo sáng suốt nhưng vô tình như thần linh chưa từng phạm lỗi, một bên lại cuộn trào nỗi đau thương và phẫn nộ trước những bất công nơi hồng trần. Hai giọng nói không ngừng giằng co trong tâm khảm, ép ngươi phải chọn xem rốt cuộc mình là người trần mắt thịt hay kẻ đứng ngoài thế tục.",
+      "choices": [
+        {
+          "label": "Chấp nhận vết sẹo của sai lầm và tiếc nuối, giữ lấy hơi ấm làm người",
+          "on_success": {
+            "log": "Ngươi thẳng thắn đối diện với khuyết điểm thuở thiếu thời, kiếm tâm tự khắc hàn gắn trong ánh sáng ấm áp.",
+            "effects": {
+              "can_co": 1,
+              "gauge_delta": -30,
+              "gauge_key": "kiem_tam_ton",
+              "tu_vi": 110
+            }
+          },
+          "on_crit": {
+            "log": "Nhân tính và thần tính hòa làm một thể viên mãn, ngươi ngộ ra thế nào là đại tự do thực sự.",
+            "effects": {
+              "ngo_tinh": 1,
+              "reroll_token": 1,
+              "tu_vi": 150
+            }
+          },
+          "on_fail": {
+            "log": "Nỗi dằn vặt quá sâu suýt kéo ngươi chìm vào u uất, phải chật vật hồi lâu mới trấn tĩnh lại được.",
+            "effects": {
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -25,
+              "spirit": -25
+            }
+          },
+          "on_fumble": {
+            "log": "Hai nửa thức hải va chạm dữ dội khiến ngươi nôn ngụm máu tươi, tâm ma thừa cơ gào thét.",
+            "effects": {
+              "gauge_delta": -10,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -40,
+              "spirit": -35
+            }
+          },
+          "roll": {
+            "dc": 13,
+            "stat": "can_co"
+          }
+        },
+        {
+          "label": "Để sự lạnh lẽo của thần tính trấn áp mọi cảm xúc phàm tục",
+          "on_success": {
+            "log": "Cơn đau lòng tạm lắng xuống nhưng ngươi cảm thấy mình ngày càng xa cách với thế giới xung quanh.",
+            "effects": {
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": -25,
+              "tu_vi": 40
+            }
+          }
+        },
+        {
+          "label": "Gom trăm vạn tạp niệm đúc thành một kiếm, giữ vững cân bằng bản tâm",
+          "on_success": {
+            "log": "Mũi kiếm chém rách bức màn sương mù trong tâm hồ, giữ trọn một tấc chân tâm không thoái chuyển.",
+            "effects": {
+              "gauge_delta": -35,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": 20,
+              "tu_vi": 90
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "condition": "kiem_tam_ton >= 80",
+        "once": false
+      }
+    },
+    {
+      "id": "pham_ch1219_mot_chiec_la_roi",
+      "type": "threshold",
+      "title": "Biển Người Chung Một Mặt",
+      "weight": 20,
+      "text": "Đêm khuya thanh vắng, tâm ma thừa cơ rạn nứt trỗi dậy, biến cả con phố dài trước mắt ngươi thành biển người mang chung một khuôn mặt vô hồn lạnh lẽo. Mọi ngã rẽ đều dẫn quay về cây cầu đá cũ, bên tai vang vọng lời thì thầm cay nghiệt hỏi rằng liệu ngươi có đang tự lừa dối bản thân rồi dần hóa thành chính thứ quái vật mình căm ghét hay không. Đã tới lúc ngươi phải tự phá tan mê chướng.",
+      "choices": [
+        {
+          "label": "Nhắc lại lời thề kiếp này là kiếm khách, dùng ngộ tính phá tan mộng mị",
+          "on_success": {
+            "log": "Ngàn khuôn mặt giả tạo tan vỡ như bọt nước dưới ánh trăng, ngươi lấy lại sự tỉnh táo tuyệt đối.",
+            "effects": {
+              "gauge_delta": -30,
+              "gauge_key": "tam_ma",
+              "ngo_tinh": 1,
+              "tu_vi": 100
+            }
+          },
+          "on_crit": {
+            "log": "Một tiếng quát thanh minh xé toạc đêm đen tâm ma, đạo tâm ngươi sáng rực như mặt gương đồng.",
+            "effects": {
+              "khi_van": 1,
+              "reroll_token": 1,
+              "tu_vi": 140
+            }
+          },
+          "on_fail": {
+            "log": "Ảo cảnh tan rã chậm chạp khiến tinh thần ngươi kiệt quệ, tiếng cười giễu cợt vẫn còn văng vẳng.",
+            "effects": {
+              "gauge_delta": -15,
+              "gauge_key": "tam_ma",
+              "hp": -25,
+              "spirit": -30
+            }
+          },
+          "on_fumble": {
+            "log": "Tâm ma thừa cơ đè nặng lên linh đài làm ngươi gục ngã bên cầu đá, khí huyết suy kiệt.",
+            "effects": {
+              "gauge_delta": -10,
+              "gauge_key": "tam_ma",
+              "hp": -45,
+              "spirit": -35
+            }
+          },
+          "roll": {
+            "dc": 13,
+            "stat": "ngo_tinh"
+          }
+        },
+        {
+          "label": "Đốt lá bùa an thần, mượn hơi ấm bát rượu cũ neo giữ hồn phách",
+          "on_success": {
+            "log": "Hương thơm quen thuộc kéo ngươi ra khỏi ác mộng, dẫu tốn chút tiền bạc nhưng lòng đã yên ổn.",
+            "effects": {
+              "gauge_delta": -20,
+              "gauge_key": "tam_ma",
+              "linh_thach": -40,
+              "spirit": 15
+            }
+          }
+        },
+        {
+          "label": "Đặt bản mệnh kiếm ngang đầu gối, giữ tấc thanh minh giữa bão tuyết",
+          "on_success": {
+            "log": "Hàn quang tỏa ra từ thân kiếm xua tan toàn bộ bóng ma nơi phố vắng, tâm trí lại sáng rõ.",
+            "effects": {
+              "gauge_delta": -30,
+              "gauge_key": "tam_ma",
+              "spirit": 20,
+              "tu_vi": 80
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "condition": "tam_ma >= 75",
+        "once": false
+      }
+    },
+    {
+      "id": "pham_ch1226_duoi_day_bien_sau",
+      "type": "milestone",
+      "title": "Hành Đình Dưới Đáy Biển",
+      "weight": 12,
+      "text": "Lặn sâu xuống đáy biển nam, ngươi tìm thấy một dãy sơn mạch chìm ngập trong bùn sâu cùng tòa hành đình đổ nát tự ngàn xưa. Ngay khi ngươi vừa bước tới chân núi, cơn thịnh nộ của thiên kiếp bất ngờ giáng xuống từ tầng mây đen, ép nước biển dạt ra tạo thành một vòng xoáy lửa rực cháy giữa lòng đại dương. Sức ép khủng khiếp đè nặng lên hai vai, buộc ngươi phải tự thân chống đỡ không thể cầu viện.",
+      "choices": [
+        {
+          "label": "Dâng ba nén tâm hương nơi hành đình rồi dùng nhục thân đón trọn thiên kiếp",
+          "on_success": {
+            "log": "Biển lửa tôi luyện gân cốt ngươi cứng cỏi như thần thiết, ngươi bước qua kiếp nạn với thể phách mới mẻ.",
+            "effects": {
+              "add_flags": [
+                "day_bien_thanh_than"
+              ],
+              "hp": -35,
+              "nhuc_than": 2,
+              "tu_vi": 200
+            }
+          },
+          "on_crit": {
+            "log": "Trong khoảnh khắc nước biển và lửa kiếp giao hòa, ngươi lĩnh ngộ được cảnh giới nhục thân thành thần.",
+            "effects": {
+              "add_flags": [
+                "day_bien_thanh_than"
+              ],
+              "khi_van": 1,
+              "ngo_tinh": 1,
+              "tu_vi": 260
+            }
+          },
+          "on_fail": {
+            "log": "Kiếp hỏa thiêu đốt kinh mạch đau thấu xương, ngươi liều mạng mới giữ được một hơi tàn ngoi lên mặt nước.",
+            "effects": {
+              "hp": -65,
+              "spirit": -25
+            }
+          },
+          "on_fumble": {
+            "log": "Sóng thần cùng lôi kiếp đập nát hộ thể linh quang, ngươi trọng thương nặng trôi dạt vào đảo hoang.",
+            "effects": {
+              "gauge_delta": 18,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -85,
+              "spirit": -35
+            }
+          },
+          "roll": {
+            "dc": 14,
+            "stat": "nhuc_than"
+          }
+        },
+        {
+          "label": "Mượn thế long mạch đáy biển thi triển thân pháp né bớt mũi nhọn kiếp lôi",
+          "on_success": {
+            "log": "Ngươi khéo léo lướt theo dòng chảy dưới đáy đại dương, tránh được đòn giáng nặng nhất của thiên kiếp.",
+            "effects": {
+              "hp": -25,
+              "than_phap": 1,
+              "tu_vi": 120
+            }
+          }
+        },
+        {
+          "label": "Lấy kiếm ý thay quyền cương rèn lại xương cốt giữa vòng xoáy biển lửa",
+          "on_success": {
+            "log": "Mỗi tia kiếp lôi đánh xuống đều bị kiếm ý thu nạp rèn vào phế phủ, đạo tâm thêm kiên cố.",
+            "effects": {
+              "add_flags": [
+                "day_bien_thanh_than"
+              ],
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -30,
+              "tu_vi": 190
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 3,
+        "min_realm": 2,
+        "once": true
+      }
+    },
+    {
+      "id": "pham_ch1227_nguoi_trong_nguc_co",
+      "type": "hidden",
+      "title": "Trái Tim Mười Vạn Bùa",
+      "weight": 2,
+      "text": "Dưới tầng hầm bí mật sâu trong thạch thất, ánh sáng ngọc bích hắt lên dáng ngồi cô độc của một nữ tù nhân gầy gò nhưng ánh mắt sắc như dao cạo. Khi ngươi bước vào, ả không hề cầu xin mà lặng lẽ vận chuyển trái tim phù lục bằng vàng giấu bên trong lồng ngực, toan kích nổ mười mấy vạn lá bùa cổ để kéo ngươi cùng chôn xác nơi này. Chỉ chậm một nhịp thở, cả thạch thất sẽ hóa thành tro bụi.",
+      "choices": [
+        {
+          "label": "Dùng thần thức khóa chặt trung khu phù lục trước khi ả kịp kích nổ",
+          "on_success": {
+            "log": "Ngươi cắt đứt mối liên kết thần hồn với trái tim vàng, thu lấy hàng vạn phù văn bí truyền của đối phương.",
+            "effects": {
+              "add_items": [
+                "dinh_nhan_dan"
+              ],
+              "than_thuc": 2,
+              "tu_vi": 220
+            }
+          },
+          "on_crit": {
+            "log": "Không cần giết người mà chế ngự hoàn toàn sát chiêu áp đáy hòm, nữ tù nhân đành cúi đầu khai hết chân tướng.",
+            "effects": {
+              "khi_van": 1,
+              "linh_thach": 280,
+              "ngo_tinh": 1,
+              "tu_vi": 280
+            }
+          },
+          "on_fail": {
+            "log": "Vài lá bùa nổ sớm gây chấn động thạch thất, ngươi buộc phải lùi ra đóng chặt cửa sắt phong ấn.",
+            "effects": {
+              "hp": -55,
+              "spirit": -25
+            }
+          },
+          "on_fumble": {
+            "log": "Phù nổ dây chuyền quật ngươi ngã văng vào vách đá, máu tươi thấm ướt bào phục.",
+            "effects": {
+              "gauge_delta": 18,
+              "gauge_key": "kiem_tam_ton",
+              "hp": -80,
+              "spirit": -30
+            }
+          },
+          "roll": {
+            "dc": 14,
+            "stat": "than_thuc"
+          }
+        },
+        {
+          "label": "Giữ khoảng cách an toàn, dùng lời thật luận đạo nghĩa sinh tử để thu phục",
+          "on_success": {
+            "log": "Thấy ngươi không hề sợ hãi hay lăng nhục, nữ tù nhân thu lại sát ý và kể lại nguồn cơn sư môn.",
+            "effects": {
+              "ngo_tinh": 1,
+              "rep_chinh": 15,
+              "tu_vi": 140
+            }
+          }
+        },
+        {
+          "label": "Đoạt lấy trái tim phù lục rồi trả lại nguyên vẹn, ép ả tự nguyện quy hàng",
+          "on_success": {
+            "log": "Sự chênh lệch thực lực tuyệt đối khiến nữ tù nhân tâm phục khẩu phục, dâng toàn bộ bí lục phù đạo.",
+            "effects": {
+              "add_items": [
+                "truc_co_dan"
+              ],
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "tu_vi": 200
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 3,
+        "min_realm": 2,
+        "once": true,
+        "require_flags": [
+          "day_bien_thanh_than"
+        ]
+      }
+    },
+    {
+      "id": "pham_ch1230_khach_san_xuat_hanh",
+      "type": "one_off",
+      "title": "Ba Đống Cát Trước Cổng",
+      "weight": 9,
+      "text": "Nắng sớm rải vàng trước cổng sơn môn, mấy đồng tử và đồng môn trẻ tuổi háo hức đeo gậy hành sơn cùng tay nải nhỏ chuẩn bị bước vào chuyến du ngoạn giang hồ đầu đời. Dưới bóng cây tùng, lão đạo sĩ giữ cửa lặng lẽ vạch trên đất hai đống cát không đều ngăn cách bởi một cành khô, bảo đó là hy vọng, thất vọng và tuyệt vọng trên đường đời. Lũ trẻ ngơ ngác quay sang chờ lời dặn dò của ngươi.",
+      "choices": [
+        {
+          "label": "Khuyên lũ trẻ giữ lòng lương thiện nhưng đừng tin bừa kẻ lạ dọc đường",
+          "on_success": {
+            "log": "Lời dặn chân thành khiến bọn trẻ vui vẻ gật đầu, lão đạo sĩ giữ cửa cũng khẽ mỉm cười tán đồng.",
+            "effects": {
+              "khi_van": 1,
+              "rep_chinh": 10,
+              "tu_vi": 35
+            }
+          },
+          "on_crit": {
+            "log": "Trong lúc giảng giải cho trẻ nhỏ, chính ngươi cũng giải tỏa được một nút thắt nhỏ trong tâm khảm.",
+            "effects": {
+              "khi_van": 1,
+              "ngo_tinh": 1,
+              "tu_vi": 50
+            }
+          },
+          "on_fail": {
+            "log": "Lũ trẻ nghe mãi không hiểu hết thâm ý, cứ gãi đầu cười ngây ngô làm ngươi hơi hụt hẫng.",
+            "effects": {
+              "spirit": -8
+            }
+          },
+          "on_fumble": {
+            "log": "Lời dặn quá nặng nề khiến không khí chia tay đang vui vẻ bỗng chốc trở nên nặng trĩu âu lo.",
+            "effects": {
+              "gauge_delta": 10,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": -15
+            }
+          },
+          "roll": {
+            "dc": 10,
+            "stat": "khi_van"
+          }
+        },
+        {
+          "label": "Tặng lũ trẻ ít lộ phí và thẻ bài hộ thân, chúc thượng lộ bình an",
+          "on_success": {
+            "log": "Nhìn bóng lưng lũ trẻ nhảy nhót xuống núi, lòng ngươi thấy ấm áp như gửi gắm hy vọng về phương xa.",
+            "effects": {
+              "gauge_delta": -10,
+              "gauge_key": "kiem_tam_ton",
+              "linh_thach": -30,
+              "rep_chinh": 15
+            }
+          }
+        },
+        {
+          "label": "Gọt một cây gậy trúc khắc chữ tặng làm kỷ niệm ngày xuất sơn",
+          "on_success": {
+            "log": "Nét chữ mộc mạc trên thân trúc mang theo lời chúc bình an, đồng thời nhắc ngươi giữ mãi sơ tâm.",
+            "effects": {
+              "gauge_delta": -15,
+              "gauge_key": "kiem_tam_ton",
+              "than_thuc": 1,
+              "tu_vi": 35
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 2,
+        "min_realm": 1
+      }
+    },
+    {
+      "id": "pham_ch1235_nhung_nhanh_co_dai",
+      "type": "one_off",
+      "title": "Hoa Cỏ Dại Bờ Ruộng",
+      "weight": 10,
+      "text": "Ráng chiều rực rỡ trải dài như tấm gấm đỏ thắm nơi chân trời ngoài vách đá đỉnh núi. Ngươi ngồi khoanh chân bên hai người bạn cũ thuở hàn vi, trong tay cầm bát rượu nhạt, nhìn mây trôi bồng bềnh dưới chân. Ký ức về những ngày đi chân trần trên bờ ruộng quê nhà với từng khóm cỏ dại nở hoa lặng lẽ bên đôi giày cỏ bỗng ùa về, khiến lòng ngươi vừa nhẹ nhõm vừa xao xuyến.",
+      "choices": [
+        {
+          "label": "Cùng bằng hữu cười đùa đánh cược về tiền đồ trăm năm sau nơi chân trời",
+          "on_success": {
+            "log": "Tiếng cười giòn giã vang vọng giữa ráng chiều xóa tan hết thảy mệt mỏi sau bao năm bôn ba.",
+            "effects": {
+              "khi_van": 1,
+              "spirit": 25,
+              "tu_vi": 40
+            }
+          },
+          "on_crit": {
+            "log": "Tình nghĩa thuở thiếu thời kết tụ thành khí vận ấm áp, giúp con đường tu hành phía trước thêm thênh thang.",
+            "effects": {
+              "khi_van": 1,
+              "linh_thach": 60,
+              "ngo_tinh": 1,
+              "tu_vi": 60
+            }
+          },
+          "on_fail": {
+            "log": "Nhắc tới vài cố nhân đã đi xa không trở lại khiến cuộc vui chợt chùng xuống trong thoáng chốc.",
+            "effects": {
+              "spirit": -10
+            }
+          },
+          "on_fumble": {
+            "log": "Chén rượu vô tình nghiêng đổ làm ướt vạt áo, khơi lên nỗi ngậm ngùi về thế sự vô thường.",
+            "effects": {
+              "gauge_delta": 8,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": -12
+            }
+          },
+          "roll": {
+            "dc": 10,
+            "stat": "khi_van"
+          }
+        },
+        {
+          "label": "Lặng lẽ uống cạn chén rượu nhạt, trân trọng khoảng lặng yên bình hiếm hoi",
+          "on_success": {
+            "log": "Không cần nói quá nhiều lời, chỉ riêng sự hiện diện của bạn cũ đã đủ sưởi ấm cả đạo tâm.",
+            "effects": {
+              "gauge_delta": -20,
+              "gauge_key": "kiem_tam_ton",
+              "spirit": 25,
+              "tu_vi": 35
+            }
+          }
+        },
+        {
+          "label": "Hướng về ráng chiều múa lại đường kiếm đơn sơ nhất thuở mới nhập môn",
+          "on_success": {
+            "log": "Đường kiếm mộc mạc như quay về ngày đầu đứng trên bờ ruộng, phản phác quy chân và thanh khiết vô cùng.",
+            "effects": {
+              "gauge_delta": -25,
+              "gauge_key": "kiem_tam_ton",
+              "than_phap": 1,
+              "tu_vi": 45
+            }
+          },
+          "require_paths": [
+            "kiem_tu"
+          ]
+        }
+      ],
+      "trigger": {
+        "max_realm": 2,
+        "min_realm": 1
+      }
+    }
+  ],
+  "proposed_flags": [
+    {
+      "id": "khai_quang_cong_dao",
+      "meaning": "Từng đứng thẳng chỉ mặt kẻ ác trên công đường triều đình để đòi công đạo."
+    },
+    {
+      "id": "hoa_than_thien_duyen",
+      "meaning": "Đã đứng ra hòa giải cuộc trà đàm tại miếu Hoa Thần và hộ tống đoàn gieo trồng."
+    },
+    {
+      "id": "tram_hoa_bao_an",
+      "meaning": "Đã ra tay bảo vệ thiếu nữ thị nữ bị giẫm nát trâm hoa bên hồ liễu."
+    },
+    {
+      "id": "day_bien_thanh_than",
+      "meaning": "Từng tự thân chống đỡ cơn thịnh nộ thiên kiếp dưới đáy Nam Hải để rèn lại nhục thân."
+    }
+  ],
+  "proposed_items": [
+    {
+      "id": "du_tai_phu",
+      "name": "Du Tai Phù Phỏng Chế",
+      "kind": "accessory",
+      "reason": "Lá bùa giấy vàng rẻ tiền nhưng ẩn chứa trận pháp súc địa cổ xưa, dùng để di chuyển nhanh."
+    },
+    {
+      "id": "hoa_than_boi",
+      "name": "Hoa Thần Bôi Thanh Hoa",
+      "kind": "accessory",
+      "reason": "Chén sứ vẽ hoa theo mười hai tháng trong năm, giúp tĩnh tâm dưỡng thần khi thưởng trà uống rượu."
+    },
+    {
+      "id": "tram_hoa_vo",
+      "name": "Mảnh Trâm Hoa Ngọc",
+      "kind": "material",
+      "reason": "Kỷ vật nhắc nhở kiếm khách về lòng tự trọng của kẻ yếu thế giữa hồng trần."
+    },
+    {
+      "id": "trai_tim_van_phu",
+      "name": "Trái Tim Phù Lục Cổ",
+      "kind": "material",
+      "reason": "Bí bảo chứa đựng hàng vạn lá bùa cổ của phái phù lục ngoại vực."
+    }
+  ]
+}

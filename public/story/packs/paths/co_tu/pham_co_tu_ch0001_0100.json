@@ -1,0 +1,1752 @@
+{
+  "pack_id": "pham_co_tu_ch0001_0100",
+  "world": "pham_gioi",
+  "source_chapters": "ch0001_0100",
+  "events": [
+    {
+      "id": "pham_co_tu_ch0001_0100_khai_khieu",
+      "type": "milestone",
+      "title": "Đêm Khai Khiếu Dưới Biển Hoa",
+      "weight": 15,
+      "text": "Dưới lòng sơn trại, con suối ngầm xanh lam phản chiếu biển hoa Nguyệt Lan lấp lánh như trân châu. Áp lực nguyên khí vô hình chắn ngang trước ngực khi gia lão xướng tên ngươi. Khắp đám đông đều dò xét xem thiếu niên trước mắt là kỳ tài hay phế vật. Chỉ vài chục bước chân phía trước sẽ định đoạt cả con đường tu hành từ đây.",
+      "trigger": {
+        "exact_age": 15,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Cắn răng bước tới mặc ánh mắt khinh thị xung quanh",
+          "roll": {
+            "stat": "can_co",
+            "dc": 10
+          },
+          "on_success": {
+            "log": "Điểm sáng Hi Vọng cổ tụ về bụng dưới, khai mở Không Khiếu thành công. Dù chỉ đạt tư chất trung hạ, lòng ngươi vẫn phẳng lặng như giếng cổ.",
+            "effects": {
+              "tu_vi": 35,
+              "linh_thach": 20,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 10,
+              "add_flags": ["flag_khai_khieu_thanh_cong"]
+            }
+          },
+          "on_crit": {
+            "log": "Hi Vọng cổ vỡ òa ánh sáng tinh thuần, màng Không Khiếu bền vững lạ thường. Gia lão thoáng nhíu mày rồi gật đầu ghi nhận.",
+            "effects": {
+              "tu_vi": 45,
+              "linh_thach": 35,
+              "khi_van": 1,
+              "add_flags": ["flag_khai_khieu_thanh_cong"]
+            }
+          },
+          "on_fail": {
+            "log": "Áp lực nguyên khí ép ngươi khựng lại, khí huyết cuộn trào. Không Khiếu vẫn mở nhưng hẹp và mỏng, tiếng cười nhạo vọng lại bên tai.",
+            "effects": {
+              "hp": -12,
+              "spirit": -10,
+              "add_flags": ["flag_khai_khieu_thanh_cong"]
+            }
+          },
+          "on_fumble": {
+            "log": "Ngươi trượt chân ngã sõng soài giữa dòng suối lạnh thấu xương, kinh mạch đau nhói. Cơn nhục khiến tâm ma khẽ dấy lên.",
+            "effects": {
+              "hp": -20,
+              "spirit": -15,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 10
+            }
+          }
+        },
+        {
+          "label": "Thu liễm tâm thần mượn hơi suối lạnh giữ vững nhịp thở",
+          "on_success": {
+            "log": "Ngươi không cưỡng cầu xa vời, thong thả dừng đúng giới hạn. Không Khiếu ổn định, đủ tư cách bước vào học đường.",
+            "effects": {
+              "tu_vi": 25,
+              "linh_thach": 20,
+              "add_flags": ["flag_khai_khieu_thanh_cong"]
+            }
+          }
+        },
+        {
+          "label": "Dẫn dụ Hi Vọng cổ bằng bản năng cổ tu tinh nhạy",
+          "require_paths": ["co_tu"],
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 9
+          },
+          "on_success": {
+            "log": "Từng điểm sáng Hi Vọng cổ ngoan ngoãn chui vào đan điền theo nhịp dẫn của ngươi. Chân nguyên thanh đồng kết tụ đặc quánh hơn bạn đồng lứa.",
+            "effects": {
+              "tu_vi": 40,
+              "linh_thach": 25,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 5,
+              "add_flags": ["flag_khai_khieu_thanh_cong"]
+            }
+          },
+          "on_crit": {
+            "log": "Linh cảm cổ tu chợt sáng, ngươi giữ lại trọn vẹn dư韵 của Hi Vọng cổ, ngộ tính và căn cơ cùng khởi sắc.",
+            "effects": {
+              "tu_vi": 45,
+              "ngo_tinh": 1,
+              "reroll_token": 1,
+              "add_flags": ["flag_khai_khieu_thanh_cong"]
+            }
+          },
+          "on_fail": {
+            "log": "Bản năng dẫn dụ bị nguyên khí dư thừa đẩy lệch, ngực đau tức nhưng ngươi vẫn miễn cưỡng mở được Không Khiếu.",
+            "effects": {
+              "hp": -10,
+              "spirit": -8,
+              "add_flags": ["flag_khai_khieu_thanh_cong"]
+            }
+          },
+          "on_fumble": {
+            "log": "Luồng sáng tán loạn trong bụng, ngươi thổ ra ngụm máu nhạt rồi gục xuống bờ hoa.",
+            "effects": {
+              "hp": -18,
+              "spirit": -12,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 15
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_bay_sac_du",
+      "type": "one_off",
+      "title": "Bẫy Rượu Dưới Đèn Đêm",
+      "weight": 8,
+      "text": "Mưa phùn vừa tạnh, mùi rượu thơm nồng theo khay thức ăn lọt vào phòng trọ. Nha hoàn thiếp thân của trưởng bối trang điểm diễm lệ, cố tình nép vào lòng ngươi dâng chén. Dưới lầu thoảng có tiếng bước chân kìm nén của người rình rập. Một bước sơ sẩy sẽ thành cái cớ để gia tộc tước sạch di sản cha mẹ ngươi.",
+      "trigger": {
+        "require_flags": ["flag_khai_khieu_thanh_cong"],
+        "min_realm": 1,
+        "max_realm": 1,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Nắm cổ răn đe vạch trần mưu hãm hại ngay tại chỗ",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 10
+          },
+          "on_success": {
+            "log": "Ánh mắt lạnh như băng khiến nha hoàn run bắn, lặng lẽ lui xuống không dám kêu tiếng nào. Đám người mai phục dưới lầu ngơ ngác tản đi.",
+            "effects": {
+              "tu_vi": 20,
+              "rep_ma": 8,
+              "gauge_key": "tam_ma",
+              "gauge_delta": -5
+            }
+          },
+          "on_crit": {
+            "log": "Ngươi dò thấu cả kẻ sai khiến lẫn giờ giấc phục kích, ung dung thu luôn túi lộ phí nha hoàn mang theo làm quà tạ tội.",
+            "effects": {
+              "linh_thach": 40,
+              "ngo_tinh": 1,
+              "reroll_token": 1
+            }
+          },
+          "on_fail": {
+            "log": "Nha hoàn hoảng hốt kêu lên khiến đám người dưới lầu ập vào gây chuyện. Ngươi đành bồi thường ít nguyên thạch mới thoát thân.",
+            "effects": {
+              "linh_thach": -25,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 8
+            }
+          },
+          "on_fumble": {
+            "log": "Ngươi lỡ tay quá mạnh làm ả ngất xỉu, trưởng bối lấy cớ phạt vạ thẳng tay khiến ngươi chịu thiệt nặng.",
+            "effects": {
+              "hp": -15,
+              "spirit": -15,
+              "gauge_key": "sat_y",
+              "gauge_delta": 12
+            }
+          }
+        },
+        {
+          "label": "Lạnh nhạt từ chối rồi lập tức dọn ra khách điếm",
+          "on_success": {
+            "log": "Quân tử không đứng dưới tường sắp đổ. Ngươi bỏ lại gian phòng ấm áp, tốn ít tiền thuê trọ nhưng giữ trọn đường lui sạch sẽ.",
+            "effects": {
+              "linh_thach": -20,
+              "gauge_key": "tam_ma",
+              "gauge_delta": -8
+            }
+          }
+        },
+        {
+          "label": "Tương kế tựu kế dùng lời nói ép nha hoàn đổi lấy tiền lộ phí",
+          "roll": {
+            "stat": "khi_van",
+            "dc": 11
+          },
+          "on_success": {
+            "log": "Sợ lộ bộ mặt bội bạc, nha hoàn đành móc túi đưa lại số nguyên thạch vừa vơ vét rồi thề giữ im lặng.",
+            "effects": {
+              "linh_thach": 55,
+              "rep_giang_ho": 6
+            }
+          },
+          "on_crit": {
+            "log": "Không chỉ kiếm được nguyên thạch, ngươi còn moi ra manh mối tài sản bị trưởng bối giấu nhẹm.",
+            "effects": {
+              "linh_thach": 75,
+              "khi_van": 1
+            }
+          },
+          "on_fail": {
+            "log": "Ả giảo hoạt đánh trống lảng khiến mưu tính hụt hẫng. Ngươi đành đuổi ả ra ngoài tay trắng.",
+            "effects": {
+              "spirit": -10,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 8
+            }
+          },
+          "on_fumble": {
+            "log": "Bị ả cắn trả trước cửa, tiếng hô hoán khiến ngươi vừa mất mặt vừa hao tổn tinh thần.",
+            "effects": {
+              "hp": -12,
+              "spirit": -18
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_tuu_trung_truc_lam",
+      "type": "chain",
+      "title": "Vò Rượu Dưới Rừng Trúc",
+      "weight": 10,
+      "text": "Đêm sau cơn mưa, không khí rừng trúc thanh mâu trong lành lạ thường. Hai khối nguyên thạch cuối cùng đã hóa thành vò rượu ngon nhất sơn trại. Ngươi nghiêng vò đổ từng giọt lên hoa dại, hương rượu lan tỏa trong gió xuân. Giữa ánh trăng vừa ló dạng, một bóng trắng tròn như hạt tuyết chợt bám trên thân trúc phía trước.",
+      "trigger": {
+        "require_flags": ["flag_khai_khieu_thanh_cong"],
+        "min_realm": 1,
+        "max_realm": 2,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Kìm hơi thở lùi xa chờ cổ trùng say rượu rồi bám theo",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 10
+          },
+          "on_success": {
+            "log": "Con Tửu Trùng trắng mập chui vào nhụy hoa uống say khướt rồi lảo đảo bay về hướng thác nước. Ngươi lặng lẽ đuổi theo, phát hiện khe đá ẩn sâu dưới màn nước.",
+            "effects": {
+              "tu_vi": 30,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -10,
+              "add_flags": ["flag_tim_thay_khe_da"]
+            },
+            "queue_event": {
+              "id": "pham_co_tu_ch0001_0100_luu_anh_thach_bich",
+              "delay_turns": 1
+            }
+          },
+          "on_crit": {
+            "log": "Ngươi nắm đúng từng nhịp say của Tửu Trùng, chẳng tốn chút sức đã theo sát tới tận hang động bí mật mà không đánh động thú rừng.",
+            "effects": {
+              "tu_vi": 45,
+              "khi_van": 1,
+              "add_flags": ["flag_tim_thay_khe_da"]
+            }
+          },
+          "on_fail": {
+            "log": "Nhành trúc khô gãy dưới chân làm Tửu Trùng giật mình vút mất vào màn sương. Vò rượu đắt tiền đổ phí nửa phần.",
+            "effects": {
+              "linh_thach": -20,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 12
+            }
+          },
+          "on_fumble": {
+            "log": "Mùi rượu lại dẫn theo một con lợn rừng hung hãn lao ra từ bụi cỏ, khiến ngươi chật vật chạy thoát mang đầy vết trầy.",
+            "effects": {
+              "hp": -22,
+              "spirit": -10,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Tung người vồ bắt ngay khi cổ trùng chạm giọt rượu",
+          "roll": {
+            "stat": "than_phap",
+            "dc": 11
+          },
+          "on_success": {
+            "log": "Đôi tay ngươi chụp gọn con Tửu Trùng còn mê mẩn hương rượu. Soi dấu vết vảy phấn bám trên cành, ngươi cũng tìm ra lối rẽ dẫn vào khe đá thác nước.",
+            "effects": {
+              "tu_vi": 35,
+              "linh_thach": 25,
+              "add_flags": ["flag_tim_thay_khe_da"]
+            },
+            "queue_event": {
+              "id": "pham_co_tu_ch0001_0100_luu_anh_thach_bich",
+              "delay_turns": 1
+            }
+          },
+          "on_crit": {
+            "log": "Thân pháp như chim ưng vồ thỏ, ngươi bắt sống Tửu Trùng mà rượu trong hoa vẫn còn nguyên đủ làm thức ăn nuôi nó.",
+            "effects": {
+              "tu_vi": 45,
+              "linh_thach": 40,
+              "add_flags": ["flag_tim_thay_khe_da"]
+            }
+          },
+          "on_fail": {
+            "log": "Bóng trắng cuộn tròn vút cao khỏi tầm tay rồi biến mất sau rặng trúc. Ngươi hụt hẫng ôm vò rượu rỗng quay về.",
+            "effects": {
+              "spirit": -12,
+              "linh_thach": -15
+            }
+          },
+          "on_fumble": {
+            "log": "Vồ hụt ngã sầm vào tảng đá trơn rêu, bả vai bầm tím và vò rượu vỡ tan tành.",
+            "effects": {
+              "hp": -20,
+              "spirit": -15
+            }
+          }
+        },
+        {
+          "label": "Tiếc tiền giữ lại phần rượu còn dư không mạo hiểm truy đuổi",
+          "on_success": {
+            "log": "Không dám đánh cược cả vốn liếng vào vận may mơ hồ, ngươi cất vò rượu rút về trại. Ít ra dạ dày cổ trùng trong người vẫn tạm được xoa dịu.",
+            "effects": {
+              "linh_thach": 20,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -15
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_luu_anh_thach_bich",
+      "type": "chain",
+      "title": "Huyễn Ảnh Trên Vách Đá",
+      "weight": 10,
+      "text": "Xuyên qua khe đá hẹp sau màn thác lạnh buốt, ngươi rơi vào gian động ánh đỏ mờ ảo. Dây leo khô héo bọc kín một bộ hài cốt. Vừa chạm tay vào, vách đá bỗng hiện hình ảnh lưu giữ lời trăn trối phơi bày sự thật ngược hẳn sử sách gia tộc. Nếu việc này lọt ra ngoài, cao tầng tất sẽ diệt khẩu để giữ thể diện.",
+      "trigger": {
+        "require_flags": ["flag_tim_thay_khe_da"],
+        "min_realm": 1,
+        "max_realm": 2,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Độc chiếm nguyên thạch trên hài cốt rồi giữ kín bí mật",
+          "roll": {
+            "stat": "khi_van",
+            "dc": 11
+          },
+          "on_success": {
+            "log": "Ngươi thu gọn túi nguyên thạch sót lại dưới đám dây khô. Cân nhắc vết rêu cùng huyễn ảnh, ngươi tin nơi này vẫn còn đường hầm truyền thừa ẩn giấu.",
+            "effects": {
+              "linh_thach": 65,
+              "add_flags": ["flag_nam_giu_di_tang_hoa_tuu"],
+              "add_items": ["linh_thao"]
+            },
+            "queue_event": {
+              "id": "pham_co_tu_ch0001_0100_dia_tang_hoa",
+              "delay_turns": 2
+            }
+          },
+          "on_crit": {
+            "log": "Dưới xương cốt mục nát còn giấu thêm một túi nguyên thạch nhỏ và mảnh bản ghi mờ về cách phá vách đá đỏ.",
+            "effects": {
+              "linh_thach": 95,
+              "ngo_tinh": 1,
+              "add_flags": ["flag_nam_giu_di_tang_hoa_tuu"]
+            }
+          },
+          "on_fail": {
+            "log": "Đống dây leo mục làm bụi độc bốc lên khiến ngươi choáng váng, chỉ kịp vơ vội ít nguyên thạch vụn trước khi lui ra.",
+            "effects": {
+              "hp": -18,
+              "linh_thach": 25,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 10
+            }
+          },
+          "on_fumble": {
+            "log": "Chân vấp phải xương sườn gãy, ngươi đụng mạnh vào đá nhọn bị thương và đánh thức lũ rết độc ẩn trong rêu.",
+            "effects": {
+              "hp": -28,
+              "spirit": -15,
+              "gauge_key": "dan_doc",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Bẩm báo phát hiện này lên gia tộc để đổi phần thưởng an toàn",
+          "on_success": {
+            "log": "Gia tộc vội vã phá hủy vách đá và bịt kín tin tức, thưởng cho ngươi một khoản nguyên thạch cùng lòng tín nhiệm bề ngoài.",
+            "effects": {
+              "linh_thach": 45,
+              "rep_chinh": 15,
+              "gauge_key": "tam_ma",
+              "gauge_delta": -5
+            }
+          }
+        },
+        {
+          "label": "Lần theo khí tức cổ trùng chết khô đọc thấu manh mối truyền thừa",
+          "require_paths": ["co_tu"],
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 10
+          },
+          "on_success": {
+            "log": "Mùi héo úa của Tửu Nang Hoa cổ cho thấy chủ nhân động từng chuẩn bị nơi bế quan dài lâu. Ngươi lần thấy kẽ nứt lạ trên bức vách đỏ sậm.",
+            "effects": {
+              "tu_vi": 35,
+              "linh_thach": 55,
+              "add_flags": ["flag_nam_giu_di_tang_hoa_tuu"]
+            },
+            "queue_event": {
+              "id": "pham_co_tu_ch0001_0100_dia_tang_hoa",
+              "delay_turns": 2
+            }
+          },
+          "on_crit": {
+            "log": "Từ dấu ấn của Lưu Ảnh Tồn Thanh cổ, ngươi ngộ ra phương pháp bảo tồn cổ trùng trong điều kiện thiếu sáng và tìm thấy nút bấm ngầm.",
+            "effects": {
+              "tu_vi": 50,
+              "ngo_tinh": 1,
+              "reroll_token": 1,
+              "add_flags": ["flag_nam_giu_di_tang_hoa_tuu"]
+            }
+          },
+          "on_fail": {
+            "log": "Khí ẩm trong động cản trở cảm nhận khiến ngươi chỉ tìm được ít nguyên thạch thông thường, đầu óc hơi nhức.",
+            "effects": {
+              "spirit": -10,
+              "linh_thach": 20
+            }
+          },
+          "on_fumble": {
+            "log": "Cổ trùng trong Không Khiếu bị mùi tử khí kích thích xao động dữ dội, cắn trả khiến ngươi đau quặn.",
+            "effects": {
+              "hp": -20,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 20
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_co_phan_can",
+      "type": "threshold",
+      "title": "Cổ Trùng Đói Cắn Không Khiếu",
+      "weight": 18,
+      "text": "Nuôi cổ như nuôi tình nhân, đứt bữa tất sinh oán. Trong bụng dưới của ngươi, đàn cổ trùng bị bỏ đói lâu ngày đột ngột cuộn xoáy dữ dội. Từng hàm răng vô hình bắt đầu gặm nhấm vách Không Khiếu, nuốt trộm chân nguyên và làm khí huyết rét buốt. Nếu không dập tắt cơn điên này ngay, căn cơ tu hành sẽ vỡ nát.",
+      "trigger": {
+        "require_paths": ["co_tu"],
+        "condition": "co_hunger >= 80",
+        "once": false
+      },
+      "choices": [
+        {
+          "label": "Trích tinh huyết bản thân cưỡng ép xoa dịu cơn đói điên cuồng",
+          "roll": {
+            "stat": "nhuc_than",
+            "dc": 11
+          },
+          "on_success": {
+            "log": "Hương máu tươi khiến cổ trùng tạm lắng xuống. Ngươi mất chút khí huyết nhưng giữ được Không Khiếu nguyên vẹn.",
+            "effects": {
+              "hp": -12,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -35
+            }
+          },
+          "on_crit": {
+            "log": "Tinh huyết thấm vào khiến một con cổ trùng bừng sáng tinh khôn hơn, cơn đói tan biến rõ rệt.",
+            "effects": {
+              "tu_vi": 30,
+              "khi_van": 1
+            }
+          },
+          "on_fail": {
+            "log": "Máu càng kích thích bản năng khát mồi, vách Không Khiếu rạn thêm mấy đường khiến ngươi lảo đảo.",
+            "effects": {
+              "hp": -25,
+              "spirit": -15,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 10
+            }
+          },
+          "on_fumble": {
+            "log": "Cơn phản cắn bùng nổ khắp lục phủ ngũ tạng, ngươi hộc máu tươi ngất lịm trong giây lát.",
+            "effects": {
+              "hp": -38,
+              "spirit": -25,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Dốc nguyên thạch mua gấp thức ăn đặc thù dâng nạp đầy đủ",
+          "on_success": {
+            "log": "Túi tiền xẹp lép trong chớp mắt, nhưng đổi lại đàn cổ trùng no nê nằm yên dưới đáy biển chân nguyên.",
+            "effects": {
+              "linh_thach": -45,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -55,
+              "add_items": ["linh_thao"]
+            }
+          }
+        },
+        {
+          "label": "Ép cổ trùng co mình tự phong ấn rơi vào ngủ đông",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 12
+          },
+          "on_success": {
+            "log": "Một lớp vỏ đá mỏng từ từ bọc lấy cổ trùng đói khát. Ngươi tạm hoãn được tai họa nhưng tu vi bị chậm lại ít nhiều.",
+            "effects": {
+              "tu_vi": -15,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -45
+            }
+          },
+          "on_crit": {
+            "log": "Thủ pháp phong ấn viên mãn đến mức giữ trọn linh tính cổ trùng, còn gợi mở thêm bí quyết nuôi dưỡng sau này.",
+            "effects": {
+              "tu_vi": 25,
+              "ngo_tinh": 1
+            }
+          },
+          "on_fail": {
+            "log": "Ý chí phản kháng quá mạnh đánh bật phong ấn, thần thức ngươi nhói buốt như kim châm.",
+            "effects": {
+              "spirit": -20,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 5
+            }
+          },
+          "on_fumble": {
+            "log": "Phong ấn nổ ngược trong bụng, khí tức hỗn loạn làm vách Không Khiếu tổn thương nặng.",
+            "effects": {
+              "hp": -30,
+              "spirit": -25,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 12
+            }
+          }
+        },
+        {
+          "label": "Dùng thần thức lừa gạt hiến tế cổ phụ yếu cho cổ chính nuốt chửng",
+          "require_paths": ["co_tu"],
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 11
+          },
+          "on_success": {
+            "log": "Tiếng nhai giòn vang lên trong thức hải. Con cổ chính thỏa mãn cuộn mình nghỉ ngơi, nhưng bóng ma tàn nhẫn lại sâu thêm một tấc.",
+            "effects": {
+              "rep_ma": 8,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -60
+            }
+          },
+          "on_crit": {
+            "log": "Cổ chính hấp thu tinh hoa từ kẻ đồng loại một cách trọn vẹn, giúp chân nguyên thêm cô đọng.",
+            "effects": {
+              "tu_vi": 45,
+              "reroll_token": 1
+            }
+          },
+          "on_fail": {
+            "log": "Cổ phụ vùng vẫy dữ dội khiến cả hai con đồng loạt cắn ngược vách Không Khiếu.",
+            "effects": {
+              "hp": -24,
+              "spirit": -18,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 8
+            }
+          },
+          "on_fumble": {
+            "log": "Cuộc hỗn chiến bùng phát ngoài tầm kiểm soát, tâm ma bốc cháy ngùn ngụt sau gáy.",
+            "effects": {
+              "hp": -35,
+              "spirit": -30,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 18
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_luyen_co_can_tra",
+      "type": "variant",
+      "title": "Đêm Thâu Luyện Cổ Phản Phệ",
+      "weight": 9,
+      "text": "Ngọn nến trong phòng trọ đã cháy gần cạn, sương chân nguyên xanh lục bao bọc con cổ trùng lơ lửng trước mặt ngươi. Quá trình tẩy xóa ý chí giằng co suốt nửa đêm bỗng biến đổi bất ngờ: nó cuộn tròn phát sáng chói lòa, phóng thẳng một luồng tàn niệm hung hãn xông vào Không Khiếu. Cổ trùng phản phệ ngay trong lúc ngươi kiệt sức nhất.",
+      "trigger": {
+        "require_paths": ["co_tu"],
+        "min_realm": 1,
+        "max_realm": 2,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Giữ tâm cảnh sắt đá dồn sóng chân nguyên nghênh đón trực diện",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 11
+          },
+          "on_success": {
+            "log": "Hai luồng ý chí va đập ầm ầm. Ngươi bẻ gãy tàn niệm ngoan cường, nhuộm xanh toàn bộ con cổ và thu nó vào tay.",
+            "effects": {
+              "tu_vi": 40,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 10
+            }
+          },
+          "on_crit": {
+            "log": "Ý chí ngươi nghiền ép tàn niệm như thác lũ đổ xuống vực, không những luyện thành công mà còn tinh luyện thêm đạo tâm.",
+            "effects": {
+              "tu_vi": 55,
+              "ngo_tinh": 1,
+              "reroll_token": 1
+            }
+          },
+          "on_fail": {
+            "log": "Cú va chạm làm biển chân nguyên chao đảo, ngươi phải tạm ngừng luyện hóa và nghỉ dưỡng lấy lại tinh thần.",
+            "effects": {
+              "hp": -16,
+              "spirit": -18
+            }
+          },
+          "on_fumble": {
+            "log": "Tàn niệm xé rách tuyến phòng ngự, mặt biển chân nguyên rung chấn dữ dội khiến ngươi ói máu.",
+            "effects": {
+              "hp": -28,
+              "spirit": -25,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Nghiền nát nguyên thạch bổ sung chân nguyên áp đảo bằng tài lực",
+          "on_success": {
+            "log": "Chân nguyên thiên nhiên rót vào dồi dào, con cổ kiệt sức đầu hàng. Cách này tốn kém nhưng an toàn tuyệt đối.",
+            "effects": {
+              "linh_thach": -40,
+              "time_cost": 1,
+              "add_items": ["linh_thao"]
+            }
+          }
+        },
+        {
+          "label": "Khơi dậy uy áp bản mệnh cổ ẩn sâu để dọa nạt tàn niệm",
+          "require_paths": ["co_tu"],
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 10
+          },
+          "on_success": {
+            "log": "Chỉ một tia khí tức cổ xưa lướt qua, tàn niệm hung hãn liền co rụt như chuột gặp mèo. Ngươi hoàn tất luyện cổ nhẹ như uống nước.",
+            "effects": {
+              "tu_vi": 45,
+              "linh_thach": 20,
+              "add_flags": ["flag_uy_ap_co_trung"]
+            }
+          },
+          "on_crit": {
+            "log": "Huyễn ảnh uy áp quá rõ ràng giúp ngươi tiết kiệm cả mười khối nguyên thạch lẫn thấu hiểu sâu hơn bí mật bản mệnh cổ.",
+            "effects": {
+              "tu_vi": 60,
+              "linh_thach": 45,
+              "khi_van": 1,
+              "add_flags": ["flag_uy_ap_co_trung"]
+            }
+          },
+          "on_fail": {
+            "log": "Khí tức phát ra quá yếu không đủ chấn nhiếp, ngươi vẫn phải dốc sức khổ chiến mới đẩy lùi được đợt phản phệ.",
+            "effects": {
+              "spirit": -15,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 12
+            }
+          },
+          "on_fumble": {
+            "log": "Cưỡng ép gọi khí tức làm bản mệnh cổ phản ứng dữ dội, đầu ngươi đau như búa bổ.",
+            "effects": {
+              "hp": -20,
+              "spirit": -25,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_cuop_cong_hoc_duong",
+      "type": "one_off",
+      "title": "Chặn Cổng Thu Phí Nguyên Thạch",
+      "weight": 7,
+      "text": "Ánh tà dương đổ dài qua cổng chính học đường. Vừa nhận phụ cấp định kỳ, đám đồng môn non nớt ùa ra bàn tán rôm rả về danh lợi hư ảo. Trong thế giới tu hành, bản chất mọi tổ chức chỉ là phân phối tài nguyên; không có chỗ dựa thì chỉ còn cách tự giành lấy. Ngươi đứng chắn giữa cổng, sẵn sàng định ra luật chơi mới.",
+      "trigger": {
+        "min_realm": 1,
+        "max_realm": 1,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Ra tay chuẩn xác đánh ngất kẻ cầm đầu mà không gây trọng thương",
+          "roll": {
+            "stat": "nhuc_than",
+            "dc": 10
+          },
+          "on_success": {
+            "log": "Vài chưởng chém đúng huyệt bên cổ làm đám đông khiếp vía. Từng khối nguyên thạch ngoan ngoãn rơi vào túi ngươi, gia lão trên lầu chỉ khẽ nhíu mày làm ngơ.",
+            "effects": {
+              "linh_thach": 70,
+              "rep_ma": 10,
+              "rep_giang_ho": 8,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -10
+            }
+          },
+          "on_crit": {
+            "log": "Thủ pháp chuẩn xác đến từng tấc khiến cả lớp phải căm hận nhưng không tìm ra vết thương nào để tố cáo.",
+            "effects": {
+              "linh_thach": 80,
+              "khi_van": 1,
+              "reroll_token": 1
+            }
+          },
+          "on_fail": {
+            "log": "Mấy tên cứng đầu liều chết xông lên cùng lúc. Ngươi thoát được nhưng chẳng thu hoạch được bao nhiêu.",
+            "effects": {
+              "hp": -18,
+              "linh_thach": 20
+            }
+          },
+          "on_fumble": {
+            "log": "Lỡ tay đánh quá nặng gây gãy xương, thị vệ xông vào can thiệp khiến ngươi bị phạt tiền và ghét bỏ.",
+            "effects": {
+              "hp": -22,
+              "spirit": -15,
+              "gauge_key": "sat_y",
+              "gauge_delta": 10
+            }
+          }
+        },
+        {
+          "label": "Dùng lời lẽ lạnh lùng buộc chúng nộp một phần tránh đánh nhau",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 11
+          },
+          "on_success": {
+            "log": "Sợ lỡ mất giờ tu luyện và mang vết thương xấu mặt, đám học viên nghiến răng đóng tiền mua yên ổn.",
+            "effects": {
+              "linh_thach": 45,
+              "rep_giang_ho": 6
+            }
+          },
+          "on_crit": {
+            "log": "Lời lẽ sắc bén đánh trúng tâm lý sợ thiệt của từng kẻ, chúng còn tự gom tiền dâng tận tay cho ngươi.",
+            "effects": {
+              "linh_thach": 65,
+              "ngo_tinh": 1
+            }
+          },
+          "on_fail": {
+            "log": "Chúng ỷ đông cười nhạo, chẳng ai chịu móc túi. Ngươi lặng lẽ nhường lối ghi nhớ từng khuôn mặt.",
+            "effects": {
+              "spirit": -10,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 5
+            }
+          },
+          "on_fumble": {
+            "log": "Cãi vã ầm ĩ khiến gia lão học đường trực tiếp xuống khiển trách trước mặt toàn lớp.",
+            "effects": {
+              "spirit": -18,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 10
+            }
+          }
+        },
+        {
+          "label": "Không gây thù oán mà nhận chức vị nhỏ trong thể chế kiếm phụ cấp",
+          "on_success": {
+            "log": "Ngươi chấp nhận cúi đầu tạm thời để đổi lấy nguyên thạch ổn định và ít ánh mắt dò xét hơn.",
+            "effects": {
+              "linh_thach": 30,
+              "rep_chinh": 10,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_canh_bao_gia_no",
+      "type": "one_off",
+      "title": "Bóng Đao Sau Cửa Đêm",
+      "weight": 6,
+      "text": "Gã gia nô cao lớn của một đại tộc đứng canh trước cửa phòng trọ ngươi suốt đêm đông giá lạnh. Trên mặt hắn là vẻ cậy thế chủ tử nhưng đôi tay đầy sẹo lại tố cáo công phu võ nghệ đã luyện tới đỉnh cao phàm nhân. Bước ra lúc này tất phải giao chiến, mà đánh bại hắn còn phải tính cách khiến đại tộc phía sau không dám lật mặt.",
+      "trigger": {
+        "min_realm": 1,
+        "max_realm": 2,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Chớp thời cơ hạ sát gia nô rồi gửi cảnh cáo tới cửa sau đại tộc",
+          "roll": {
+            "stat": "than_phap",
+            "dc": 12
+          },
+          "on_success": {
+            "log": "Một kích dứt khoát chặt đứt đường phản kháng. Đặt lời cảnh cáo ở cửa sau vừa là thỏa hiệp vừa là uy hiếp, đại tộc đành ngậm bồ hòn bồi thường để giữ danh dự.",
+            "effects": {
+              "linh_thach": 95,
+              "rep_ma": 14,
+              "gauge_key": "sat_y",
+              "gauge_delta": 12,
+              "add_flags": ["flag_ran_de_dai_toc"]
+            }
+          },
+          "on_crit": {
+            "log": "Kế sách vừa cứng vừa mềm đánh đúng điểm yếu của gia lão đối phương. Ngươi thu lợi lớn mà không một vết thương nào.",
+            "effects": {
+              "linh_thach": 130,
+              "ngo_tinh": 1,
+              "add_flags": ["flag_ran_de_dai_toc"]
+            }
+          },
+          "on_fail": {
+            "log": "Gã gia nô già dơ né được đòn chí mạng rồi vung quyền phản công mạnh. Hai bên đều mang thương tích phải tách ra.",
+            "effects": {
+              "hp": -26,
+              "spirit": -10,
+              "gauge_key": "sat_y",
+              "gauge_delta": 8
+            }
+          },
+          "on_fumble": {
+            "log": "Vụ ẩu đả gây náo loạn ngay cửa chính làm ngươi vừa bị trọng thương vừa dính điều tra phiền phức.",
+            "effects": {
+              "hp": -38,
+              "spirit": -20,
+              "gauge_key": "sat_y",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Cố thủ trong phòng viện dẫn tộc quy mặc hắn chửi rủa ngoài cửa",
+          "on_success": {
+            "log": "Đợi tới khi trời sáng, đám thị vệ và tộc quy buộc gã phải lui đi. Ngươi giữ vững sức lực, tranh thủ ôn dưỡng Không Khiếu trọn đêm.",
+            "effects": {
+              "tu_vi": 35,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 5
+            }
+          }
+        },
+        {
+          "label": "Cố ý nhử hắn đánh trước để tố cáo tội nô bộc mạo phạm chủ tử",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 11
+          },
+          "on_success": {
+            "log": "Vừa chạm tay, ngươi lùi mạnh giả bộ trọng thương và hô lớn trước mặt thị vệ. Đại tộc đành cắt chút bạc bịt miệng cho êm chuyện.",
+            "effects": {
+              "linh_thach": 60,
+              "rep_chinh": 8
+            }
+          },
+          "on_crit": {
+            "log": "Thị vệ chứng kiến trọn vẹn tội vô lễ, gia tộc phạt nặng đại tộc khiến ngươi vừa có tiền vừa có danh.",
+            "effects": {
+              "linh_thach": 90,
+              "khi_van": 1
+            }
+          },
+          "on_fail": {
+            "log": "Tên gia nô khôn lỏi thu quyền kịp lúc, chỉ đẩy ngươi ngã nhẹ khiến màn diễn thiếu sức thuyết phục.",
+            "effects": {
+              "hp": -14,
+              "spirit": -10
+            }
+          },
+          "on_fumble": {
+            "log": "Lộ ý đồ giăng bẫy vụng về, đám thị vệ quay sang cười nhạo khiến ngươi mất hết uy tín.",
+            "effects": {
+              "spirit": -20,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_song_cuoc_da",
+      "type": "one_off",
+      "title": "Lều Cược Đá Thương Đội",
+      "weight": 9,
+      "text": "Đoàn buôn cóc khổng lồ mang đến chợ đêm náo nhiệt ngoài sơn trại. Trong căn lều xám tĩnh lặng bày đầy những khối hóa thạch tử kim loang lổ. Cổ trùng cạn thức ăn đôi khi tự phong ấn ngủ say bên trong, mở trúng đổi đời, mở hụt tán gia. Trước khi ra tay, ánh mắt tham lam của chủ sòng đã lặng lẽ lướt qua túi tiền của ngươi.",
+      "trigger": {
+        "min_realm": 1,
+        "max_realm": 2,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Quan sát kỹ vân đá và sức nặng chọn duy nhất một khối tử kim",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 12
+          },
+          "on_success": {
+            "log": "Lớp vỏ đá mài dần lộ ra quả cầu đất vàng chứa cổ cóc quý hiếm còn sống. Lập tức bán sang tay ngay giữa đám đông làm chứng, ngươi thu về một khoản lớn.",
+            "effects": {
+              "linh_thach": 135,
+              "rep_giang_ho": 10,
+              "add_flags": ["flag_mo_da_thanh_cong"]
+            }
+          },
+          "on_crit": {
+            "log": "Nhãn lực tinh tường giúp ngươi tránh sạch đá rỗng, ép chủ sòng phải mua lại cổ hiếm với giá cao ngất.",
+            "effects": {
+              "linh_thach": 180,
+              "ngo_tinh": 1,
+              "add_flags": ["flag_mo_da_thanh_cong"]
+            }
+          },
+          "on_fail": {
+            "log": "Bột đá rơi lả tả chỉ còn hòn cuội đặc ruột. Đổ thạch vốn mười thua chín, ngươi đành lặng lẽ rời lều với túi tiền hao hụt.",
+            "effects": {
+              "linh_thach": -35,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 8
+            }
+          },
+          "on_fumble": {
+            "log": "Vừa cắt ra cổ trùng chết khô lại lỡ làm trầy tay, chủ sòng nhân cơ hội ép giá mua lại đá vụn khiến ngươi lỗ nặng.",
+            "effects": {
+              "hp": -12,
+              "spirit": -18,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 12
+            }
+          }
+        },
+        {
+          "label": "Cố ý mua thêm một viên đá chưa mở làm bình phong che giấu cổ trùng",
+          "require_paths": ["co_tu"],
+          "roll": {
+            "stat": "khi_van",
+            "dc": 11
+          },
+          "on_success": {
+            "log": "Tạo sẵn lớp vỏ hợp pháp cho con cổ hiếm đang giữ trong người, ngươi thong dong ôm viên đá cuối về phòng mà dập tắt mọi nghi ngờ.",
+            "effects": {
+              "linh_thach": 85,
+              "add_flags": ["flag_mo_da_thanh_cong"],
+              "add_items": ["ngoc_boi_an_than"]
+            }
+          },
+          "on_crit": {
+            "log": "Không ngờ trong viên đá bình phong còn sót lại cả xác cổ quý có thể nghiền làm thức ăn bổ sung.",
+            "effects": {
+              "linh_thach": 115,
+              "khi_van": 1,
+              "reroll_token": 1,
+              "add_flags": ["flag_mo_da_thanh_cong"]
+            }
+          },
+          "on_fail": {
+            "log": "Ngươi tốn thêm tiền mua đá rác nhưng vẫn giữ được vẻ bình thản trước ánh mắt chủ sòng.",
+            "effects": {
+              "linh_thach": -30,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 5
+            }
+          },
+          "on_fumble": {
+            "log": "Lộ vẻ nôn nóng khi giấu đá, ngươi khiến kẻ rình rập chú ý làm lòng thêm bất an.",
+            "effects": {
+              "spirit": -18,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 12
+            }
+          }
+        },
+        {
+          "label": "Lánh xa sòng bạc dùng tiền mua cỏ phụ nuôi no cổ trùng",
+          "on_success": {
+            "log": "Kiếm lợi nơi đỏ đen chẳng bằng giữ chắc gốc rễ. Ngươi vơ về một bó thảo dược tươi, giải tỏa hẳn cơn đói cho đàn cổ trùng.",
+            "effects": {
+              "linh_thach": -25,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -35,
+              "add_items": ["linh_thao"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_giao_dich_ngoai_toc",
+      "type": "chain",
+      "title": "Lời Mời Nơi Quán Rượu",
+      "weight": 6,
+      "text": "Giữa quán rượu ồn ào đầy mùi nấm và men cay, gã nhị công tử thất thế của thương đội ghé sát tai ngươi thương lượng mua bí mật vách đá. Lợi nhuận hứa hẹn đủ dùng nhiều năm, song khi bước vào khe đá tối tăm kiểm hàng, ngươi nhận ra sát khí chợt lóe trong đôi mắt tham lam của hắn. Con mồi và thợ săn chỉ cách nhau một chớp mắt.",
+      "trigger": {
+        "require_flags": ["flag_nam_giu_di_tang_hoa_tuu"],
+        "min_realm": 1,
+        "max_realm": 2,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Giết người không chần chừ ra tay trước khi hắn kịp quay lại",
+          "roll": {
+            "stat": "than_phap",
+            "dc": 12
+          },
+          "on_success": {
+            "log": "Hắn còn chưa kịp mở miệng thương lượng đã gục xuống vũng máu. Ngươi nhanh chóng thu dọn túi tiền, xóa vết tích nhưng biết chắc đại năng thương đội sẽ quay lại tra hỏi.",
+            "effects": {
+              "linh_thach": 120,
+              "rep_ma": 12,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 10,
+              "add_flags": ["flag_xoa_dau_vet_am_sat"]
+            },
+            "queue_event": {
+              "id": "pham_co_tu_ch0001_0100_tham_van_truc_quan",
+              "delay_turns": 2
+            }
+          },
+          "on_crit": {
+            "log": "Đòn đánh im lặng dứt khoát tới mức chẳng giọt máu nào vấy lên áo. Ngươi lột sạch túi nguyên thạch và tận dụng cơn mưa lớn sắp tới rửa sạch mùi tanh.",
+            "effects": {
+              "linh_thach": 160,
+              "khi_van": 1,
+              "add_flags": ["flag_xoa_dau_vet_am_sat"]
+            }
+          },
+          "on_fail": {
+            "log": "Hắn kịp tung cổ phòng thân chắn lệch đòn. Ngươi đành đánh rơi ít đồ mồi nhử rồi lùi nhanh vào bóng tối.",
+            "effects": {
+              "hp": -26,
+              "linh_thach": -20,
+              "gauge_key": "sat_y",
+              "gauge_delta": 10
+            }
+          },
+          "on_fumble": {
+            "log": "Giao chiến trong hẻm hẹp khiến cả hai trúng đá lở. Ngươi thoát chết nhưng chân tay đầy thương tích.",
+            "effects": {
+              "hp": -40,
+              "spirit": -20,
+              "gauge_key": "sat_y",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Giao ra tin giả để lừa lấy tiền đặt cọc rồi lập tức biến mất",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 12
+          },
+          "on_success": {
+            "log": "Tấm bản ghi nửa thật nửa giả đánh lừa được gã công tử nóng vội. Ngươi ôm khoản cọc béo bở tách khỏi chỗ nguy hiểm.",
+            "effects": {
+              "linh_thach": 85,
+              "rep_giang_ho": 8
+            }
+          },
+          "on_crit": {
+            "log": "Ngươi còn khéo léo dẫn mũi tên nghi kỵ về phía anh trai hắn khiến cả thương đội tự nghi ngờ nhau.",
+            "effects": {
+              "linh_thach": 115,
+              "ngo_tinh": 1
+            }
+          },
+          "on_fail": {
+            "log": "Gã tinh ranh phát hiện nét mực còn mới liền nổi giận rút lại thỏa thuận.",
+            "effects": {
+              "spirit": -15,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 10
+            }
+          },
+          "on_fumble": {
+            "log": "Hắn tung hộ vệ vây bắt ngay cửa quán khiến ngươi phải chạy trối chết trong mưa gió.",
+            "effects": {
+              "hp": -25,
+              "spirit": -20
+            }
+          }
+        },
+        {
+          "label": "Ngừng giao dịch từ sớm quay đầu lặn mất trong màn mưa",
+          "on_success": {
+            "log": "Mùi mưa đêm làm loãng hết dấu chân. Ngươi chọn sự an toàn tuyệt đối thay vì để lòng tham dẫn bước vào cái bẫy.",
+            "effects": {
+              "gauge_key": "tam_ma",
+              "gauge_delta": -5,
+              "add_items": ["bo_y"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_tham_van_truc_quan",
+      "type": "chain",
+      "title": "Thẩm Vấn Dưới Mắt Trúc Quân",
+      "weight": 8,
+      "text": "Đèn nến trong nghị sự đường sáng rực mà lạnh buốt. Đại năng tứ chuyển của thương đội dẫn tùy tùng quay lại hỏi tội vụ mất tích bí ẩn. Trước mặt tộc trưởng cùng hàng dài gia lão, hắn mở hộp ngọc lấy ra con cổ bọ trúc xanh biếc chuyên phát hiện lời nói dối. Chỉ một chữ sai nhịp, ngươi sẽ thành con dê tế thần.",
+      "trigger": {
+        "require_flags": ["flag_xoa_dau_vet_am_sat"],
+        "min_realm": 1,
+        "max_realm": 2,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Nói nửa thật nửa giả dẫn dắt cao tầng nghĩ tới nội đấu thương đội",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 13
+          },
+          "on_success": {
+            "log": "Mỗi câu trả lời đều đúng sự thật về phần nổi nhưng che trọn điểm cốt lõi. Bốn chữ nội đấu lập tức đánh lạc hướng toàn bộ trưởng lão.",
+            "effects": {
+              "tu_vi": 45,
+              "linh_thach": 40,
+              "rep_giang_ho": 12
+            }
+          },
+          "on_crit": {
+            "log": "Không chỉ rửa sạch hiềm nghi, ngươi còn khiến đại năng thương đội dồn sạch oán hận sang kẻ đối địch trong nhà hắn.",
+            "effects": {
+              "tu_vi": 65,
+              "linh_thach": 60,
+              "ngo_tinh": 1,
+              "reroll_token": 1
+            }
+          },
+          "on_fail": {
+            "log": "Một thoáng chần chừ khiến không khí căng như dây đàn. May nhờ tộc trưởng sợ mất mặt nên đành cho qua nhưng ngươi phải nộp phạt trấn an.",
+            "effects": {
+              "linh_thach": -55,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 10
+            }
+          },
+          "on_fumble": {
+            "log": "Cổ trùng dò xét rung lên báo động làm gia tộc giam lỏng ngươi suốt nhiều ngày để tra khảo.",
+            "effects": {
+              "hp": -25,
+              "spirit": -30,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Thả một tia uy áp cổ trùng sâu thẳm đè bẹp cổ dò nói dối",
+          "require_paths": ["co_tu"],
+          "roll": {
+            "stat": "can_co",
+            "dc": 12
+          },
+          "on_success": {
+            "log": "Vừa chui vào Không Khiếu, con bọ trúc đã run lẩy bẩy co rúm trước khí tức cổ xưa. Đến khi lấy ra vẫn xanh ngắt, minh oan tuyệt đối cho ngươi.",
+            "effects": {
+              "tu_vi": 55,
+              "rep_chinh": 10,
+              "gauge_key": "tam_ma",
+              "gauge_delta": -5
+            }
+          },
+          "on_crit": {
+            "log": "Áp chế kín kẽ đến mức chẳng ai phát hiện sơ hở. Hào quang trong sạch còn giúp ngươi được cao tầng ngầm ưu ái.",
+            "effects": {
+              "tu_vi": 70,
+              "linh_thach": 65,
+              "khi_van": 1
+            }
+          },
+          "on_fail": {
+            "log": "Sức áp chế hơi lỏng khiến con bọ trúc thoáng đổi màu nhạt. Ngươi đành gồng mình cãi lý mới thoát tội.",
+            "effects": {
+              "hp": -18,
+              "spirit": -20,
+              "linh_thach": -30
+            }
+          },
+          "on_fumble": {
+            "log": "Khí tức xáo trộn suýt lộ bí mật Không Khiếu khiến thần thức ngươi bị chấn thương nặng.",
+            "effects": {
+              "hp": -32,
+              "spirit": -30,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Nhận một lỗi vặt nhỏ nộp nguyên thạch làm yên chuyện lớn",
+          "on_success": {
+            "log": "Chịu mất tiền oan và một trận khiển trách trước mặt tộc nhân, ngươi giữ kín được bí mật lớn nhất sau lưng.",
+            "effects": {
+              "linh_thach": -65,
+              "rep_chinh": -12
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_dia_tang_hoa",
+      "type": "hidden",
+      "title": "Đóa Hoa Ngầm Dưới Đá",
+      "weight": 2,
+      "text": "Lần theo đường hầm đất đỏ sau vách đá, ngươi thả con thỏ buộc chuông kéo dây leo dò đường. Cuối hầm sừng sững một tảng đá tròn nhẵn như bụng cóc chắn ngang lối đi. Bên mảng đất ẩm ướt trước mặt, mùi thơm thanh nhã kỳ lạ chợt lan tỏa — nơi đây từng được chôn giấu một đóa hoa ươm cổ trùng ngủ say.",
+      "trigger": {
+        "require_flags": ["flag_nam_giu_di_tang_hoa_tuu"],
+        "min_realm": 1,
+        "max_realm": 2,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Bóc nhẹ từng lớp cánh hoa mỏng như giấy thu lấy cổ trùng ngủ say",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 12
+          },
+          "on_success": {
+            "log": "Giữa dịch hoa hoàng kim là một con bọ rùa trắng ngà quý hiếm có khả năng tăng cường lực lượng vĩnh viễn. Truyền thừa này quả nhiên không phải cạm bẫy.",
+            "effects": {
+              "tu_vi": 65,
+              "nhuc_than": 1,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 15,
+              "add_flags": ["flag_co_trung_tang_luc"]
+            }
+          },
+          "on_crit": {
+            "log": "Lột cánh hoa tinh tế không làm rơi một giọt dịch vàng, ngươi thu trọn cổ trùng lẫn chút tinh hoa bồi dưỡng thân thể.",
+            "effects": {
+              "tu_vi": 85,
+              "ngo_tinh": 1,
+              "reroll_token": 1,
+              "add_flags": ["flag_co_trung_tang_luc"]
+            }
+          },
+          "on_fail": {
+            "log": "Lỡ tay rách cánh tim hoa khiến dịch vàng tràn mất nửa, cổ trùng thoát ra yếu ớt phải tốn công dỗ dành.",
+            "effects": {
+              "spirit": -15,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 18
+            }
+          },
+          "on_fumble": {
+            "log": "Bùn đất sạt xuống làm dập nát đóa hoa và kéo theo tảng đá trượt nhẹ ép trúng chân ngươi.",
+            "effects": {
+              "hp": -30,
+              "spirit": -15,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 20
+            }
+          }
+        },
+        {
+          "label": "Dồn sức rèn thân đẩy lăn tảng đá tròn lên hết đường hầm",
+          "roll": {
+            "stat": "nhuc_than",
+            "dc": 13
+          },
+          "on_success": {
+            "log": "Qua năm mươi bước gân cốt căng cứng, tảng đá lăn lên bậc phẳng. Sau cánh cửa đá là mật thất thứ hai cùng rừng đá đỏ rực dưới lòng núi.",
+            "effects": {
+              "tu_vi": 80,
+              "linh_thach": 90,
+              "add_flags": ["flag_co_trung_tang_luc"]
+            }
+          },
+          "on_crit": {
+            "log": "Khí lực cuộn trào vượt ngưỡng, ngươi mở thẳng cửa đá còn thu về một bó ngọc nhãn cầu quý từ khỉ đá gác động.",
+            "effects": {
+              "tu_vi": 100,
+              "linh_thach": 130,
+              "khi_van": 1,
+              "add_flags": ["flag_co_trung_tang_luc"]
+            }
+          },
+          "on_fail": {
+            "log": "Đẩy đến bước bốn mươi lăm thì kiệt sức, ngươi phải gồng vai chèn đá lăn ngược lại mới giữ được mạng.",
+            "effects": {
+              "hp": -28,
+              "spirit": -12
+            }
+          },
+          "on_fumble": {
+            "log": "Trượt chân dưới bụi đá đỏ, hòn đá tròn lăn ngược suýt nghiền nát cả thân hình ngươi.",
+            "effects": {
+              "hp": -42,
+              "spirit": -20
+            }
+          }
+        },
+        {
+          "label": "Chỉ múc phần dịch hoa màu vàng rồi lấp đất rút lui an toàn",
+          "on_success": {
+            "log": "Không dám đụng quá sâu vào mật động chưa rõ, ngươi thu chút dịch hoa bổ dưỡng đủ xoa dịu cổ trùng trong bụng.",
+            "effects": {
+              "tu_vi": 30,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -25,
+              "add_items": ["hoang_long_dan"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_tam_ban_do_tho_san",
+      "type": "one_off",
+      "title": "Bản Đồ Da Thú Trong Than",
+      "weight": 7,
+      "text": "Để nuôi cổ trùng ăn thịt lợn rừng mà không gây nghi ngờ nơi chợ trại, ngươi buộc phải có bản đồ đàn thú của lão thợ săn cáo già. Nhưng khi đập vỡ khúc than cứng giấu trong lò sưởi lấy được bản đồ da thú, những dấu vòng tròn đỏ bí ẩn ở mép da lại phảng phất mùi sát khí của một thích khách ma đạo rình rập.",
+      "trigger": {
+        "min_realm": 1,
+        "max_realm": 2,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Lần giải kỹ từng nét mực đỏ tránh xa điểm ẩn náu của sát thủ",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 12
+          },
+          "on_success": {
+            "log": "Ngươi nhận ra dấu chéo chỉ hang lợn rừng vương và vòng tròn chỉ nơi ẩn thân của kẻ báo thù. Có bản đồ thật trong tay, nguồn thức ăn cổ trùng tạm đủ đầy.",
+            "effects": {
+              "linh_thach": 55,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -35,
+              "add_flags": ["flag_nam_ban_do_san"]
+            }
+          },
+          "on_crit": {
+            "log": "Nhớ nằm lòng từng bụi cây, hố bẫy và hang thú, ngươi còn săn gọn hai con lợn béo lẫn bán lại ít răng nanh.",
+            "effects": {
+              "linh_thach": 95,
+              "ngo_tinh": 1,
+              "add_flags": ["flag_nam_ban_do_san"]
+            }
+          },
+          "on_fail": {
+            "log": "Đi lạc sát ổ bẫy do thợ săn gài sẵn, ngươi mất sức né tránh mà chẳng săn được con mồi nào đáng kể.",
+            "effects": {
+              "hp": -20,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 10
+            }
+          },
+          "on_fumble": {
+            "log": "Giẫm thẳng vào hố chông tre ngụy trang dưới lá mục, máu tươi chảy ròng ròng khiến mùi tanh lan xa.",
+            "effects": {
+              "hp": -35,
+              "spirit": -15,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Đánh ngược lẽ thường vòng sát vùng thú vương cắt đuôi kẻ phục kích",
+          "roll": {
+            "stat": "than_phap",
+            "dc": 13
+          },
+          "on_success": {
+            "log": "Kẻ báo thù không ngờ ngươi dám lượn qua lãnh địa lợn rừng vương nên vồ hụt. Ngươi bình yên mang về túi chiến lợi phẩm đầy đặn.",
+            "effects": {
+              "tu_vi": 65,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -25,
+              "add_items": ["yeu_dan"]
+            }
+          },
+          "on_crit": {
+            "log": "Không chỉ thoát bẫy sát thủ mà còn vô tình nhặt được mảnh xương và răng nanh của thú hoang vừa chết.",
+            "effects": {
+              "tu_vi": 85,
+              "linh_thach": 80,
+              "khi_van": 1
+            }
+          },
+          "on_fail": {
+            "log": "Tiếng gầm của thú vương suýt hất tung ngươi xuống khe núi, chỉ kịp phóng bỏ túi thịt để thoát thân.",
+            "effects": {
+              "hp": -28,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 15
+            }
+          },
+          "on_fumble": {
+            "log": "Bị cặp nanh lợn rừng vương sượt qua sườn, ngươi phải lăn lộn dưới bùn lầy thoát chết trong gang tấc.",
+            "effects": {
+              "hp": -42,
+              "spirit": -20
+            }
+          }
+        },
+        {
+          "label": "Bỏ qua bản đồ da thú quay về chợ mua tạm thịt rừng đắt đỏ",
+          "on_success": {
+            "log": "Tốn kém thêm chút nguyên thạch nhưng tránh sạch nhân họa nơi rừng sâu. Ngươi lặng lẽ cho cổ trùng ăn đủ bữa.",
+            "effects": {
+              "linh_thach": -35,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -30
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_bung_lon_rung_vuong",
+      "type": "one_off",
+      "title": "Ẩn Thân Trong Bụng Thú Vương",
+      "weight": 8,
+      "text": "Đêm thú triều giá rét, tiểu đội vừa hạ gục lợn rừng vương thì hàng chục cặp mắt xanh lét của đàn điện lang bất ngờ sáng rực quanh bụi tối. Chân nguyên cả nhóm đều sắp cạn, bỏ chạy chỉ có đường làm mồi cho hàm răng lôi điện. Xác thú khổng lồ đang mở toang vết rạch giữa ngực, trở thành cái kén máu duy nhất trước khi sói ập tới.",
+      "trigger": {
+        "min_realm": 2,
+        "max_realm": 2,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Hạ thủ lạnh lùng kéo đồng đội ngất xỉu chắn trước cửa bụng thú",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 12
+          },
+          "on_success": {
+            "log": "Răng sói cắn xé lớp thịt dày suốt hồi lâu trước khi viện binh ập đến. Ngươi đẫm máu bò ra giữa tiếng chửi rủa, nhưng tính mạng vẫn nằm gọn trong tay mình.",
+            "effects": {
+              "tu_vi": 55,
+              "rep_ma": 15,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 10,
+              "add_items": ["yeu_dan"]
+            }
+          },
+          "on_crit": {
+            "log": "Trong lúc đàn sói gặm thịt bên ngoài, ngươi còn bình tĩnh nghiền nguyên thạch hồi phục trọn chân nguyên chờ lúc phản kích.",
+            "effects": {
+              "tu_vi": 85,
+              "linh_thach": 70,
+              "reroll_token": 1
+            }
+          },
+          "on_fail": {
+            "log": "Dòng điện yếu vẫn truyền xuyên qua lớp da thú làm cả người ngươi tê cứng, mất sức hồi phục.",
+            "effects": {
+              "hp": -32,
+              "spirit": -18,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 10
+            }
+          },
+          "on_fumble": {
+            "log": "Mùi máu tươi làm một con đầu đàn phát điên chồm thẳng vào hốc bụng khiến ngươi thương tích đầy mình.",
+            "effects": {
+              "hp": -45,
+              "spirit": -25,
+              "gauge_key": "tam_ma",
+              "gauge_delta": 15
+            }
+          }
+        },
+        {
+          "label": "Dồn hết chân nguyên còn lại mở đường máu rút về phía viện binh",
+          "roll": {
+            "stat": "nhuc_than",
+            "dc": 13
+          },
+          "on_success": {
+            "log": "Ngươi chém văng hai con sói già yếu, chạy thẳng vào vòng bảo vệ của gia lão. Chiến công dũng cảm giúp ngươi giữ vững thanh danh.",
+            "effects": {
+              "tu_vi": 70,
+              "linh_thach": 80,
+              "rep_chinh": 14
+            }
+          },
+          "on_crit": {
+            "log": "Thế công sắc bén bảo toàn cả đội lẫn thu hồi được cặp nanh lợn rừng vương giá trị.",
+            "effects": {
+              "tu_vi": 95,
+              "linh_thach": 120,
+              "khi_van": 1
+            }
+          },
+          "on_fail": {
+            "log": "Tốc độ tụt lại giữa rừng tuyết, một cú táp lôi điện xé rách vai áo trước khi viện binh kịp đuổi sói.",
+            "effects": {
+              "hp": -38,
+              "spirit": -15
+            }
+          },
+          "on_fumble": {
+            "log": "Bị năm con điện lang bao vây quật ngã, ngươi ngậm ngùi mất sạch sức lực mới được cứu về.",
+            "effects": {
+              "hp": -45,
+              "spirit": -30
+            }
+          }
+        },
+        {
+          "label": "Ẩn hơi thở nép sát vách đá tối chờ đàn sói mải ăn xác thú",
+          "roll": {
+            "stat": "than_phap",
+            "dc": 12
+          },
+          "on_success": {
+            "log": "Cơn đói của đàn thú giúp ngươi thoát khỏi tầm mắt chúng. Khi trời hửng sáng, ngươi lặng lẽ quay về mang theo ít kinh nghiệm thực chiến.",
+            "effects": {
+              "tu_vi": 45,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 12
+            }
+          },
+          "on_crit": {
+            "log": "Bóng tối che kín hoàn hảo, ngươi còn nhặt được túi nguyên thạch rơi lại của kẻ đã chết.",
+            "effects": {
+              "tu_vi": 60,
+              "linh_thach": 90
+            }
+          },
+          "on_fail": {
+            "log": "Gió đổi chiều mang mùi người đến khiến một con sói quay đầu săn đuổi, để lại vết cào sâu trên bắp chân.",
+            "effects": {
+              "hp": -30,
+              "spirit": -10
+            }
+          },
+          "on_fumble": {
+            "log": "Đá rơi động rừng khiến cả bầy sói quay lại bao vây, ngươi phải bán mạng chạy thục mạng.",
+            "effects": {
+              "hp": -44,
+              "spirit": -25
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pham_co_tu_ch0001_0100_hop_luyen_bach_ngoc",
+      "type": "milestone",
+      "title": "Đêm Hợp Luyện Sinh Tử",
+      "weight": 10,
+      "text": "Trên bàn gỗ chỉ còn ba túi nguyên thạch vơi gần cạn cùng chiếc nanh trắng muốt của lợn rừng vương. Hai con cổ trùng nhất chuyển bay lượn trong quầng sáng trắng chói mắt, hút từng viên đá hóa thành bụi phấn. Kinh tế ngươi đã sát bờ vực sụp đổ: hợp luyện thành công thì có phòng ngự vững như ngọc để đổi đời, thất bại sẽ quay về hai bàn tay trắng.",
+      "trigger": {
+        "require_flags": ["flag_co_trung_tang_luc"],
+        "min_realm": 2,
+        "once": true
+      },
+      "choices": [
+        {
+          "label": "Nhất tâm đa dụng ném đúng nhịp nanh thú vào giữa quầng sáng",
+          "roll": {
+            "stat": "ngo_tinh",
+            "dc": 13
+          },
+          "on_success": {
+            "log": "Quầng sáng dịu xuống rồi co thành viên ngọc trắng mịn màng — cổ trùng phòng ngự nhị chuyển đã ra đời. Ngươi trút hơi thở nhẹ nhõm sau canh bạc sinh tử.",
+            "effects": {
+              "tu_vi": 110,
+              "nhuc_than": 2,
+              "gauge_key": "co_hunger",
+              "gauge_delta": -20,
+              "add_flags": ["flag_thanh_tuu_bach_ngoc"],
+              "add_items": ["kim_ti_giap"]
+            }
+          },
+          "on_crit": {
+            "log": "Cải tiến bí phương đạt độ hoàn mỹ tuyệt đối, tia bạch quang vừa thành còn tôi luyện thêm gân cốt và thần thức của ngươi.",
+            "effects": {
+              "tu_vi": 120,
+              "linh_thach": 90,
+              "ngo_tinh": 1,
+              "reroll_token": 1,
+              "add_flags": ["flag_thanh_tuu_bach_ngoc"]
+            }
+          },
+          "on_fail": {
+            "log": "Quầng sáng vụt tắt đẩy văng hai con cổ ra hai hướng. May mắn chúng chỉ bị rạn nhẹ, nhưng nguyên thạch dồn vào đã hóa thành tro bụi.",
+            "effects": {
+              "hp": -25,
+              "linh_thach": -60,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 15
+            }
+          },
+          "on_fumble": {
+            "log": "Va chạm ý chí bùng nổ giữa phòng, luồng sáng chém rách bàn tay và làm cơn đói cổ trùng bốc lên dữ dội.",
+            "effects": {
+              "hp": -42,
+              "spirit": -28,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 25
+            }
+          }
+        },
+        {
+          "label": "Dốc sạch nguyên thạch dự phòng ổn định tuyệt đối vòng sáng hợp luyện",
+          "on_success": {
+            "log": "Cổ trùng thăng hoa an toàn nhưng túi tiền trống rỗng chẳng còn quá vài khối đá. Từ giờ ngươi càng phải tính toán chi li từng bữa ăn cho cổ.",
+            "effects": {
+              "linh_thach": -80,
+              "time_cost": 1,
+              "add_flags": ["flag_thanh_tuu_bach_ngoc"],
+              "add_items": ["noi_giap_ngan"]
+            }
+          }
+        },
+        {
+          "label": "Giữ nguyên cổ trùng cũ tạm hoãn hợp luyện chờ đủ tài nguyên",
+          "on_success": {
+            "log": "Không liều mạng khi vốn liếng quá mỏng, ngươi thu hồi nanh thú giữ lại để bán hoặc dùng khi thời cơ chín muồi hơn.",
+            "effects": {
+              "linh_thach": 55,
+              "gauge_key": "co_hunger",
+              "gauge_delta": 10
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "proposed_items": [
+    {
+      "id": "tuu_trung",
+      "name": "Tửu Trùng",
+      "kind": "accessory",
+      "reason": "Cổ trùng nhất chuyển quý hiếm tinh luyện chân nguyên lên một tiểu cảnh giới, ăn rượu Thanh Trúc."
+    },
+    {
+      "id": "nguyet_quang_co",
+      "name": "Nguyệt Quang Cổ",
+      "kind": "weapon",
+      "reason": "Cổ trùng công kích tầm trung đặc trưng của Cổ Nguyệt sơn trại, ăn cánh hoa Nguyệt Lan."
+    },
+    {
+      "id": "bach_thi_co",
+      "name": "Bạch Thỉ Cổ",
+      "kind": "material",
+      "reason": "Cổ trùng nhất chuyển tăng cường sức mạnh vĩnh viễn tới một trư lực, ăn thịt lợn rừng."
+    },
+    {
+      "id": "ngoc_bi_co",
+      "name": "Ngọc Bì Cổ",
+      "kind": "armor",
+      "reason": "Cổ trùng phòng ngự nhất chuyển tạo lớp da ngọc bảo vệ cơ thể, ăn ngọc thạch."
+    },
+    {
+      "id": "bach_ngoc_co",
+      "name": "Bạch Ngọc Cổ",
+      "kind": "armor",
+      "reason": "Cổ trùng phòng ngự nhị chuyển hợp luyện từ Bạch Thỉ Cổ, Ngọc Bì Cổ và nanh Lợn Rừng Vương."
+    },
+    {
+      "id": "lai_tho_cap_mo",
+      "name": "Lại Thổ Cáp Mô",
+      "kind": "material",
+      "reason": "Cổ trùng nhị chuyển hiếm mở từ hóa thạch tử kim tại lều cược đá, giá trị cao."
+    },
+    {
+      "id": "ruou_thanh_truc",
+      "name": "Rượu Thanh Trúc",
+      "kind": "material",
+      "reason": "Thức ăn hảo hạng cho Tửu Trùng và vật dẫn nhử cổ trùng hoang dã trong rừng trúc."
+    },
+    {
+      "id": "nanh_lon_rung_vuong",
+      "name": "Nanh Lợn Rừng Vương",
+      "kind": "material",
+      "reason": "Nguyên liệu cải tiến bí phương giúp nâng cao tỷ lệ hợp luyện Bạch Ngọc Cổ."
+    }
+  ],
+  "proposed_flags": [
+    {
+      "id": "flag_khai_khieu_thanh_cong",
+      "meaning": "Đã vượt qua đại điển Khai Khiếu và mở thành công Không Khiếu tu hành cổ trùng."
+    },
+    {
+      "id": "flag_tim_thay_khe_da",
+      "meaning": "Đã theo dấu Tửu Trùng phát hiện khe đá ẩn sau thác nước dẫn vào động bí mật."
+    },
+    {
+      "id": "flag_nam_giu_di_tang_hoa_tuu",
+      "meaning": "Đã giữ kín bí mật vách đá Hoa Tửu Hành Giả và mở đường tìm truyền thừa dưới lòng đất."
+    },
+    {
+      "id": "flag_uy_ap_co_trung",
+      "meaning": "Đã nắm cách vận dụng tia uy áp cổ xưa trong Không Khiếu để trấn áp cổ trùng phản phệ."
+    },
+    {
+      "id": "flag_ran_de_dai_toc",
+      "meaning": "Đã dùng thủ đoạn cứng mềm khiến đại tộc trong sơn trại phải dè chừng và nhượng bộ."
+    },
+    {
+      "id": "flag_mo_da_thanh_cong",
+      "meaning": "Đã giải thạch thành công tại sòng cược đá của thương đội."
+    },
+    {
+      "id": "flag_xoa_dau_vet_am_sat",
+      "meaning": "Đã hạ sát người thương đội trong khe đá và xóa dấu vết chờ cuộc thẩm vấn."
+    },
+    {
+      "id": "flag_co_trung_tang_luc",
+      "meaning": "Đã lấy được cổ trùng tăng lực hoặc vượt cửa đá đầu tiên của truyền thừa Hoa Tửu."
+    },
+    {
+      "id": "flag_nam_ban_do_san",
+      "meaning": "Đã nắm bản đồ da thú ghi chép cạm bẫy và phân bố bầy lợn rừng quanh núi."
+    },
+    {
+      "id": "flag_thanh_tuu_bach_ngoc",
+      "meaning": "Đã hợp luyện thành công cổ trùng phòng ngự nhị chuyển (Bạch Ngọc Cổ)."
+    }
+  ]
+}

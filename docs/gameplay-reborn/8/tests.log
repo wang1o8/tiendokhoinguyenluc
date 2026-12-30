@@ -1,0 +1,89 @@
+
+> tien-do-khoi-nguyen-luc@1.0.0 test
+> vitest run
+
+
+ RUN  v3.2.7 D:/idle
+
+ Γ£ô tests/unit/orchestra-data.test.ts (3 tests) 173ms
+ Γ£ô tests/unit/combat_crafting.test.ts (10 tests) 129ms
+ Γ£ô tests/unit/cultivation.test.ts (14 tests) 175ms
+ Γ£ô tests/unit/challenger_probes.test.ts (18 tests) 702ms
+   Γ£ô Probe 6: Long-Run Simulation & Bounded Buffer Stress > runs 2,000 continuous combat + cultivation ticks with bounded EventBus (<=250) and finite numbers  483ms
+ Γ£ô tests/unit/formulas.test.ts (50 tests) 890ms
+   Γ£ô Cultivation Exp Speed & Yunqi Crit Distribution > rolls Yunqi multipliers {1, 2, 5, 10} matching weighted distribution (60/30/8/2%, EV ~1.8)  799ms
+ Γ£ô tests/unit/kin.test.ts (5 tests) 89ms
+ Γ£ô tests/unit/world.test.ts (4 tests) 151ms
+ Γ£ô tests/unit/expedition.test.ts (3 tests) 282ms
+ Γ£ô tests/unit/duel.test.ts (3 tests) 208ms
+ Γ£ô tests/unit/heaven.test.ts (9 tests) 399ms
+ Γ£ô tests/unit/dao.test.ts (10 tests) 319ms
+ Γ£ô tests/unit/river.test.ts (3 tests) 946ms
+   Γ£ô ensures a path with loot and rejects replays and teleportation  463ms
+   Γ£ô both seals are distinct, require planning and cannot be farmed  475ms
+ Γ£ô tests/unit/khoi-progress.test.ts (3 tests) 247ms
+ Γ£ô tests/unit/khoi.test.ts (10 tests) 1358ms
+ Γ£ô tests/unit/dossier.test.ts (6 tests) 1478ms
+   Γ£ô all seven trades finish as mortals and descendants dispose of each asset once  628ms
+   Γ£ô muoi_ba_tieng_mo ┬╖ replay every saved subending and withhold its evidence  327ms
+stdout | tests/unit/martial.test.ts > ─æß╗í muß╗Ön phß║ún k├¡ch mß╗Öt lß║ºn, giß║ú thß║┐ bß║»t n├⌐ sß╗¢m, tß║úi lß║íi kh├┤ng ─æß╗òi kß║┐t quß║ú
+Khß║»c chß║┐ L╞░ß╗út 1 ┬╖ Thß╗º muß╗Ön / Qu├⌐t ngang ┬╖ ─Éß╗í ─æ├║ng nhß╗ïp, trß║ú kiß║┐m! Ta ΓêÆ0 ┬╖ ─Éß╗ïch ΓêÆ32
+
+stdout | tests/unit/confluence.test.ts > manifest, all EX files, location gates, chain targets and item effects
+packs 103 events 2798 EX 473
+
+stdout | tests/unit/martial.test.ts > AI theo seed, 120 trß║¡n mß╗ùi loß║íi, t├¡nh cß║ú hai phe
+S╞ín tß║╖c { win: 73, escape: 14, mean: 7.53, idle: 0, stuck: 0, hit: 515 }
+Kiß║┐m tu { win: 96, escape: 0, mean: 7.74, idle: 0, stuck: 0, hit: 483 }
+Thß╗â tu { win: 78, escape: 0, mean: 7.18, idle: 0, stuck: 0, hit: 442 }
+─Éß╗Öc tu { win: 79, escape: 0, mean: 10.28, idle: 0, stuck: 0, hit: 767 }
+Ma tu { win: 67, escape: 0, mean: 6.16, idle: 0, stuck: 0, hit: 517 }
+Y├¬u th├║ { win: 91, escape: 0, mean: 9.85, idle: 0, stuck: 0, hit: 528 }
+Thi├¬n ki├¬u { win: 77, escape: 0, mean: 7.63, idle: 0, stuck: 0, hit: 527 }
+T├óm ma { win: 86, escape: 0, mean: 7.86, idle: 0, stuck: 0, hit: 462 }
+
+ Γ£ô tests/unit/martial.test.ts (4 tests) 774ms
+   Γ£ô AI theo seed, 120 trß║¡n mß╗ùi loß║íi, t├¡nh cß║ú hai phe  686ms
+stdout | tests/unit/confluence.test.ts > all four bell perspectives and all three war perspectives through the normal calendar
+muoi_ba_tieng_mo kiem_tu 57 end_vs_noncombat_balance undefined
+muoi_ba_tieng_mo ngu_thu_tu 57 end_yt_wild_migration undefined
+muoi_ba_tieng_mo merchant 57 end_tn_crew_coop undefined
+muoi_ba_tieng_mo undefined 57 end_kd_debt_cleared undefined
+viet_quoc_phong_hoa phap_tu 55 vqph_end_01_kim_dan_hai_ngoai undefined
+viet_quoc_phong_hoa quy_tu 56 vqph_end_01_kim_dan_hai_ngoai undefined
+viet_quoc_phong_hoa undefined 55 vqph_end_01_kim_dan_hai_ngoai undefined
+
+ Γ£ô tests/unit/confluence.test.ts (11 tests) 1780ms
+   Γ£ô all four bell perspectives and all three war perspectives through the normal calendar  624ms
+ Γ£ô tests/unit/save_offline.test.ts (3 tests) 53ms
+ Γ£ô tests/unit/workshop.test.ts (10 tests) 66ms
+ Γ£ô tests/unit/presentation.test.ts (4 tests) 56ms
+ Γ£ô tests/unit/story.test.ts (6 tests) 33ms
+stdout | tests/unit/pathSaga.test.ts > every authored path transition resolves to a real target or an explicit branch closure
+{ links: 1461, closed: 59, fast: 18, targets: 445 }
+
+ Γ£ô tests/unit/tutien.test.ts (4 tests) 40ms
+ Γ£ô tests/unit/content-settings.test.ts (2 tests) 16ms
+ Γ£ô tests/unit/first-journey.test.ts (3 tests) 20ms
+stdout | tests/unit/orchestra.test.ts > ben_song_khong_ten ┬╖ eight filters, all scenes and endings
+ben_song_khong_ten 48 6 10 []
+
+ Γ£ô tests/unit/pathSaga.test.ts (12 tests) 7587ms
+   Γ£ô 8 paths, alternate lives, seasonal dispatch without repeat or early encounter  4421ms
+   Γ£ô old age settles each path and no active story survives death  2508ms
+stdout | tests/unit/orchestra.test.ts > muoi_ba_tieng_mo ┬╖ eight filters, all scenes and endings
+muoi_ba_tieng_mo 55 15 16 []
+
+stdout | tests/unit/orchestra.test.ts > viet_quoc_phong_hoa ┬╖ eight filters, all scenes and endings
+viet_quoc_phong_hoa 43 9 12 []
+
+ Γ£ô tests/unit/orchestra.test.ts (4 tests) 17664ms
+   Γ£ô ben_song_khong_ten ┬╖ eight filters, all scenes and endings  12043ms
+   Γ£ô muoi_ba_tieng_mo ┬╖ eight filters, all scenes and endings  3608ms
+   Γ£ô viet_quoc_phong_hoa ┬╖ eight filters, all scenes and endings  1992ms
+
+ Test Files  26 passed (26)
+      Tests  214 passed (214)
+   Start at  14:08:03
+   Duration  33.36s (transform 17.71s, setup 0ms, collect 77.03s, tests 35.63s, environment 250.31s, prepare 33.94s)
+

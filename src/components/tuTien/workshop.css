@@ -1,0 +1,21 @@
+.craft-hall,.combat-art{background:linear-gradient(115deg,#123634,#172425);color:#f0dfbc;border:1px solid #bb9254;border-radius:9px;line-height:1.5}
+.craft-hall{padding:16px;margin:0 0 18px}
+.craft-hall header,.craft-rank{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.craft-hall header{font-size:1.23rem;color:#f8d89c}
+.craft-hall button,.combat-art{font:inherit;cursor:pointer;width:100%;padding:10px 6px}
+.craft-hall button{background:#153f39;border:1px solid #ac935d;color:#fae4ac;border-radius:5px;min-height:44px}
+.craft-hall button[aria-pressed=true],.craft-hall button:enabled:hover{background:#edd09a;color:#27261c}
+.craft-hall button:disabled{opacity:.58;cursor:default}
+.craft-tabs{display:flex;gap:4px;margin:14px 0}
+.craft-rank div{display:flex;gap:4px}
+.craft-rank i{background:#576461;height:6px;width:16px;transform:skew(-23deg)}
+.craft-rank i[data-lit=true]{background:#f4ce7d}
+.craft-target{border-left:2px solid #d3a95d;padding:6px 12px;background:#0002}
+.craft-hall p,.craft-hall small{display:block;color:#e4e4d3;font-size:.95rem;margin:12px 0}
+.craft-hall details{margin-top:15px;border-top:1px solid #ffe6b738;padding-top:12px}
+.craft-hall summary{cursor:pointer;color:#f8d89c}
+.combat-art{display:flex;align-items:center;gap:8px;text-align:left;grid-column:1/-1}
+.combat-art svg{width:52px;flex:none}
+.combat-art small{display:block;color:#d6e3d5;margin-top:4px}
+.combat-art:disabled{background:#3f4642;cursor:default}
+.combat-art:enabled:hover{outline:2px solid #a66930}

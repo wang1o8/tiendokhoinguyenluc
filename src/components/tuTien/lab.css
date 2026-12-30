@@ -1,0 +1,12 @@
+.f3key,.lab3,.lab3 button,.lab3 select,.lab3 input{font:15px/1.45 system-ui,sans-serif;color:#f6e7c4;background:#10282b;border:1px solid #bc9c61;border-radius:12px;padding:8px 12px}
+.f3key{position:fixed;z-index:2147483646;right:6px;bottom:calc(78px + env(safe-area-inset-bottom));font-size:12px;padding:7px;cursor:pointer}
+.lab3{margin:auto;width:min(690px,95vw);max-height:90dvh;box-sizing:border-box;overscroll-behavior:contain;padding:0 16px 20px;text-align:left}
+.lab3::backdrop{background:#031718cc}
+.lab3 header{position:sticky;top:0;background:#10282b;padding:12px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ac946752;font-size:19px}
+.lab3 label{display:inline-block;margin:4px 12px 4px 0}
+.lab3 h3{font:600 17px system-ui;color:#ffd58c;margin:15px 0 7px}
+.lab3 p{font-size:14px;color:#c4dcd5}
+.lab3 section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(143px,100%),1fr));gap:7px;margin-top:9px}
+.lab3 a{background:#204044;color:#fff4dd;border:1px solid #43716b;border-radius:8px;text-decoration:none;padding:10px;overflow-wrap:anywhere;display:flex;align-items:center}
+.lab3 a:is(:hover,:focus-visible){background:#32615d;border-color:#ffce79}
+.lab3 input[type=search]{width:100%}

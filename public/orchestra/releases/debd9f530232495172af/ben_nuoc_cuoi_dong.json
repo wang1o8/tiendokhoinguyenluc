@@ -1,0 +1,212 @@
+{
+  "format": "orchestra_route_v3",
+  "status": "complete",
+  "arc_id": "ben_nuoc_cuoi_dong",
+  "version": "v1.0",
+  "title": "Bến nước cuối đông",
+  "origin_hooks": [
+    {
+      "origin_id": "boat",
+      "name": "Người chèo đò",
+      "childhood_node": "bank"
+    }
+  ],
+  "talent_hooks": [
+    {
+      "talent_id": "ear",
+      "name": "Thính tai"
+    }
+  ],
+  "actors": [],
+  "initial_state": {
+    "abs_year": 0,
+    "season": "Đông",
+    "pc_age": 20,
+    "pc_alive": true,
+    "silver": 0
+  },
+  "nodes": [
+    {
+      "id": "bank",
+      "title": "Tiếng gõ",
+      "text": "Sương muối phủ bờ Gia Nguyên. “Khoang trống cả rồi,” chủ hàng nói. Dưới chân ngươi, tấm ván bỗng rung lên.",
+      "choices": [
+        {
+          "id": "listen",
+          "label": "Lắng nghe tiếng gõ dưới mạn thuyền",
+          "outcomes": [
+            {
+              "next": "shoal",
+              "condition": "default",
+              "state_changes": {
+                "set": {
+                  "heard": true
+                }
+              },
+              "narrative": "Ba tiếng ngắn, một tiếng dài. Có người bị kẹt trong khoang."
+            }
+          ]
+        }
+      ],
+      "year_window": [
+        0,
+        1
+      ],
+      "location": "gia_nguyen",
+      "season": "Đông",
+      "requires": [
+        {
+          "key": "location",
+          "op": "==",
+          "value": "gia_nguyen"
+        }
+      ],
+      "content_tags": [],
+      "if_missed": {
+        "summary": "Bến đã vắng.",
+        "state_changes": {}
+      }
+    },
+    {
+      "id": "shoal",
+      "title": "Mạn thuyền nghiêng",
+      "text": "“Cắt dây đi!” Chủ hàng ôm chặt chiếc hòm. Bà lái nhìn ngươi, hai tay vẫn ghì mái chèo.",
+      "choices": [
+        {
+          "id": "row",
+          "label": "Chống sào qua xoáy nước",
+          "outcomes": [
+            {
+              "next": "safe",
+              "narrative": "Mũi sào chạm đá. Bà lái kéo tay đứa trẻ lên, dúi vào tay ngươi một viên thuốc.",
+              "condition": [
+                {
+                  "key": "roll",
+                  "op": ">=",
+                  "value": 13
+                }
+              ],
+              "state_changes": {
+                "set": {
+                  "ending_ferry": "safe"
+                }
+              },
+              "world": {
+                "item": "hoang_long_dan",
+                "renown": 2
+              }
+            },
+            {
+              "next": "wet",
+              "narrative": "Người lên được bờ, hòm thuốc chìm mất. Bà lái buộc sợi dây đỏ vào cổ tay ngươi.",
+              "condition": [
+                {
+                  "key": "roll",
+                  "op": ">=",
+                  "value": 7
+                }
+              ],
+              "state_changes": {
+                "set": {
+                  "ending_ferry": "wet"
+                }
+              },
+              "world": {
+                "renown": 1
+              },
+              "partial": true
+            },
+            {
+              "next": "lost",
+              "narrative": "Sào gãy. Thuyền tuần vớt được cả hai nhưng phải bỏ khoang hàng.",
+              "condition": "default",
+              "state_changes": {
+                "set": {
+                  "ending_ferry": "lost"
+                }
+              },
+              "world": {
+                "training": 2
+              }
+            }
+          ],
+          "d20_check": {
+            "stat": "than_phap",
+            "dc": 13,
+            "note": "Giữ thăng bằng"
+          }
+        },
+        {
+          "id": "rope",
+          "label": "Bỏ chuyến hàng, thả dây neo",
+          "outcomes": [
+            {
+              "next": "wet",
+              "narrative": "Hòm hàng trôi xa. Từ dưới nước, một bàn tay túm được nút dây.",
+              "condition": "default",
+              "state_changes": {
+                "set": {
+                  "ending_ferry": "wet"
+                }
+              },
+              "world": {
+                "renown": 1,
+                "flag": "saved_boat"
+              }
+            }
+          ]
+        }
+      ],
+      "year_window": [
+        0,
+        1
+      ],
+      "location": "gia_nguyen",
+      "season": "Giao_Thoi",
+      "requires": [
+        {
+          "key": "location",
+          "op": "==",
+          "value": "gia_nguyen"
+        },
+        {
+          "key": "heard",
+          "op": "==",
+          "value": true
+        }
+      ],
+      "content_tags": [],
+      "if_missed": {
+        "summary": "Bến đã vắng.",
+        "state_changes": {}
+      }
+    }
+  ],
+  "endings": [
+    {
+      "ending_id": "safe",
+      "title": "Đèn trên bến",
+      "text": "Đứa trẻ ngủ yên bên hòm thuốc khô.",
+      "axes": {
+        "ferry": "safe"
+      }
+    },
+    {
+      "ending_id": "wet",
+      "title": "Một mạng người",
+      "text": "Bà lái hong áo bên lửa. Chỗ hòm hàng chỉ còn một vệt bùn.",
+      "axes": {
+        "ferry": "wet"
+      }
+    },
+    {
+      "ending_id": "lost",
+      "title": "Mái chèo gãy",
+      "text": "Thuyền tuần rời bờ. Suốt mùa sau, ngươi vẫn tập chống sào ở khúc sông ấy.",
+      "axes": {
+        "ferry": "lost"
+      }
+    }
+  ],
+  "subendings": []
+}

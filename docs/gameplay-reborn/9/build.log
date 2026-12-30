@@ -1,0 +1,42 @@
+
+> tien-do-khoi-nguyen-luc@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 171 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                    0.61 kB │ gzip:   0.39 kB
+dist/assets/be-vietnam-pro-extra-400-normal-BZdcjX5G.woff2         5.73 kB
+dist/assets/be-vietnam-pro-extra-500-normal-CtuQiq0x.woff2         5.85 kB
+dist/assets/be-vietnam-pro-extra-600-normal-l00ehDUv.woff2         5.90 kB
+dist/assets/be-vietnam-pro-extra-700-normal-BoKP5WKz.woff2         5.94 kB
+dist/assets/lora-vietnamese-wght-normal-ineKy9SB.woff2             8.66 kB
+dist/assets/be-vietnam-pro-vietnamese-400-normal-DWgKsoyz.woff2   11.42 kB
+dist/assets/be-vietnam-pro-vietnamese-500-normal-OvNia1WD.woff2   12.14 kB
+dist/assets/be-vietnam-pro-vietnamese-600-normal-B3OVNhyf.woff2   12.16 kB
+dist/assets/be-vietnam-pro-latin-ext-400-normal-D9tec7IF.woff2    12.44 kB
+dist/assets/be-vietnam-pro-vietnamese-700-normal-C1BG9BsE.woff2   12.48 kB
+dist/assets/be-vietnam-pro-latin-ext-500-normal-CX8GRyty.woff2    12.91 kB
+dist/assets/be-vietnam-pro-latin-ext-600-normal-DO8iRZIy.woff2    13.01 kB
+dist/assets/be-vietnam-pro-latin-ext-700-normal--lFok7e8.woff2    13.24 kB
+dist/assets/lora-symbols-wght-normal-IreRqnbK.woff2               16.73 kB
+dist/assets/lora-latin-ext-wght-normal-C6TyLuf4.woff2             19.07 kB
+dist/assets/lora-cyrillic-wght-normal-DRKzfQ0F.woff2              20.44 kB
+dist/assets/lora-cyrillic-ext-wght-normal-CZ8wXWH3.woff2          22.72 kB
+dist/assets/be-vietnam-pro-latin-400-normal-C4cwcUh7.woff2        23.07 kB
+dist/assets/be-vietnam-pro-latin-500-normal-Dw5FC5br.woff2        24.06 kB
+dist/assets/be-vietnam-pro-latin-600-normal-DNK2RG-3.woff2        24.28 kB
+dist/assets/be-vietnam-pro-latin-700-normal-D_gegr5N.woff2        24.51 kB
+dist/assets/lora-math-wght-normal-CDrZkDfa.woff2                  28.20 kB
+dist/assets/lora-latin-wght-normal-DT495e1J.woff2                 38.45 kB
+dist/assets/index-81KfVYRa.css                                    87.73 kB │ gzip:  24.76 kB
+dist/assets/story-catalog-Dh9lD8ET.js                            186.86 kB │ gzip:  45.99 kB
+dist/assets/index-BXBScQh8.js                                    670.69 kB │ gzip: 208.60 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 17.74s

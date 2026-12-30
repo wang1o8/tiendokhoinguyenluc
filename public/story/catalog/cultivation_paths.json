@@ -1,0 +1,58 @@
+[
+  {
+    "id": "phap_tu",
+    "name": "Pháp Tu",
+    "gauge": "linh_luc_loan",
+    "gaugeName": "Linh Loạn",
+    "desc": "Luyện khí truyền thống, đan dược & pháp bảo."
+  },
+  {
+    "id": "the_tu",
+    "name": "Thể Tu",
+    "gauge": "huyet_sat",
+    "gaugeName": "Huyết Sát",
+    "desc": "Rèn nhục thân thành thánh, lấy lực phá vạn pháp."
+  },
+  {
+    "id": "kiem_tu",
+    "name": "Kiếm Tu",
+    "gauge": "kiem_tam_ton",
+    "gaugeName": "Kiếm Tâm",
+    "desc": "Nhất kiếm phá vạn pháp, mài giũa đạo tâm."
+  },
+  {
+    "id": "ma_tu",
+    "name": "Ma Tu",
+    "gauge": "sat_y",
+    "gaugeName": "Sát Ý",
+    "desc": "Cường giả vi tôn, chấp niệm tàn khốc."
+  },
+  {
+    "id": "co_tu",
+    "name": "Cổ Tu",
+    "gauge": "co_hunger",
+    "gaugeName": "Cổ Đói",
+    "desc": "Nuôi dưỡng & hợp luyện cổ trùng."
+  },
+  {
+    "id": "quy_tu",
+    "name": "Quỷ Tu",
+    "gauge": "am_khi",
+    "gaugeName": "Âm Khí",
+    "desc": "Khống thi ngự quỷ, bước trên ranh giới sinh tử."
+  },
+  {
+    "id": "dan_phu_tu",
+    "name": "Đan / Phù Tu",
+    "gauge": "dan_doc",
+    "gaugeName": "Đan Độc",
+    "desc": "Luyện đan chế phù, phú giáp thiên hạ."
+  },
+  {
+    "id": "ngu_thu_tu",
+    "name": "Ngự Thú Tu",
+    "gauge": "thu_hon_loan",
+    "gaugeName": "Thú Hồn",
+    "desc": "Khế ước Hồn Sủng, tiến hóa yêu thú."
+  }
+]

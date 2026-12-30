@@ -1,0 +1,27 @@
+
+> tien-do-khoi-nguyen-luc@1.0.0 test
+> vitest run tests/unit/confluence.test.ts
+
+
+ RUN  v3.2.7 D:/idle
+
+stdout | tests/unit/confluence.test.ts > manifest, all EX files, location gates, chain targets and item effects
+packs 103 events 2798 EX 473
+
+stdout | tests/unit/confluence.test.ts > all four bell perspectives and all three war perspectives through the normal calendar
+muoi_ba_tieng_mo kiem_tu 57 end_vs_noncombat_balance undefined
+muoi_ba_tieng_mo ngu_thu_tu 57 end_yt_wild_migration undefined
+muoi_ba_tieng_mo merchant 57 end_tn_crew_coop undefined
+muoi_ba_tieng_mo undefined 57 end_kd_debt_cleared undefined
+viet_quoc_phong_hoa phap_tu 40 vqph_end_03_cuu_quoc_ton_mon undefined
+viet_quoc_phong_hoa quy_tu 40 vqph_end_03_cuu_quoc_ton_mon undefined
+viet_quoc_phong_hoa undefined 56 vqph_end_01_kim_dan_hai_ngoai undefined
+
+ ✓ tests/unit/confluence.test.ts (11 tests) 981ms
+   ✓ all four bell perspectives and all three war perspectives through the normal calendar  371ms
+
+ Test Files  1 passed (1)
+      Tests  11 passed (11)
+   Start at  01:23:39
+   Duration  9.23s (transform 1.04s, setup 0ms, collect 2.70s, tests 981ms, environment 2.86s, prepare 591ms)
+

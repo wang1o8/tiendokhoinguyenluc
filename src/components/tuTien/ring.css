@@ -1,0 +1,69 @@
+.ring{font-size:15px;line-height:1.4;color:#273936}
+.ring header,.bars,.qi8{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ring button{font:inherit;border:1px solid #907d54;border-radius:6px;color:#ffeec8;background:#193e3a;cursor:pointer;padding:7px 12px}
+.ring button:disabled{opacity:.48;cursor:default}.ring small,.ring meter{display:block;width:100%}
+.ring meter{height:15px;accent-color:#198772}.bars>div{flex:1}.bars>div+div{text-align:right}
+.ring p{margin:5px 0;font-size:14px}.ring summary{cursor:pointer;padding:7px 0}
+.pier{position:relative;overflow:hidden;isolation:isolate;height:clamp(150px,23vh,245px);background:linear-gradient(#849b99,#efe5c9 52%,#509095);border-radius:7px}
+.land,.rainfall{position:absolute;width:100%;height:100%;top:0;left:0}
+.rainfall{background:repeating-linear-gradient(105deg,transparent 0 17px,#fff4 18px,transparent 19px 31px);animation:drizzle .45s linear infinite}
+@keyframes drizzle{to{background-position:-32px 0}}
+.fighter8{position:absolute;bottom:6%;height:84%;width:38%;left:4%}
+.rival8{left:auto;right:4%;scale:-1 1}
+.fighter8 svg{height:100%;width:100%;overflow:visible}
+.fighter8 .torso{transform-origin:61px 89px;animation:breathe8 2s ease-in-out infinite alternate}
+.fighter8 .blade{transform-origin:68px 65px;transition:transform .22s}
+@keyframes breathe8{to{transform:translateY(2px) rotate(3deg)}}
+.pier[data-cue=sweep] .rival8 .blade,.pier[data-cue=feint] .rival8 .blade{transform:translate(-12px,10px) rotate(22deg)}
+.pier[data-cue=heavy] .rival8 .blade{transform:rotate(-62deg);filter:drop-shadow(0 0 6px #ffb245)}
+.splash{position:absolute;bottom:9%;right:30%;color:white;font-size:23px}
+.play .fighter8{animation:dash8 var(--beat) both}
+.play .fighter8 .blade{animation:blade8 var(--beat) both}
+.play .guard .blade{animation:none;transform:rotate(-38deg)}
+.play .shift{animation-name:evade8}
+.play .breath,.play .guard,.play .heal,.play .counter{animation:none}
+@keyframes dash8{25%{transform:translateX(-5%)}48%,55%{transform:translateX(55%) skewX(-11deg)}}
+@keyframes blade8{20%{transform:rotate(-62deg)}55%{transform:rotate(62deg)}}
+@keyframes evade8{45%,65%{transform:translateX(-24%) rotate(-22deg);opacity:.4}}
+.pier.win .rival8,.pier.lose .player8{transform-origin:bottom;animation:fall8 var(--beat) both}
+@keyframes fall8{55%{transform:none}80%{transform:translateY(25%) rotate(-25deg)}100%{transform:translateY(40%) rotate(-64deg)}}
+.pier strong,.arc8{position:absolute;top:25%;left:50%;transform:translateX(-50%);font-size:21px;color:#ffe4a1;text-shadow:1px 2px 3px #131b21;animation:flash8 var(--beat) both}
+.arc8{width:36%;height:42%;border-radius:50%;border-bottom:5px solid #ffe2a0;filter:drop-shadow(0 0 5px white)}
+@keyframes flash8{0%,35%,100%{opacity:0}50%,80%{opacity:1}}
+.play.shake .land{animation:shock8 var(--beat)}
+@keyframes shock8{45%,55%{transform:translateX(3px)}50%{transform:translateX(-3px)}}
+.quiet *{animation:none!important;transition:none!important}
+.cue8{border-left:4px solid #a43c24;padding:7px;background:#b6955530;font-weight:600}
+.ring .timing8{width:100%;background:#fff4d9;color:#80341b;margin:5px 0}
+.actions8{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.actions8 button{padding:5px 2px;font-weight:bold}.actions8 small{font-size:12px;font-weight:400}
+.qi8{margin-top:4px;font-size:13px}.ring header button{padding:2px 10px}
+@media(max-width:500px){.ring.tm-paper{padding:10px}.bars{font-size:13px}.ring{font-size:14px}}
+.gate8{border-block:1px solid #9d895c70;margin:9px 0;padding:8px 0}
+.gate8 summary{cursor:pointer;font-weight:bold;padding:7px 0}
+.gate8 label{display:inline-flex;flex-direction:column;margin:4px 8px 5px 0}
+.gate8 select{background:#fff5dc;border:1px solid #917949;padding:9px;border-radius:6px;font:inherit;color:#1c3b36}
+.gate8 fieldset label{display:inline-block}
+.gate8 .tm-action-btn{display:block;text-align:center;padding:12px;margin:8px 0}
+.sign8{position:absolute;left:20%;width:60%;height:76%;top:8%;filter:drop-shadow(1px 1px 5px currentColor);animation:flash8 var(--beat) both}
+.ferry8{position:absolute;bottom:23%;width:25%;left:36%}
+.pier:not(.play) .blade{animation:draw8 .6s ease-out}
+@keyframes draw8{from{transform:rotate(52deg) translateX(-9px)}}
+.play[data-hit=true] .player8 .torso,.play[data-struck=true] .rival8 .torso{animation:hurt8 var(--beat) both}
+@keyframes hurt8{49%,90%{transform:none}61%{transform:rotate(-19deg);filter:brightness(1.9)}}
+.pier[data-fatal=true].lose .player8{animation-name:death8}
+@keyframes death8{50%{transform:none}100%{transform:rotate(-87deg) translate(-36%,-24%);opacity:.52}}
+.pier[data-cue=shift] .rival8{opacity:.62}
+.pier[data-cue=counter] .rival8 .blade{transform:translate(-23px,-8px) rotate(-16deg)}
+.pier[data-cue=burst] .rival8{filter:drop-shadow(0 0 9px #e21936)}
+.pier[data-cue=heal] .rival8 .blade{transform:translate(-17px,12px) rotate(63deg)}
+.pier.play .breath .blade,.pier.play .heal .blade{animation:none;transform:rotate(41deg)}
+.pier.play .counter .blade{animation:none;transform:rotate(-22deg)}
+.pier.play .fighter8.shift{animation-name:evade8}
+.pier.play.win .rival8,.pier.play.lose .player8{animation-name:fall8}
+.pier.play.lose[data-fatal=true] .player8{animation-name:death8}
+.pier.win:not(.play) .rival8,.pier.lose:not(.play) .player8{animation-delay:-2s}
+.pier.quiet.win .rival8,.pier.quiet.lose .player8{transform:translateY(34%) rotate(-42deg)}
+@media(prefers-reduced-motion:reduce){.pier *{animation:none!important}}
+.beat8{position:absolute;left:50%;top:4%;transform:translateX(-50%);background:#163b38;color:#fff4cf;padding:2px 8px;border-radius:5px}
+.summon8{position:absolute;left:28%;width:30%;top:20%;animation:dash8 var(--beat)}

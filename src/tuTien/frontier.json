@@ -1,0 +1,2314 @@
+[
+ {
+  "id": "secret_bskt_hai_tam_bia_muoi_chin_nam",
+  "name": "Bí mật Hai Tấm Bia Trần Túc & Sổ Gạo Tên Ma",
+  "kind": "ancient_sites",
+  "site": "",
+  "inputs": [],
+  "output": "secret_bskt_hai_tam_bia_muoi_chin_nam",
+  "links": [
+   "site_dong_phu_tran_tuc"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "secret_pntt_binh_xanh_ngoc_lo",
+  "name": "Bí mật Chiếc bình xanh lục ngưng tụ dịch trăng sao",
+  "kind": "ancient_sites",
+  "site": "",
+  "inputs": [],
+  "output": "secret_pntt_binh_xanh_ngoc_lo",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "secret_pntt_viet_quoc_chinh_ta_co_chien",
+  "name": "Bí sử Chính–Tà đại chiến Việt Quốc ngàn năm trước",
+  "kind": "ancient_sites",
+  "site": "",
+  "inputs": [],
+  "output": "secret_pntt_viet_quoc_chinh_ta_co_chien",
+  "links": [
+   "bat_pntt_viet_quoc_chinh_ta_co_chien"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "secret_shk_18_quyen_thieu_3_quyen",
+  "name": "Bí mật Khoảng thiếu 3 quyển cuối Sơn Hải Kinh",
+  "kind": "ancient_sites",
+  "site": "",
+  "inputs": [],
+  "output": "secret_shk_18_quyen_thieu_3_quyen",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "sit_bltt_con_duong_thi_luyen_gia",
+  "name": "Con Đường Thí Luyện Giả (Thanh Vân Lộ / Tử Chi Lộ)",
+  "kind": "ancient_sites",
+  "site": "pla_bltt_van_dien",
+  "inputs": [],
+  "output": "sit_bltt_con_duong_thi_luyen_gia",
+  "links": [
+   "pla_bltt_van_dien"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "sit_bltt_tien_phu_ngoc_long_coc",
+  "name": "Tiên Phủ Ngọc Long Cốc",
+  "kind": "ancient_sites",
+  "site": "pla_bltt_bach_de_thanh",
+  "inputs": [],
+  "output": "sit_bltt_tien_phu_ngoc_long_coc",
+  "links": [
+   "pla_bltt_bach_de_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "sit_nnvh_truyen_thua_chi_dia",
+  "name": "Truyền Thừa Chi Địa & Hang Cóc Vực Sâu",
+  "kind": "ancient_sites",
+  "site": "pla_nnvh_khong_thanh",
+  "inputs": [],
+  "output": "sit_nnvh_truyen_thua_chi_dia",
+  "links": [
+   "pla_nnvh_khong_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "sit_sm_bang_cung_va_hoang_toc_di_dia",
+  "name": "Băng Cung Càn Khôn & Hoàng Tộc Di Địa (Yêu Cảnh) & Yểm Ma Tuyệt Địa",
+  "kind": "ancient_sites",
+  "site": "pla_sm_tuyet_thanh_va_linh_thanh",
+  "inputs": [],
+  "output": "sit_sm_bang_cung_va_hoang_toc_di_dia",
+  "links": [
+   "pla_sm_tuyet_thanh_va_linh_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_bao_thap_trung_tam_cam_dia",
+  "name": "Khu Trung Tâm Hoàn Hình Sơn & Bảo Tháp Ba Tầng",
+  "kind": "ancient_sites",
+  "site": "duoc_coc",
+  "inputs": [],
+  "output": "site_bao_thap_trung_tam_cam_dia",
+  "links": [
+   "site_huyet_sac_cam_dia"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_bltt_tien_phu_ngoc_long",
+  "name": "Tiên Phủ Ngọc Long Cốc",
+  "kind": "ancient_sites",
+  "site": "bltt_thanh_van_tong_son",
+  "inputs": [],
+  "output": "site_bltt_tien_phu_ngoc_long",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_ccn_hoa_tuu_mat_dong",
+  "name": "Mật động Hoa Tửu Hành Giả & Huyết Hồ Mộ Địa",
+  "kind": "ancient_sites",
+  "site": "ccn_thanh_mao_son",
+  "inputs": [],
+  "output": "site_ccn_hoa_tuu_mat_dong",
+  "links": [
+   "ccn_thanh_mao_son"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_ccn_tam_vuong_phuc_dia_va_hoat_bao_mon",
+  "name": "Bảo Giới Hoạt Bảo Môn & Phúc Địa Tam Vương",
+  "kind": "ancient_sites",
+  "site": "pl_ccn_bach_cot_son_va_thuong_gia_thanh",
+  "inputs": [],
+  "output": "site_ccn_tam_vuong_phuc_dia_va_hoat_bao_mon",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_cm_mo_ham_khong",
+  "name": "Mộ Hàm Không & Hư Động Ô Long Phong",
+  "kind": "ancient_sites",
+  "site": "cm_ham_son_thanh",
+  "inputs": [],
+  "output": "site_cm_mo_ham_khong",
+  "links": [
+   "cm_ham_son_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_dia_phe_hoa_mach_hoang_phong",
+  "name": "Địa mạch Địa Phế chi hỏa (Nhạc Lộc Điện)",
+  "kind": "ancient_sites",
+  "site": "pl_nhac_loc_dien",
+  "inputs": [],
+  "output": "site_dia_phe_hoa_mach_hoang_phong",
+  "links": [
+   "pl_nhac_loc_dien"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_dong_phu_tran_tuc",
+  "name": "Phúc địa nhỏ / Động phủ chưa xây xong của Trần Túc",
+  "kind": "ancient_sites",
+  "site": "dong_phu_tran_tuc",
+  "inputs": [],
+  "output": "site_dong_phu_tran_tuc",
+  "links": [
+   "dong_phu_tran_tuc"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_huyet_sac_cam_dia",
+  "name": "Huyết Sắc Cấm Địa (Bí cảnh vườn dược cổ)",
+  "kind": "ancient_sites",
+  "site": "duoc_coc",
+  "inputs": [],
+  "output": "site_huyet_sac_cam_dia",
+  "links": [
+   "duoc_coc",
+   "site_bao_thap_trung_tam_cam_dia"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_kho_thoc_ngam_bia_doi",
+  "name": "Di chỉ Kho thóc ngầm & Bãi Bia Đôi",
+  "kind": "ancient_sites",
+  "site": "kho_thoc_ngam",
+  "inputs": [],
+  "output": "site_kho_thoc_ngam_bia_doi",
+  "links": [
+   "kho_thoc_ngam"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_kl_hoang_luong_phuc_dia_va_phi_ung_bao",
+  "name": "Hoàng Lương Phúc Địa & Di Tích Chiến Trường Phi Ưng Bảo",
+  "kind": "ancient_sites",
+  "site": "pl_kl_lao_long_thanh_va_dao_huyen_son",
+  "inputs": [],
+  "output": "site_kl_hoang_luong_phuc_dia_va_phi_ung_bao",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_kl_ly_chau_dong_thien",
+  "name": "Tiểu Động Thiên Ly Châu (36 Động Thiên)",
+  "kind": "ancient_sites",
+  "site": "kl_ly_chau_dong_thien",
+  "inputs": [],
+  "output": "site_kl_ly_chau_dong_thien",
+  "links": [
+   "kl_ly_chau_dong_thien"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_mbtm_bai_de_da_mem_va_kenh_da_moi",
+  "name": "Di Chỉ Bãi Đẻ Đá Mềm Dưới Kênh Đá Mới",
+  "kind": "ancient_sites",
+  "site": "bai_de_da_mem_song_tam",
+  "inputs": [],
+  "output": "site_mbtm_bai_de_da_mem_va_kenh_da_moi",
+  "links": [
+   "bai_de_da_mem_song_tam"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_mbtm_hang_ngam_gam_san_cong",
+  "name": "Khoang Ngầm Gầm Sàn Cống Tam Nhịp",
+  "kind": "ancient_sites",
+  "site": "cong_tam_nhip",
+  "inputs": [],
+  "output": "site_mbtm_hang_ngam_gam_san_cong",
+  "links": [
+   "cong_tam_nhip"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_nnvh_van_kiem_tham_uyen",
+  "name": "Vẫn Kiếm Thâm Uyên -> Cửu U Quỷ Vực",
+  "kind": "ancient_sites",
+  "site": "nnvh_linh_khe_tong_son",
+  "inputs": [],
+  "output": "site_nnvh_van_kiem_tham_uyen",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_pntt_am_minh_chi_dia",
+  "name": "Vực Quỷ Vụ & Âm Minh Chi Địa",
+  "kind": "ancient_sites",
+  "site": "pl_am_minh_chi_dia_bao_phong_son",
+  "inputs": [],
+  "output": "site_pntt_am_minh_chi_dia",
+  "links": [
+   "pl_am_minh_chi_dia_bao_phong_son"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_pntt_co_truyen_tong_tran_mo_linh_thach",
+  "name": "Cổ Truyền Tống Trận Dưới Mỏ Linh Thạch",
+  "kind": "ancient_sites",
+  "site": "pl_linh_thach_khoang_co_truyen_tong",
+  "inputs": [],
+  "output": "site_pntt_co_truyen_tong_tran_mo_linh_thach",
+  "links": [
+   "pl_linh_thach_khoang_co_truyen_tong"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_pntt_hu_thien_dien",
+  "name": "Hư Thiên Điện (Cực Diệu Huyễn Cảnh & Hàn Li Đài)",
+  "kind": "ancient_sites",
+  "site": "pl_hu_thien_dien",
+  "inputs": [],
+  "output": "site_pntt_hu_thien_dien",
+  "links": [
+   "pl_hu_thien_dien"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_pntt_linh_nhan_chi_tuyen",
+  "name": "Động Phủ Linh Nhãn Chi Tuyền",
+  "kind": "ancient_sites",
+  "site": "pl_linh_nhan_chi_tuyen",
+  "inputs": [],
+  "output": "site_pntt_linh_nhan_chi_tuyen",
+  "links": [
+   "pl_linh_nhan_chi_tuyen"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_pntt_linh_nhan_chi_tuyen_mat_that",
+  "name": "Mật Thất Linh Nhãn Chi Tuyền Dưới Hư Thiên Điện",
+  "kind": "ancient_sites",
+  "site": "pl_linh_nhan_chi_tuyen_mat_that",
+  "inputs": [],
+  "output": "site_pntt_linh_nhan_chi_tuyen_mat_that",
+  "links": [
+   "pl_linh_nhan_chi_tuyen_mat_that"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_pntt_thach_dien_tieu_ngu_hanh_cam_phap",
+  "name": "Thạch Điện Tiểu Ngũ Hành Tu Di Cấm Pháp",
+  "kind": "ancient_sites",
+  "site": "pl_thach_dien_cam_dia",
+  "inputs": [],
+  "output": "site_pntt_thach_dien_tieu_ngu_hanh_cam_phap",
+  "links": [
+   "pl_thach_dien_cam_dia"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_pntt_tinh_khong_dien_thien_tinh",
+  "name": "Tinh Không Điện (Đại Trận Truyền Tống Ngoại Hải)",
+  "kind": "ancient_sites",
+  "site": "pl_thien_tinh_thanh",
+  "inputs": [],
+  "output": "site_pntt_tinh_khong_dien_thien_tinh",
+  "links": [
+   "pl_thien_tinh_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_shk_con_lon_vuon_troi",
+  "name": "Vườn bằng Hòe Giang & Côn Lôn Hạ Đô",
+  "kind": "ancient_sites",
+  "site": "shk_con_lon_do_thanh",
+  "inputs": [],
+  "output": "site_shk_con_lon_vuon_troi",
+  "links": [
+   "shk_con_lon_do_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_shk_ho_huyet_nam_ngu_hung_son",
+  "name": "Mạch Huyệt Đóng Mở Theo Mùa (Nam Ngu – Hùng Sơn)",
+  "kind": "ancient_sites",
+  "site": "shk_hung_son_va_thien_tinh",
+  "inputs": [],
+  "output": "site_shk_ho_huyet_nam_ngu_hung_son",
+  "links": [
+   "shk_hung_son_va_thien_tinh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_sm_thien_gioi_bi_yem_ma",
+  "name": "Di tích Thiên Giới Bi & Thánh Vực Phược Phong",
+  "kind": "ancient_sites",
+  "site": "sm_yem_ma_dao",
+  "inputs": [],
+  "output": "site_sm_thien_gioi_bi_yem_ma",
+  "links": [
+   "sm_yem_ma_dao"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_tn_co_than_chi_dia",
+  "name": "Cổ Thần Chi Địa (Thi thân Đồ Tư tại Toái Tinh Loạn)",
+  "kind": "ancient_sites",
+  "site": "tn_nam_dau_thanh",
+  "inputs": [],
+  "output": "site_tn_co_than_chi_dia",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_tn_khe_nut_vuc_ngoai",
+  "name": "Khe nứt Không gian Vực Ngoại Chiến Trường",
+  "kind": "ancient_sites",
+  "site": "tn_quyet_minh_coc",
+  "inputs": [],
+  "output": "site_tn_khe_nut_vuc_ngoai",
+  "links": [
+   "tn_quyet_minh_coc"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_tn_tien_di_chi_dia",
+  "name": "Tiên Di Chi Địa (Luân Hồi Thụ 9 Tầng)",
+  "kind": "ancient_sites",
+  "site": "tn_chu_tuoc_quoc_ma_nghich",
+  "inputs": [],
+  "output": "site_tn_tien_di_chi_dia",
+  "links": [
+   "tn_chu_tuoc_quoc_ma_nghich"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "site_tn_vu_chi_tien_mon",
+  "name": "Vũ Chi Tiên Môn & Tiên Thú Phủ",
+  "kind": "ancient_sites",
+  "site": "site_tn_co_than_chi_dia",
+  "inputs": [],
+  "output": "site_tn_vu_chi_tien_mon",
+  "links": [
+   "site_tn_co_than_chi_dia"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_bskt_luy_le_thuy_nam_am19",
+  "name": "Đêm Lũ Đê Lệ Thủy & Cuộc Chạy Loạn Năm -19",
+  "kind": "battlefields",
+  "site": "ben_do_le_thuy",
+  "inputs": [],
+  "output": "bat_bskt_luy_le_thuy_nam_am19",
+  "links": [
+   "ben_do_le_thuy"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_ccn_thanh_mao_son_diet_son",
+  "name": "Thảm họa Thanh Mao Sơn (Lang Triều & Huyết Lô)",
+  "kind": "battlefields",
+  "site": "ccn_thanh_mao_son",
+  "inputs": [],
+  "output": "bat_ccn_thanh_mao_son_diet_son",
+  "links": [
+   "ccn_thanh_mao_son"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_cm_o_son_diet_toc",
+  "name": "Huyết chiến diệt tộc Ô Sơn – Hắc Sơn & Ô Long Phong",
+  "kind": "battlefields",
+  "site": "cm_o_son_bo",
+  "inputs": [],
+  "output": "bat_cm_o_son_diet_toc",
+  "links": [
+   "cm_o_son_bo"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_cm_thien_lam_va_vu_than_dien",
+  "name": "Chiến Trường Thiên Lam Thành & Trận Vu Thần Điện (Hồng La vs Đế Thiên)",
+  "kind": "battlefields",
+  "site": "pl_cm_thien_lam_thanh_va_hai_thu_bo",
+  "inputs": [],
+  "output": "bat_cm_thien_lam_va_vu_than_dien",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_kl_ban_son_vien_ly_chau",
+  "name": "Huyết chiến Bàn Sơn Viên & Đại Khảo Ly Châu Động Thiên",
+  "kind": "battlefields",
+  "site": "kl_ly_chau_dong_thien",
+  "inputs": [],
+  "output": "bat_kl_ban_son_vien_ly_chau",
+  "links": [
+   "kl_ly_chau_dong_thien"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_kl_giao_long_cau_va_phi_ung_bao",
+  "name": "Đại Chiến Giao Long Câu & Huyết Chiến Phi Ưng Bảo",
+  "kind": "battlefields",
+  "site": "pl_kl_lao_long_thanh_va_dao_huyen_son",
+  "inputs": [],
+  "output": "bat_kl_giao_long_cau_va_phi_ung_bao",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_mbtm_dem_cong_tam_nhip_nam_0",
+  "name": "Đêm Cống Tam Nhịp — Tiếng Mõ Thứ 13 (Năm 0)",
+  "kind": "battlefields",
+  "site": "cong_tam_nhip",
+  "inputs": [],
+  "output": "bat_mbtm_dem_cong_tam_nhip_nam_0",
+  "links": [
+   "cong_tam_nhip"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_nnvh_lac_tran_phan_loan",
+  "name": "Chiến dịch bình định Lạc Trần gia tộc",
+  "kind": "battlefields",
+  "site": "nnvh_linh_khe_tong_son",
+  "inputs": [],
+  "output": "bat_nnvh_lac_tran_phan_loan",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_nnvh_lac_tran_va_thien_cong_chau",
+  "name": "Chiến Trường Lạc Trần Sơn Mạch & Thiên Công Châu",
+  "kind": "battlefields",
+  "site": "pla_nnvh_khong_thanh",
+  "inputs": [],
+  "output": "bat_nnvh_lac_tran_va_thien_cong_chau",
+  "links": [
+   "pla_nnvh_khong_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_doat_phong_loi_si_phong_hi",
+  "name": "Trận Phản Sát Đảo Rùa — Đoạt Phong Lôi Sí",
+  "kind": "battlefields",
+  "site": "pl_dao_suong_mu_song_phong",
+  "inputs": [],
+  "output": "bat_pntt_doat_phong_loi_si_phong_hi",
+  "links": [
+   "pl_dao_suong_mu_song_phong"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_gia_nguyen_tu_binh_bien",
+  "name": "Cuộc thanh trừng Ngũ Sắc Môn – Độc Bá Sơn Trang tại Gia Nguyên Thành",
+  "kind": "battlefields",
+  "site": "gia_nguyen",
+  "inputs": [],
+  "output": "bat_pntt_gia_nguyen_tu_binh_bien",
+  "links": [
+   "gia_nguyen",
+   "ben_song_khong_ten"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_han_li_dai_hu_thien",
+  "name": "Đại Chiến Hàn Li Đài (Tranh Đoạt Hư Thiên Đỉnh)",
+  "kind": "battlefields",
+  "site": "pl_hu_thien_dien",
+  "inputs": [],
+  "output": "bat_pntt_han_li_dai_hu_thien",
+  "links": [
+   "pl_hu_thien_dien"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_hoan_hinh_son_huyet_cam",
+  "name": "Hỗn chiến Huyết Cấm Thí Luyện (Kỳ Năm 4–5)",
+  "kind": "battlefields",
+  "site": "duoc_coc",
+  "inputs": [],
+  "output": "bat_pntt_hoan_hinh_son_huyet_cam",
+  "links": [
+   "site_huyet_sac_cam_dia"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_hoang_cung_hac_sat_giao",
+  "name": "Trận Phá Tứ Tượng Trận Hoàng Cung Việt Kinh",
+  "kind": "battlefields",
+  "site": "pl_hoang_cung_viet_kinh",
+  "inputs": [],
+  "output": "bat_pntt_hoang_cung_hac_sat_giao",
+  "links": [
+   "pl_hoang_cung_viet_kinh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_kim_co_nguyen_linh_thach_khoang",
+  "name": "Chiến Trường Kim Cổ Nguyên & Mỏ Linh Thạch Biên Cảnh",
+  "kind": "battlefields",
+  "site": "pl_linh_thach_khoang_co_truyen_tong",
+  "inputs": [],
+  "output": "bat_pntt_kim_co_nguyen_linh_thach_khoang",
+  "links": [
+   "pl_linh_thach_khoang_co_truyen_tong"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_lac_sa_pha_phuc_kich",
+  "name": "Trận phục kích đoàn đàm phán Lạc Sa Pha",
+  "kind": "battlefields",
+  "site": "pl_lac_sa_pha",
+  "inputs": [],
+  "output": "bat_pntt_lac_sa_pha_phuc_kich",
+  "links": [
+   "pl_lac_sa_pha",
+   "bat_pntt_tu_khe_lac_nhat_phong"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_nam_minh_dao",
+  "name": "Chiến Trường Nam Minh Đảo (Nghịch Tinh Minh vs Tinh Cung)",
+  "kind": "battlefields",
+  "site": "pl_nam_minh_dao",
+  "inputs": [],
+  "output": "bat_pntt_nam_minh_dao",
+  "links": [
+   "pl_nam_minh_dao"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_ngoai_hai_anh_ly_thu",
+  "name": "Trận Vây Săn Anh Lý Thú & Phản Sát Cổ Trưởng Lão",
+  "kind": "battlefields",
+  "site": "pl_khoi_tinh_dao",
+  "inputs": [],
+  "output": "bat_pntt_ngoai_hai_anh_ly_thu",
+  "links": [
+   "pl_khoi_tinh_dao"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_quy_vu_bao_phong_son",
+  "name": "Đêm Quỷ Vụ Phun Trào & Cuộc Vượt Bạo Phong Sơn",
+  "kind": "battlefields",
+  "site": "pl_am_minh_chi_dia_bao_phong_son",
+  "inputs": [],
+  "output": "bat_pntt_quy_vu_bao_phong_son",
+  "links": [
+   "pl_am_minh_chi_dia_bao_phong_son"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_than_thu_coc_doat_xa",
+  "name": "Trận phản sát đoạt xá tại Thần Thủ Cốc",
+  "kind": "battlefields",
+  "site": "pl_than_thu_coc",
+  "inputs": [],
+  "output": "bat_pntt_than_thu_coc_doat_xa",
+  "links": [
+   "pl_than_thu_coc"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_tu_khe_lac_nhat_phong",
+  "name": "Tử Khế Huyết Đấu đỉnh Lạc Nhật Phong",
+  "kind": "battlefields",
+  "site": "that_huyen",
+  "inputs": [],
+  "output": "bat_pntt_tu_khe_lac_nhat_phong",
+  "links": [
+   "that_huyen",
+   "ben_song_khong_ten"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_viet_quoc_chinh_ta_co_chien",
+  "name": "Đại chiến Chính–Tà Việt Quốc ngàn năm trước",
+  "kind": "battlefields",
+  "site": "pl_viet_quoc",
+  "inputs": [],
+  "output": "bat_pntt_viet_quoc_chinh_ta_co_chien",
+  "links": [
+   "pl_viet_quoc"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_pntt_yen_gia_bao_doat_bao",
+  "name": "Huyết Án Đoạt Bảo Đại Hội Yến Gia Bảo",
+  "kind": "battlefields",
+  "site": "pl_yen_linh_bao",
+  "inputs": [],
+  "output": "bat_pntt_yen_gia_bao_doat_bao",
+  "links": [
+   "pl_yen_linh_bao"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_shk_hinh_thien_thuong_duong",
+  "name": "Trận Hoàng Đế chém đầu Hình Thiên ở Thường Dương",
+  "kind": "battlefields",
+  "site": "shk_thuong_duong_son",
+  "inputs": [],
+  "output": "bat_shk_hinh_thien_thuong_duong",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_shk_tuong_lieu_o_nhiem",
+  "name": "Trận Hạ Vũ giết Tương Liễu & Ô nhiễm đất chín núi",
+  "kind": "battlefields",
+  "site": "shk_dong_dinh_son",
+  "inputs": [],
+  "output": "bat_shk_tuong_lieu_o_nhiem",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_sm_bat_hu_va_van_tuong_chien_tuyen",
+  "name": "Chiến Tuyến Bất Hủ Thành & Tuyết Thành & Vạn Tượng Thành",
+  "kind": "battlefields",
+  "site": "pla_sm_van_tuong_thanh",
+  "inputs": [],
+  "output": "bat_sm_bat_hu_va_van_tuong_chien_tuyen",
+  "links": [
+   "pla_sm_van_tuong_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_sm_ly_thanh_ban_ma",
+  "name": "Đại chiến Ly Thành (Hồn Điện vs Hồn Minh)",
+  "kind": "battlefields",
+  "site": "sm_ly_thanh",
+  "inputs": [],
+  "output": "bat_sm_ly_thanh_ban_ma",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_tn_ky_lan_thu_thanh_thien_kiep",
+  "name": "Trận Thiên Kiếp hủy Kỳ Lân Thú Thành",
+  "kind": "battlefields",
+  "site": "tn_nam_dau_thanh",
+  "inputs": [],
+  "output": "bat_tn_ky_lan_thu_thanh_thien_kiep",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_tn_tien_di_pha_an",
+  "name": "Chiến Tranh Tiên Di Tộc Phá Phong Ấn Chu Tước Tinh",
+  "kind": "battlefields",
+  "site": "tn_ty_lu_luyen_hon_tong",
+  "inputs": [],
+  "output": "bat_tn_tien_di_pha_an",
+  "links": [
+   "tn_ty_lu_luyen_hon_tong"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "bat_tn_vu_chi_tien_thu_phu",
+  "name": "Chiến Trường Đan Phong & Sụp Đổ Tiên Thú Phủ",
+  "kind": "battlefields",
+  "site": "site_tn_co_than_chi_dia",
+  "inputs": [],
+  "output": "bat_tn_vu_chi_tien_thu_phu",
+  "links": [
+   "site_tn_co_than_chi_dia"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_bltt_van_dien",
+  "name": "Vân Điện & Ngũ Đại Tông Môn Đông Vực",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_bltt_van_dien",
+  "links": [
+   "pla_bltt_van_dien"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_ccn_thuong_gia_va_bach_gia_trai",
+  "name": "Thương Gia Thành (Phong Vũ Lâu) & Bách Gia Trại",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_ccn_thuong_gia_va_bach_gia_trai",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_cm_hai_thu_bo_va_tang_long_tong",
+  "name": "Hải Thu Bộ (Di Mạch Cửu Lê) & Tàng Long Tông",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_cm_hai_thu_bo_va_tang_long_tong",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_hoa_hinh_yeu_tu_ngoai_hai",
+  "name": "Quần Thể Yêu Tu Hóa Hình Ngoại Tinh Hải (Phong Hi)",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_hoa_hinh_yeu_tu_ngoai_hai",
+  "links": [
+   "pl_dao_suong_mu_song_phong"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_kl_dao_huyen_son_va_long_tuyen_kiem_tong",
+  "name": "Đảo Huyền Sơn & Long Tuyền Kiếm Tông",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_kl_dao_huyen_son_va_long_tuyen_kiem_tong",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_lac_van_tong",
+  "name": "Lạc Vân Tông (Vân Mộng Sơn — Khê Quốc)",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_lac_van_tong",
+  "links": [
+   "pl_man_chau_van_mong_son_lac_van_tong"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_nghich_tinh_minh",
+  "name": "Nghịch Tinh Minh (Thần Cưu Đường)",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_nghich_tinh_minh",
+  "links": [
+   "pl_nam_minh_dao"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_nnvh_nghich_ha_tong",
+  "name": "Nghịch Hà Tông",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_nnvh_nghich_ha_tong",
+  "links": [
+   "pla_nnvh_khong_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_nnvh_tinh_khong_dao_cuc_tong",
+  "name": "Tinh Không Đạo Cực Tông (Thanh Long Hội & Thiên Không Hội)",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_nnvh_tinh_khong_dao_cuc_tong",
+  "links": [
+   "pla_nnvh_khong_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_sm_hon_dien_va_hon_minh_va_yem_ma_cung",
+  "name": "Hồn Điện – Hồn Minh – Yểm Ma Cung",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_sm_hon_dien_va_hon_minh_va_yem_ma_cung",
+  "links": [
+   "pla_sm_van_tuong_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_thanh_duong_mon",
+  "name": "Thanh Dương Môn (Loạn Tinh Hải)",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_thanh_duong_mon",
+  "links": [
+   "pl_ky_uyen_dao_hac_thach_thanh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_tn_chu_tuoc_quoc",
+  "name": "Chu Tước Quốc & Chu Tước Thánh Tông",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_tn_chu_tuoc_quoc",
+  "links": [
+   "tn_chu_tuoc_quoc_ma_nghich"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_tn_luyen_hon_tong",
+  "name": "Luyện Hồn Tông (Tỳ Lư Quốc)",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_tn_luyen_hon_tong",
+  "links": [
+   "tn_ty_lu_luyen_hon_tong"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_tn_tien_di_toc",
+  "name": "Tiên Di Tộc (Tiên Di Chi Địa)",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_tn_tien_di_toc",
+  "links": [
+   "tn_chu_tuoc_quoc_ma_nghich"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "fac_tn_van_thien_cu_ma",
+  "name": "Vân Thiên Tông & Cự Ma Tộc (Sở Quốc)",
+  "kind": "factions",
+  "site": "",
+  "inputs": [],
+  "output": "fac_tn_van_thien_cu_ma",
+  "links": [
+   "tn_so_quoc_van_thien_tong"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_bltt_yeu_da_kiem_linh",
+  "name": "Kiếm Linh Yêu Dạ Tộc",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_bltt_yeu_da_kiem_linh",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_ccn_hien_vien_than_ke_va_cuong_thi",
+  "name": "Hiên Viên Thần Kê, U Báo & Bầy Cương Thi Mộ Bi Sơn",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_ccn_hien_vien_than_ke_va_cuong_thi",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_cm_con_xa_va_hoa_vien",
+  "name": "Côn Xà (4 Cánh) & Hỏa Viên Đỏ Thẫm",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_cm_con_xa_va_hoa_vien",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_kl_thon_bao_kinh_va_vo_tuoc",
+  "name": "Thôn Bảo Kình & Chim Võ Tước",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_kl_thon_bao_kinh_va_vo_tuoc",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_nnvh_thiet_dan_tu_dan",
+  "name": "Thiết Đản (Vương Thú Kết Tử Đan)",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_nnvh_thiet_dan_tu_dan",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_nnvh_tieu_o_quy",
+  "name": "Tiểu Ô Quy",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_nnvh_tieu_o_quy",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_pntt_de_hon_thu_va_si_ac",
+  "name": "Đề Hồn Thú, Sí Ác & Yêu Quan Xà",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_pntt_de_hon_thu_va_si_ac",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_pntt_giao_tranh_hoa_lan_am_minh",
+  "name": "Giảo Tranh Thú & Hỏa Lân Thú (Âm Minh Chi Địa)",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_pntt_giao_tranh_hoa_lan_am_minh",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_pntt_thiet_hoa_nghi_va_phong_hi",
+  "name": "Thiết Hỏa Nghĩ Chúa & Liệt Phong Thú (Phong Hi Cấp 9), Độc Giao & Quy Yêu (Cấp 8)",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_pntt_thiet_hoa_nghi_va_phong_hi",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_sm_chien_da",
+  "name": "Chiến Dã",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_sm_chien_da",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_sm_vong_mong",
+  "name": "Vong Mộng (Dực Hệ Chí Tôn)",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_sm_vong_mong",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "cre_tn_van_thu_va_loi_oa",
+  "name": "Văn Thú & Lôi Oa",
+  "kind": "creatures",
+  "site": "",
+  "inputs": [],
+  "output": "cre_tn_van_thu_va_loi_oa",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rcp_nnvh_sieu_cap_tich_coc_va_tri_huyen_dan_tim",
+  "name": "Siêu Cấp Tịch Cốc Đan & Trí Huyễn Đan Tím",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_nnvh_vinh_da_tan",
+    "qty": 2
+   }
+  ],
+  "output": "rcp_nnvh_sieu_cap_tich_coc_va_tri_huyen_dan_tim",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rcp_nnvh_tam_tuc_nghich_ha_dan",
+  "name": "Tam Tức Nghịch Hà Đan",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_nnvh_tu_diep_thao_va_thong_thien_ha_thuy",
+    "qty": 2
+   }
+  ],
+  "output": "rcp_nnvh_tam_tuc_nghich_ha_dan",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rcp_sm_tinh_luyen_linh_dich_loi_hoa",
+  "name": "Linh Dịch Tinh Khiết & Đan Song Hệ Lôi Hỏa",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_sm_tam_trung_tuyet_dia",
+    "qty": 2
+   }
+  ],
+  "output": "rcp_sm_tinh_luyen_linh_dich_loi_hoa",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rec_bltt_te_luyen_nghiep_hoa_kiem",
+  "name": "Tà Khí Sư Tế Hồn Luyện Nghiệp Hỏa Kiếm",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_shk_hung_hoang_dong_sat_ngoc_te",
+    "qty": 5
+   }
+  ],
+  "output": "trs_bltt_nghiep_hoa_kiem",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_bskt_chao_thuoc_toan_quy",
+  "name": "Giã Cháo Thuốc Nuôi Toàn Quy",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_bskt_re_hoang_cam_cam_thao",
+    "qty": 1
+   },
+   {
+    "id": "res_bskt_linh_coc_vun",
+    "qty": 1
+   }
+  ],
+  "output": "cre_bskt_coc_duoi_toan_quy",
+  "links": [
+   "cre_bskt_coc_duoi_toan_quy"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_bskt_giay_ho_do_da_ca_tre",
+  "name": "Thuộc Da Cá Trê Đóng Sổ & Đánh Dấu Lưới Chỉ Đỏ",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_bskt_chi_gai_nhuom_do",
+    "qty": 1
+   }
+  ],
+  "output": "trs_bskt_luoi_ca_chi_do_va_so_ho_do",
+  "links": [
+   "trs_bskt_luoi_ca_chi_do_va_so_ho_do"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_ccn_hop_luyen_bach_ngoc_co",
+  "name": "Hợp Luyện Nhị Chuyển Bạch Ngọc Cổ",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_ccn_nguyen_thach_va_cuu_diep_thao",
+    "qty": 10
+   }
+  ],
+  "output": "cre_ccn_bach_ngoc_co",
+  "links": [
+   "cre_ccn_bach_ngoc_co"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_ccn_ngon_nhi_vo_tin_va_khi_luc",
+  "name": "Hợp Luyện Ngôn Nhi Vô Tín Cổ & Nghịch Luyện Cổ Khí Lực",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_ccn_da_cuoc_va_xa_loi_co",
+    "qty": 2
+   }
+  ],
+  "output": "rec_ccn_ngon_nhi_vo_tin_va_khi_luc",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rec_cm_thoi_tan_va_doat_linh_tan",
+  "name": "Tinh Luyện Thối Tán & Tà Dược Đoạt Linh Tán",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_cm_khai_tran_man_huyet_va_thach_te",
+    "qty": 1
+   }
+  ],
+  "output": "trs_cm_thoi_tan_va_doat_linh_tan",
+  "links": [
+   "trs_cm_thoi_tan_va_doat_linh_tan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_kl_phuoc_yeu_tac_va_am_khi_phu",
+  "name": "Bện Phược Yêu Tác & Vẽ Ngược Âm Khí Chỉ Dẫn Phù",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_kl_tien_te_than_tien_va_phu_chi",
+    "qty": 2
+   }
+  ],
+  "output": "rec_kl_phuoc_yeu_tac_va_am_khi_phu",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rec_mbtm_cao_duoc_xoa_bop_va_dau_thuyen",
+  "name": "Cách Pha Dầu Tùng Chống Ẩm & Cao Xoa Bóp Võ Đường Đá Lạnh",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_mbtm_duoc_lieu_ha_ngan",
+    "qty": 2
+   }
+  ],
+  "output": "rec_mbtm_cao_duoc_xoa_bop_va_dau_thuyen",
+  "links": [],
+  "custom": true,
+  "mortal": true
+ },
+ {
+  "id": "rec_nnvh_duc_thu_chung_thiet_dan",
+  "name": "Ấp Dục Thú Chủng Sinh Chiến Thú (Thiết Đản)",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_nnvh_tu_diep_thao_va_thong_thien_ha_thuy",
+    "qty": 1
+   }
+  ],
+  "output": "cre_nnvh_thiet_dan",
+  "links": [
+   "cre_nnvh_thiet_dan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_nnvh_luyen_linh_quy_van_oa",
+  "name": "Luyện Linh Vật Phẩm Bằng Quy Văn Oa",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_nnvh_tu_diep_thao_va_thong_thien_ha_thuy",
+    "qty": 1
+   }
+  ],
+  "output": "trs_nnvh_phi_kiem_luyen_linh",
+  "links": [
+   "trs_nnvh_phi_kiem_luyen_linh"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_bich_diem_tuu_hon_don",
+  "name": "Bích Diễm Tửu (Rượu Hỗn Độn Ma Khí Yêu Tu)",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_am_minh_thu_tinh_tram_thuy",
+    "qty": 2
+   }
+  ],
+  "output": "rec_pntt_bich_diem_tuu_hon_don",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_bo_thien_dan_va_dinh_linh_dan",
+  "name": "Bổ Thiên Đan, Đan Phương Cửu Khúc Linh Sâm & Định Linh Đan (An Hồn Đan)",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_cuu_khuc_linh_sam_va_linh_nhu",
+    "qty": 2
+   }
+  ],
+  "output": "rec_pntt_bo_thien_dan_va_dinh_linh_dan",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_chan_nguyen_dan",
+  "name": "Đan Phương Chân Nguyên Đan",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_hoang_tinh_chi",
+    "qty": 2
+   }
+  ],
+  "output": "rec_pntt_chan_nguyen_dan",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_dinh_nhan_dan",
+  "name": "Đan Phương Định Nhan Đan",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_nhan_sam_tram_nam",
+    "qty": 1
+   }
+  ],
+  "output": "trs_pntt_dinh_nhan_dan",
+  "links": [
+   "trs_pntt_dinh_nhan_dan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_dinh_than_phu",
+  "name": "Đạo Chế Phù: Định Thần Phù",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_giay_phu_va_chu_sa",
+    "qty": 1
+   }
+  ],
+  "output": "trs_pntt_dinh_than_phu",
+  "links": [
+   "trs_pntt_dinh_than_phu"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_hang_tran_dan_sat_dan",
+  "name": "Hàng Trần Đan, Huyết Ngưng Ngũ Hành Đan & Tu Tủy Đan",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_tuyet_linh_thuy_thien_hoa_dich",
+    "qty": 2
+   }
+  ],
+  "output": "rec_pntt_hang_tran_dan_sat_dan",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_hoang_long_dan",
+  "name": "Bào Chế Hoàng Long Đan",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_nhan_sam_tram_nam",
+    "qty": 1
+   }
+  ],
+  "output": "trs_pntt_hoang_long_dan",
+  "links": [
+   "trs_pntt_hoang_long_dan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_kim_tuy_hoan",
+  "name": "Bào Chế Kim Tủy Hoàn",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_nhan_sam_tram_nam",
+    "qty": 1
+   }
+  ],
+  "output": "trs_pntt_kim_tuy_hoan",
+  "links": [
+   "trs_pntt_kim_tuy_hoan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_luyen_thi_khoi_khuc_hon",
+  "name": "Bí Pháp Luyện Thi Khôi & Dẫn Hồn Chung",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_bach_nien_lam_nghi_noan",
+    "qty": 1
+   }
+  ],
+  "output": "trs_pntt_khuc_hon_thi_khoi",
+  "links": [
+   "trs_pntt_khuc_hon_thi_khoi"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_phap_bao_mac_giao_khoi_loi",
+  "name": "Đồ Phổ Chế Tạo Pháp Khí Mặc Giao & Khôi Lỗi Đại Diễn",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_thiet_tinh",
+    "qty": 2
+   }
+  ],
+  "output": "rec_pntt_phap_bao_mac_giao_khoi_loi",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_thanh_linh_tan",
+  "name": "Bào Chế Thanh Linh Tán",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_nhan_sam_tram_nam",
+    "qty": 1
+   },
+   {
+    "id": "res_bskt_re_hoang_cam_cam_thao",
+    "qty": 2
+   }
+  ],
+  "output": "trs_pntt_thanh_linh_tan",
+  "links": [
+   "trs_pntt_thanh_linh_tan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_thuc_duoc_binh_xanh",
+  "name": "Thúc Sinh Thảo Dược Bằng Dịch Xanh",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_tu_hau_hoa",
+    "qty": 1
+   }
+  ],
+  "output": "res_pntt_nhan_sam_tram_nam",
+  "links": [
+   "res_pntt_nhan_sam_tram_nam"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_truc_co_dan",
+  "name": "Đan Phương Trúc Cơ Đan",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_tu_hau_hoa",
+    "qty": 1
+   },
+   {
+    "id": "res_pntt_thien_linh_qua",
+    "qty": 1
+   },
+   {
+    "id": "res_pntt_ngoc_tuy_chi",
+    "qty": 1
+   },
+   {
+    "id": "res_pntt_linh_thach_ha_pham",
+    "qty": 5
+   }
+  ],
+  "output": "trs_pntt_truc_co_dan",
+  "links": [
+   "trs_pntt_truc_co_dan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_truc_co_dan_loan_tinh_hai",
+  "name": "Trúc Cơ Đan Bản Loạn Tinh Hải (Dùng Yêu Đan Cấp 5)",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_noi_dan_huyet_tuyen_giao",
+    "qty": 2
+   }
+  ],
+  "output": "rec_pntt_truc_co_dan_loan_tinh_hai",
+  "links": [
+   "rec_pntt_truc_co_dan"
+  ],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_truu_tuy_hoan",
+  "name": "Luyện Chế Trừu Tủy Hoàn",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_bach_nien_lam_nghi_noan",
+    "qty": 1
+   }
+  ],
+  "output": "trs_pntt_truu_tuy_hoan",
+  "links": [
+   "trs_pntt_truu_tuy_hoan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_tu_linh_dan_luyen_khi_tan",
+  "name": "Cổ Phương Tụ Linh Đan & Luyện Khí Tán",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_that_tinh_thao_seed",
+    "qty": 2
+   }
+  ],
+  "output": "rec_pntt_tu_linh_dan_luyen_khi_tan",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rec_pntt_tu_linh_hoan",
+  "name": "Đan Phương Tự Linh Hoàn",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_pntt_nghe_thuong_thao",
+    "qty": 2
+   }
+  ],
+  "output": "rec_pntt_tu_linh_hoan",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "rec_shk_doc_ca_va_doc_chuot",
+  "name": "Bả Độc Cá & Độc Chuột Sơn Hải Kinh",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_shk_mang_thao_da_du_cot_dung",
+    "qty": 1
+   }
+  ],
+  "output": "trs_shk_ba_doc_ca_va_chuot",
+  "links": [
+   "trs_shk_ba_doc_ca_va_chuot"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_tn_luyen_cam_phien_mac_gian_thach",
+  "name": "Luyện Cấm Phiên Từ Mặc Gian Thạch",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_tn_mac_gian_thach",
+    "qty": 1
+   }
+  ],
+  "output": "trs_tn_cam_phien",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "rec_tn_thanh_van_va_quy_nguyen_dan",
+  "name": "Thanh Vân Đan & Lục Phẩm Quy Nguyên Đan (Bí Mật Thứ Cực Phẩm Linh Thạch)",
+  "kind": "recipes",
+  "site": "",
+  "inputs": [
+   {
+    "id": "res_tn_cuc_quang_tien_ngoc_luan_hoi",
+    "qty": 2
+   }
+  ],
+  "output": "rec_tn_thanh_van_va_quy_nguyen_dan",
+  "links": [],
+  "custom": true,
+  "mortal": false
+ },
+ {
+  "id": "res_bltt_dia_tam_hoa_va_phuong_tuong_tinh_thach",
+  "name": "Địa Tâm Hỏa, Thiên Diễn Tinh Hoa & Phượng Tường Tinh Thạch",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_bltt_dia_tam_hoa_va_phuong_tuong_tinh_thach",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_bltt_ma_yem_tinh_hoa",
+  "name": "Ma Yểm Tinh Hoa & Cây Thiên Tuyệt Đạo Quả",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_bltt_ma_yem_tinh_hoa",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_bltt_tinh_thach_tinh_hoa",
+  "name": "Phượng Tường Tinh Thạch & Huyết Phỉ Tinh Thạch",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_bltt_tinh_thach_tinh_hoa",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_bskt_chi_gai_nhuom_do",
+  "name": "Chỉ Gai Nhuộm Đỏ",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_bskt_chi_gai_nhuom_do",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_bskt_linh_coc_vun",
+  "name": "Hạt Linh Cốc Vụn",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_bskt_linh_coc_vun",
+  "links": [
+   "cre_bskt_coc_duoi_toan_quy"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_bskt_lua_giong_chiu_am",
+  "name": "Hạt Giống Lúa Chịu Ẩm (Bình Men Trần Túc)",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_bskt_lua_giong_chiu_am",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_bskt_re_hoang_cam_cam_thao",
+  "name": "Rễ Hoàng Cầm, Cam Thảo & Cỏ Sài Phàm Tục",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_bskt_re_hoang_cam_cam_thao",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_bskt_thoc_cuu_te_luong_huong_lo",
+  "name": "Thóc Cứu Tế Đại Vận Hà Hương Lỗ",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_bskt_thoc_cuu_te_luong_huong_lo",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_ccn_da_cuoc_va_xa_loi_co",
+  "name": "Đá Cược (Đá Tinh Thần) & Xá Lợi Cổ (Thanh Đồng / Bạch Ngân)",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_ccn_da_cuoc_va_xa_loi_co",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_ccn_nguyen_thach_va_cuu_diep_thao",
+  "name": "Nguyên Thạch & Cửu Diệp Sinh Cơ Thảo",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_ccn_nguyen_thach_va_cuu_diep_thao",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_cm_khai_tran_man_huyet_va_thach_te",
+  "name": "Khai Trần Man Huyết & Đá Tệ (Thạch Tệ)",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_cm_khai_tran_man_huyet_va_thach_te",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_cm_vu_tinh_va_hai_tuy",
+  "name": "Vu Tinh & Thần Dịch Hải Tủy",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_cm_vu_tinh_va_hai_tuy",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_kl_tien_te_than_tien_va_phu_chi",
+  "name": "Tiền Thần Tiên (Tuyết Hoa / Tiểu Thử / Cốc Vũ / Kim Tinh) & Giấy Phù Thanh Thần",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_kl_tien_te_than_tien_va_phu_chi",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_kl_xa_dom_thach_va_su_phoi",
+  "name": "Xà Đởm Thạch & Phôi Sứ Long Diêu",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_kl_xa_dom_thach_va_su_phoi",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_mbtm_duoc_lieu_ha_ngan",
+  "name": "Lô Dược Liệu Áp Tiêu & Gỗ Tùng Chống Ẩm Hạ Ngạn",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_mbtm_duoc_lieu_ha_ngan",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_mbtm_nguon_thuy_sinh_bai_de",
+  "name": "Nguồn Thủy Sinh & Tảo Sông Bãi Đẻ Đá Mềm",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_mbtm_nguon_thuy_sinh_bai_de",
+  "links": [
+   "bai_de_da_mem_song_tam"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_nnvh_tu_diep_thao_va_thong_thien_ha_thuy",
+  "name": "Tứ Diệp Thảo (Lửa 4 Màu) & Nước Thông Thiên Hà",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_nnvh_tu_diep_thao_va_thong_thien_ha_thuy",
+  "links": [
+   "trs_nnvh_quy_van_oa"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_nnvh_vinh_da_tan",
+  "name": "Vĩnh Dạ Tán",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_nnvh_vinh_da_tan",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_am_minh_thu_tinh_tram_thuy",
+  "name": "Âm Minh Thú Tinh, Trầm Thủy, Hỏa Diễm Thạch & Bàn Yêu Thảo",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_am_minh_thu_tinh_tram_thuy",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_bach_nien_lam_nghi_noan",
+  "name": "Hợp Lan, Hạt Vĩ Hoa & Bách Niên Lam Nghĩ Noãn",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_bach_nien_lam_nghi_noan",
+  "links": [
+   "rec_pntt_truu_tuy_hoan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_cuu_khuc_linh_sam_va_linh_nhu",
+  "name": "Cửu Khúc Linh Sâm, Thất Hà Liên, Vạn Niên Linh Nhũ & Dưỡng Hồn Mộc",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_cuu_khuc_linh_sam_va_linh_nhu",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_dia_phe_chi_hoa",
+  "name": "Địa Phế Chi Hỏa (Huyền Dương Hỏa Địa)",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_dia_phe_chi_hoa",
+  "links": [
+   "rec_pntt_truc_co_dan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_giay_phu_va_chu_sa",
+  "name": "Giấy Phù & Chu Sa Pha Mật Thú",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_giay_phu_va_chu_sa",
+  "links": [
+   "rec_pntt_dinh_than_phu"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_han_yen_thao",
+  "name": "Hàn Yên Thảo",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_han_yen_thao",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_hoa_nguyen_ngoc_thien_tinh_moc",
+  "name": "Hòa Nguyên Ngọc & Thiên Tinh Mộc",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_hoa_nguyen_ngoc_thien_tinh_moc",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_hoang_tinh_chi",
+  "name": "Hoàng Tinh Chi Ngàn Năm",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_hoang_tinh_chi",
+  "links": [
+   "trs_pntt_kim_quang_chuyen"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_liet_duong_hoa",
+  "name": "Liệt Dương Hoa",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_liet_duong_hoa",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_linh_nhan_chi_thuy",
+  "name": "Linh Nhãn Chi Thủy",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_linh_nhan_chi_thuy",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_linh_nhan_chi_tuyen",
+  "name": "Linh Nhãn Chi Tuyền",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_linh_nhan_chi_tuyen",
+  "links": [
+   "pl_linh_nhan_chi_tuyen"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_linh_thach_ha_pham",
+  "name": "Linh Thạch Hạ Phẩm (và Thù Lao Đá Nứt BSKT)",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_linh_thach_ha_pham",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_long_co_kim_tinh_vien",
+  "name": "Lông Cổ Kim Tình Viên & Kim Tinh Pha Ô Thiết",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_long_co_kim_tinh_vien",
+  "links": [
+   "trs_pntt_kim_truc_but"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_nghe_thuong_thao",
+  "name": "Nghê Thường Thảo (Dụ Yêu Thảo)",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_nghe_thuong_thao",
+  "links": [
+   "pl_ngung_thuy_dao_hong_ho"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_ngoc_tuy_chi",
+  "name": "Ngọc Tủy Chi",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_ngoc_tuy_chi",
+  "links": [
+   "rec_pntt_truc_co_dan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_nhan_sam_tram_nam",
+  "name": "Nhân Sâm Trăm Năm (Thần Thủ Cốc)",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_nhan_sam_tram_nam",
+  "links": [
+   "rec_pntt_hoang_long_dan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_noi_dan_huyet_tuyen_giao",
+  "name": "Nội Đan Yêu Thú (Huyết Tuyến Giao / Cấp Hai)",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_noi_dan_huyet_tuyen_giao",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_o_thach_hoa_tinh_sa",
+  "name": "Ổ Thạch & Hỏa Tinh Sa",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_o_thach_hoa_tinh_sa",
+  "links": [
+   "rec_pntt_truc_co_dan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_that_tinh_thao_seed",
+  "name": "Hạt Giống Thất Tinh Thảo",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_that_tinh_thao_seed",
+  "links": [
+   "rec_pntt_dinh_than_phu"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_thien_linh_qua",
+  "name": "Thiên Linh Quả",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_thien_linh_qua",
+  "links": [
+   "rec_pntt_truc_co_dan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_thien_loi_truc_va_luyen_tinh",
+  "name": "Thiên Lôi Trúc (Kim Lôi Trúc vạn năm) & Luyện Tinh",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_thien_loi_truc_va_luyen_tinh",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_thiet_tinh",
+  "name": "Thiết Tinh",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_thiet_tinh",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_tu_hau_hoa",
+  "name": "Tử Hầu Hoa",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_tu_hau_hoa",
+  "links": [
+   "rec_pntt_truc_co_dan"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_pntt_tuyet_linh_thuy_thien_hoa_dich",
+  "name": "Tuyết Linh Thủy & Thiên Hỏa Dịch",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_pntt_tuyet_linh_thuy_thien_hoa_dich",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_shk_hung_hoang_dong_sat_ngoc_te",
+  "name": "Hùng Hoàng Xanh, Đồng, Sắt & Ngọc Tế Sơn Thần",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_shk_hung_hoang_dong_sat_ngoc_te",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_shk_mang_thao_da_du_cot_dung",
+  "name": "Độc Thảo & Khoáng Độc (Mang Thảo, Cốt Dung, Đá Dự)",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_shk_mang_thao_da_du_cot_dung",
+  "links": [
+   "rec_shk_doc_ca_va_doc_chuot"
+  ],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_shk_van_hanh_chuc_du_me_coc",
+  "name": "Dị Thảo Sơn Hải Kinh (Văn Hành, Chúc Dư, Mê Cốc, Gia Vinh)",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_shk_van_hanh_chuc_du_me_coc",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_sm_tam_trung_tuyet_dia",
+  "name": "Tâm Trùng Trị Độc & Đảo Ảnh Tuyền",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_sm_tam_trung_tuyet_dia",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_sm_thanh_huyet_bich_tuyen_va_tien_linh",
+  "name": "Thánh Huyết Bích Tuyền & Tiền Tệ 'Linh'",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_sm_thanh_huyet_bich_tuyen_va_tien_linh",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_tn_cuc_quang_tien_ngoc_luan_hoi",
+  "name": "Cực Quang Hỏa Tuyến, Kim Tử Thạch, Tiên Ngọc & Luân Hồi Quả/Mộc",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_tn_cuc_quang_tien_ngoc_luan_hoi",
+  "links": [],
+  "custom": false,
+  "mortal": false
+ },
+ {
+  "id": "res_tn_mac_gian_thach",
+  "name": "Mặc Gian Thạch",
+  "kind": "resources",
+  "site": "",
+  "inputs": [],
+  "output": "res_tn_mac_gian_thach",
+  "links": [
+   "rec_tn_luyen_cam_phien_mac_gian_thach"
+  ],
+  "custom": false,
+  "mortal": false
+ }
+]

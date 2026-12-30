@@ -1,0 +1,492 @@
+[
+  {
+    "id": "duoc_dong",
+    "name": "Dược đồng",
+    "desc": "Học nhận dược thảo ở Gia Nguyên, mang theo một viên Kim Tủy Đan.",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 2,
+      "than_thuc": 1
+    },
+    "linhThach": 35,
+    "startLocation": "gia_nguyen",
+    "startItems": [
+      "kim_tuy_dan"
+    ]
+  },
+  {
+    "id": "tho_san",
+    "name": "Thợ săn núi",
+    "desc": "Lớn lên trên vách đá, quen chạy đường rừng và lần dấu thú.",
+    "cost": 0,
+    "stats": {
+      "than_phap": 2,
+      "nhuc_than": 2
+    },
+    "linhThach": 25,
+    "startLocation": "that_huyen",
+    "startItems": [
+      "bo_y"
+    ]
+  },
+  {
+    "id": "thu_sinh",
+    "name": "Thư sinh lỡ khoa",
+    "desc": "Rời trường thi, đổi sách lấy lộ phí đi tìm tiên duyên.",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 3
+    },
+    "linhThach": 80,
+    "startLocation": "gia_nguyen"
+  },
+  {
+    "id": "son_thon",
+    "name": "Nhị Lăng Tử Sơn Thôn",
+    "desc": "Xuất thân xóm nhỏ bên núi Kính Châu. Nghèo khó nhưng nhẫn nại, chịu khổ giỏi.",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 2,
+      "can_co": 1
+    },
+    "linhThach": 60,
+    "startLocation": "that_huyen",
+    "startItems": [
+      "bo_y",
+      "hoang_long_dan"
+    ]
+  },
+  {
+    "id": "gia_nguyen_thuong",
+    "name": "Thương Nhân Gia Nguyên",
+    "desc": "Nhà có tiệm buôn nhỏ ở Gia Nguyên Thành. Khéo xoay xở, có chút vốn liếng.",
+    "cost": 0,
+    "stats": {
+      "khi_van": 2,
+      "than_phap": 1
+    },
+    "linhThach": 160,
+    "startLocation": "gia_nguyen",
+    "startItems": [
+      "bo_y",
+      "kim_tuy_dan"
+    ]
+  },
+  {
+    "id": "co_nhi",
+    "name": "Cô Nhi Lang Thang",
+    "desc": "Lớn lên giữa giang hồ hiểm ác, giác quan nhạy bén và tinh thông ẩn nhẫn.",
+    "cost": 0,
+    "stats": {
+      "than_phap": 2,
+      "than_thuc": 1
+    },
+    "linhThach": 80,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "orphan"
+    ],
+    "startItems": [
+      "thanh_phong_kiem"
+    ]
+  },
+  {
+    "id": "bach_thao",
+    "name": "Dược Đồng Bách Thảo",
+    "desc": "Theo đại phu hái dược từ nhỏ, tinh thông dược tính và dễ ngộ công pháp mộc hệ.",
+    "cost": 40,
+    "stats": {
+      "ngo_tinh": 2,
+      "can_co": 1
+    },
+    "linhThach": 90,
+    "startLocation": "that_huyen",
+    "flags": [
+      "herb"
+    ],
+    "startItems": [
+      "linh_thao",
+      "hoang_long_dan"
+    ]
+  },
+  {
+    "id": "tu_tien_gia_toc",
+    "name": "Con Cháu Tu Tiên Gia Tộc",
+    "desc": "Xuất thân tiểu gia tộc Việt Quốc, có sẵn bí kíp nhập môn và linh thạch.",
+    "cost": 65,
+    "stats": {
+      "can_co": 2,
+      "ngo_tinh": 1,
+      "khi_van": 1
+    },
+    "linhThach": 260,
+    "startLocation": "thai_nhac",
+    "flags": [
+      "clan"
+    ],
+    "startItems": [
+      "ngoc_boi_an_than",
+      "hoang_long_dan"
+    ]
+  },
+  {
+    "id": "life_0",
+    "name": "Người giữ đèn",
+    "desc": "Đêm đắm thuyền, một bàn tay ướt sũng chìa lên khỏi mặt nước.",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 2,
+      "than_phap": 1
+    },
+    "linhThach": 35,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_0"
+    ]
+  },
+  {
+    "id": "life_1",
+    "name": "Thợ rèn học việc",
+    "desc": "Một mảnh thiên thạch vừa rơi xuyên mái lò.",
+    "cost": 0,
+    "stats": {
+      "than_phap": 2,
+      "ngo_tinh": 1
+    },
+    "linhThach": 38,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_1"
+    ]
+  },
+  {
+    "id": "life_2",
+    "name": "Đệ tử tiêu cục",
+    "desc": "Khách gửi tiêu biến mất, chỉ còn cỗ quan tài trống.",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 2,
+      "khi_van": 1
+    },
+    "linhThach": 41,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_2"
+    ]
+  },
+  {
+    "id": "life_3",
+    "name": "Đứa trẻ chăn trâu",
+    "desc": "Trâu trắng quỳ trước gốc đa giữa đồng khô.",
+    "cost": 0,
+    "stats": {
+      "khi_van": 2,
+      "can_co": 1
+    },
+    "linhThach": 44,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_3"
+    ]
+  },
+  {
+    "id": "life_4",
+    "name": "Kẻ giữ mộ",
+    "desc": "Trong mộ vọng lên ba tiếng gõ.",
+    "cost": 0,
+    "stats": {
+      "can_co": 2,
+      "than_thuc": 1
+    },
+    "linhThach": 47,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_4"
+    ]
+  },
+  {
+    "id": "life_5",
+    "name": "Nghệ nhân múa rối",
+    "desc": "Con rối tự tay viết tên người thầy đã mất.",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 2,
+      "nhuc_than": 1
+    },
+    "linhThach": 50,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_5"
+    ]
+  },
+  {
+    "id": "life_6",
+    "name": "Lang y lưu lạc",
+    "desc": "Bệnh lạ khiến cả thôn cùng mơ một giấc.",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 2,
+      "ngo_tinh": 1
+    },
+    "linhThach": 53,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_6"
+    ]
+  },
+  {
+    "id": "life_7",
+    "name": "Người đưa thư",
+    "desc": "Lá thư cho một người chưa sinh bắt đầu bốc khói.",
+    "cost": 0,
+    "stats": {
+      "than_phap": 2,
+      "khi_van": 1
+    },
+    "linhThach": 56,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_7"
+    ]
+  },
+  {
+    "id": "life_8",
+    "name": "Tàn binh biên ải",
+    "desc": "Cờ hiệu cũ xuất hiện trên sườn núi.",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 2,
+      "can_co": 1
+    },
+    "linhThach": 59,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_8"
+    ]
+  },
+  {
+    "id": "life_9",
+    "name": "Con gái phường dệt",
+    "desc": "Sợi tơ cuối cùng quấn lấy cổ tay ngươi.",
+    "cost": 0,
+    "stats": {
+      "khi_van": 2,
+      "than_thuc": 1
+    },
+    "linhThach": 62,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_9"
+    ]
+  },
+  {
+    "id": "life_10",
+    "name": "Tiểu nhị trà lâu",
+    "desc": "Vị khách vô hình để quên một chén trà nóng.",
+    "cost": 0,
+    "stats": {
+      "can_co": 2,
+      "nhuc_than": 1
+    },
+    "linhThach": 65,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_10"
+    ]
+  },
+  {
+    "id": "life_11",
+    "name": "Tạp dịch đạo quán",
+    "desc": "Trong lúc quét sân ngươi thấy vết kiếm dưới rêu.",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 2,
+      "than_phap": 1
+    },
+    "linhThach": 68,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_11"
+    ]
+  },
+  {
+    "id": "life_12",
+    "name": "Thợ lặn tìm châu",
+    "desc": "Một tiếng hát cất lên từ đáy giếng mặn.",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 2,
+      "khi_van": 1
+    },
+    "linhThach": 71,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_12"
+    ]
+  },
+  {
+    "id": "life_13",
+    "name": "Người vẽ địa đồ",
+    "desc": "Trên bản đồ vừa hiện ra ngọn núi thứ chín.",
+    "cost": 0,
+    "stats": {
+      "than_phap": 2,
+      "can_co": 1
+    },
+    "linhThach": 74,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_13"
+    ]
+  },
+  {
+    "id": "life_14",
+    "name": "Tù nhân vượt ngục",
+    "desc": "Người cùng buồng đưa ngươi chiếc chìa khóa cuối.",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 2,
+      "than_thuc": 1
+    },
+    "linhThach": 77,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_14"
+    ]
+  },
+  {
+    "id": "life_15",
+    "name": "Hậu duệ vương triều",
+    "desc": "Ấn ngọc vỡ làm đôi vào ngày đăng cơ.",
+    "cost": 0,
+    "stats": {
+      "khi_van": 2,
+      "nhuc_than": 1
+    },
+    "linhThach": 80,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_15"
+    ]
+  },
+  {
+    "id": "life_16",
+    "name": "Kẻ hái nấm",
+    "desc": "Đám nấm xanh mọc thành hàng chữ cổ.",
+    "cost": 0,
+    "stats": {
+      "can_co": 2,
+      "than_phap": 1
+    },
+    "linhThach": 83,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_16"
+    ]
+  },
+  {
+    "id": "life_17",
+    "name": "Người bắt rắn",
+    "desc": "Con rắn bạc mang vết sẹo giống hệt ngươi.",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 2,
+      "ngo_tinh": 1
+    },
+    "linhThach": 86,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_17"
+    ]
+  },
+  {
+    "id": "life_18",
+    "name": "Gánh hát rong",
+    "desc": "Đêm diễn cuối, hàng ghế trống bỗng vang tiếng vỗ tay.",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 2,
+      "can_co": 1
+    },
+    "linhThach": 89,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_18"
+    ]
+  },
+  {
+    "id": "life_19",
+    "name": "Thợ khắc bia",
+    "desc": "Tên ngươi xuất hiện trên tấm bia không chữ.",
+    "cost": 0,
+    "stats": {
+      "than_phap": 2,
+      "than_thuc": 1
+    },
+    "linhThach": 92,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_19"
+    ]
+  },
+  {
+    "id": "life_20",
+    "name": "Con nhà làm muối",
+    "desc": "Ruộng muối kết tinh thành một tấm gương.",
+    "cost": 20,
+    "stats": {
+      "ngo_tinh": 2,
+      "nhuc_than": 1
+    },
+    "linhThach": 95,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_20"
+    ]
+  },
+  {
+    "id": "life_21",
+    "name": "Học đồ trận pháp",
+    "desc": "Trận hộ thành lệch mất một mắt trận.",
+    "cost": 20,
+    "stats": {
+      "khi_van": 2,
+      "than_phap": 1
+    },
+    "linhThach": 98,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_21"
+    ]
+  },
+  {
+    "id": "life_22",
+    "name": "Người ngủ trong băng",
+    "desc": "Tỉnh dậy sau trăm năm, ngươi thấy một hạt giống còn ấm.",
+    "cost": 20,
+    "stats": {
+      "can_co": 2,
+      "ngo_tinh": 1
+    },
+    "linhThach": 101,
+    "startLocation": "that_huyen",
+    "flags": [
+      "life_22"
+    ]
+  },
+  {
+    "id": "life_23",
+    "name": "Kẻ mang huyết yêu",
+    "desc": "Trăng tròn soi bóng một đôi sừng trên vách.",
+    "cost": 20,
+    "stats": {
+      "than_thuc": 2,
+      "khi_van": 1
+    },
+    "linhThach": 104,
+    "startLocation": "gia_nguyen",
+    "flags": [
+      "life_23"
+    ]
+  }
+]

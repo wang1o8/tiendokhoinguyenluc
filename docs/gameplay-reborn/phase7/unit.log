@@ -1,0 +1,53 @@
+
+> tien-do-khoi-nguyen-luc@1.0.0 test
+> vitest run
+
+
+ RUN  v3.2.7 D:/idle
+
+ ✓ tests/unit/orchestra-data.test.ts (3 tests) 261ms
+ ✓ tests/unit/save_offline.test.ts (3 tests) 78ms
+ ✓ tests/unit/combat_crafting.test.ts (10 tests) 136ms
+ ✓ tests/unit/cultivation.test.ts (14 tests) 246ms
+ ✓ tests/unit/challenger_probes.test.ts (18 tests) 900ms
+   ✓ Probe 6: Long-Run Simulation & Bounded Buffer Stress > runs 2,000 continuous combat + cultivation ticks with bounded EventBus (<=250) and finite numbers  614ms
+ ✓ tests/unit/formulas.test.ts (50 tests) 1316ms
+   ✓ Cultivation Exp Speed & Yunqi Crit Distribution > rolls Yunqi multipliers {1, 2, 5, 10} matching weighted distribution (60/30/8/2%, EV ~1.8)  1126ms
+ ✓ tests/unit/tutien.test.ts (4 tests) 109ms
+ ✓ tests/unit/kin.test.ts (5 tests) 131ms
+ ✓ tests/unit/workshop.test.ts (10 tests) 137ms
+ ✓ tests/unit/world.test.ts (4 tests) 173ms
+ ✓ tests/unit/expedition.test.ts (3 tests) 352ms
+ ✓ tests/unit/heaven.test.ts (9 tests) 451ms
+ ✓ tests/unit/river.test.ts (3 tests) 1081ms
+   ✓ ensures a path with loot and rejects replays and teleportation  467ms
+   ✓ both seals are distinct, require planning and cannot be farmed  597ms
+ ✓ tests/unit/khoi.test.ts (10 tests) 1186ms
+ ✓ tests/unit/dossier.test.ts (6 tests) 1499ms
+   ✓ all seven trades finish as mortals and descendants dispose of each asset once  670ms
+ ✓ tests/unit/duel.test.ts (3 tests) 223ms
+ ✓ tests/unit/khoi-progress.test.ts (3 tests) 343ms
+ ✓ tests/unit/dao.test.ts (10 tests) 389ms
+ ✓ tests/unit/presentation.test.ts (4 tests) 47ms
+ ✓ tests/unit/story.test.ts (6 tests) 36ms
+ ✓ tests/unit/content-settings.test.ts (2 tests) 26ms
+ ✓ tests/unit/first-journey.test.ts (3 tests) 23ms
+stdout | tests/unit/orchestra.test.ts > ben_song_khong_ten · eight filters, all scenes and endings
+ben_song_khong_ten 48 6 10 []
+
+stdout | tests/unit/orchestra.test.ts > muoi_ba_tieng_mo · eight filters, all scenes and endings
+muoi_ba_tieng_mo 55 15 16 []
+
+stdout | tests/unit/orchestra.test.ts > viet_quoc_phong_hoa · eight filters, all scenes and endings
+viet_quoc_phong_hoa 43 9 12 []
+
+ ✓ tests/unit/orchestra.test.ts (4 tests) 19983ms
+   ✓ ben_song_khong_ten · eight filters, all scenes and endings  12991ms
+   ✓ muoi_ba_tieng_mo · eight filters, all scenes and endings  4442ms
+   ✓ viet_quoc_phong_hoa · eight filters, all scenes and endings  2516ms
+
+ Test Files  23 passed (23)
+      Tests  187 passed (187)
+   Start at  00:30:47
+   Duration  37.61s (transform 19.01s, setup 0ms, collect 88.22s, tests 29.13s, environment 234.45s, prepare 42.31s)
+

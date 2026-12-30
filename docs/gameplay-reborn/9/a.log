@@ -1,0 +1,10 @@
+
+ RUN  v3.2.7 D:/idle
+
+ ✓ tests/unit/nghe.test.ts (4 tests) 27ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  14:14:08
+   Duration  6.94s (transform 788ms, setup 0ms, collect 1.57s, tests 27ms, environment 3.56s, prepare 594ms)
+

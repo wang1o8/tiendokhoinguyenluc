@@ -1,0 +1,825 @@
+[
+  {
+    "id": "ev_son_thon",
+    "arc": "main",
+    "title": "Xóm Nhỏ Dưới Chân Núi",
+    "locationId": "that_huyen",
+    "once": true,
+    "minAge": 10,
+    "text": "Mái tranh đen kịt sương sớm, trong thôn đồn rằng Thất Huyền Môn ở trấn trên đang chiêu nhận đệ tử. Trước khi rời đi, ngươi muốn làm gì để chuẩn bị hành trang?",
+    "choices": [
+      {
+        "text": "Lên sườn núi hái dược thảo bán lấy lộ phí",
+        "subText": "Gieo d20 Khí Vận (DC 11)",
+        "check": {
+          "stat": "khi_van",
+          "dc": 11
+        },
+        "pass": {
+          "text": "Dưới khe đá âm u, ngươi nhặt được một chiếc bình nhỏ màu xanh xỉn cùng vài gốc linh thảo!",
+          "flags": [
+            "has_bottle"
+          ],
+          "items": [
+            "chuong_thien_binh",
+            "linh_thao"
+          ],
+          "linhThach": 60,
+          "stats": {
+            "khi_van": 1
+          }
+        },
+        "crit": {
+          "text": "Cơ duyên nghịch thiên! Ngoài chiếc bình nhỏ màu xanh, ngươi còn phát hiện một gốc linh chi trăm năm và Thiên Mệnh Phù.",
+          "flags": [
+            "has_bottle"
+          ],
+          "items": [
+            "chuong_thien_binh",
+            "linh_thao",
+            "thien_menh_phu"
+          ],
+          "linhThach": 140,
+          "stats": {
+            "khi_van": 2
+          }
+        },
+        "fail": {
+          "text": "Ngươi chỉ tìm được ít củi khô và dược thảo thường, bán lấy vài đồng lộ phí.",
+          "linhThach": 25
+        },
+        "fumble": {
+          "text": "Trượt chân ngã xuống sườn dốc, trầy xước khắp người nhưng vẫn giữ được mạng.",
+          "hp": -25,
+          "stats": {
+            "nhuc_than": 1
+          }
+        }
+      },
+      {
+        "text": "Khổ luyện thân thể suốt mùa để vượt bài thi võ",
+        "pass": {
+          "text": "Gân cốt thêm săn chắc, tâm trí kiên định.",
+          "stats": {
+            "nhuc_than": 1,
+            "can_co": 1
+          },
+          "tuVi": 25
+        }
+      },
+      {
+        "text": "Hỏi thăm người đi đường về quy tắc Thất Huyền Môn",
+        "subText": "Gieo d20 Thần Thức (DC 10)",
+        "check": {
+          "stat": "than_thuc",
+          "dc": 10
+        },
+        "pass": {
+          "text": "Ngươi nắm rõ tâm tính các trưởng lão và nhận được một lá bùa hộ thân.",
+          "stats": {
+            "than_thuc": 1,
+            "ngo_tinh": 1
+          },
+          "rep": {
+            "giang_ho": 5
+          },
+          "items": [
+            "kim_tuy_dan"
+          ]
+        },
+        "fail": {
+          "text": "Chuyện đồn thổi nhiều mà thật chẳng bao nhiêu, nhưng ngươi cũng mở mang tầm mắt.",
+          "rep": {
+            "giang_ho": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ev_that_huyen_test",
+    "arc": "main",
+    "title": "Khảo Hạch Thất Huyền Môn",
+    "locationId": "that_huyen",
+    "once": true,
+    "minAge": 11,
+    "npcName": "Mặc Đại Phu",
+    "npcImg": "/assets/npcs/2001001.webp",
+    "text": "Trước bàn khảo hạch, một lão đại phu ánh mắt sâu thẳm nhìn chằm chằm vào đôi tay và linh căn của ngươi. \"Trẻ nhỏ, có muốn theo lão phu học y và nội công không?\"",
+    "choices": [
+      {
+        "text": "Vận lực chứng tỏ thiên tư vượt trội",
+        "subText": "Gieo d20 Căn Cơ (DC 12)",
+        "check": {
+          "stat": "can_co",
+          "dc": 12
+        },
+        "pass": {
+          "text": "Mặc đại phu khẽ mỉm cười, trực tiếp thu ngươi vào Thần Thủ Cốc làm đệ tử nội môn.",
+          "flags": [
+            "t7_member"
+          ],
+          "tuVi": 45,
+          "linhThach": 50,
+          "rep": {
+            "giang_ho": 8
+          }
+        },
+        "fail": {
+          "text": "Lão hơi thất vọng, nhưng vẫn giữ ngươi làm tạp dịch bên cạnh.",
+          "flags": [
+            "t7_member",
+            "t7_servant"
+          ],
+          "tuVi": 20
+        }
+      },
+      {
+        "text": "Giấu bớt thực lực, chỉ lộ ba phần ngoan ngoãn",
+        "subText": "Gieo d20 Thần Thức (DC 11)",
+        "check": {
+          "stat": "than_thuc",
+          "dc": 11
+        },
+        "pass": {
+          "text": "Sự cẩn trọng của ngươi qua mắt được lão. Ngươi yên ổn vào cốc âm thầm tu luyện.",
+          "flags": [
+            "t7_member",
+            "hide_power"
+          ],
+          "stats": {
+            "than_thuc": 1
+          },
+          "tuVi": 35
+        },
+        "fail": {
+          "text": "Lão nheo mắt cười nhạt: \"Ranh con này cũng biết tính toán đấy.\"",
+          "flags": [
+            "t7_member"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "ev_lephi_duel",
+    "arc": "main",
+    "title": "Luận Võ Cùng Lệ Phi Vũ",
+    "locationId": "that_huyen",
+    "once": true,
+    "needFlags": [
+      "t7_member"
+    ],
+    "npcName": "Lệ Phi Vũ",
+    "npcImg": "/assets/npcs/2002001.webp",
+    "text": "Thiếu niên áo đen Lệ Phi Vũ chặn ngươi dưới rừng trúc. \"Nghe nói ngươi mới vào Thần Thủ Cốc? Tiếp ta ba chiêu xem nào!\"",
+    "choices": [
+      {
+        "text": "Ứng chiến ngay (Vào chiến đấu theo lượt)",
+        "pass": {
+          "text": "Ngươi siết chặt quyền, đón chiêu của Lệ Phi Vũ!",
+          "combat": "le_phi_vu"
+        }
+      },
+      {
+        "text": "Mời hắn một vò rượu ngon, bàn chuyện giang hồ",
+        "subText": "Gieo d20 Khí Vận (DC 10)",
+        "check": {
+          "stat": "khi_van",
+          "dc": 10
+        },
+        "pass": {
+          "text": "Lệ Phi Vũ cười sảng khoái, từ đó coi ngươi như huynh đệ chí cốt.",
+          "flags": [
+            "lephi_friend"
+          ],
+          "rep": {
+            "giang_ho": 10
+          },
+          "stats": {
+            "khi_van": 1
+          }
+        },
+        "fail": {
+          "text": "Hắn lắc đầu chê ngươi nhát gan rồi quay đi.",
+          "rep": {
+            "giang_ho": -2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ev_mo_betray",
+    "arc": "main",
+    "title": "Đêm Đoạt Xá Ở Thần Thủ Cốc",
+    "locationId": "that_huyen",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "t7_member"
+    ],
+    "npcName": "Mặc Đại Phu",
+    "npcImg": "/assets/npcs/2001001.webp",
+    "text": "Đèn dầu chập chờn, trận pháp khóa chặt cửa phòng. Mặc đại phu cười khàn: \"Trường Xuân Công ngươi luyện xong chưa? Thân thể này... lão phu xin nhận!\"",
+    "choices": [
+      {
+        "text": "Dùng Tiểu Lục Bình phá giải trận pháp",
+        "req": [
+          {
+            "flag": "has_bottle",
+            "label": "Cần Tiểu Lục Bình"
+          }
+        ],
+        "pass": {
+          "text": "Ánh sáng lục bích bùng phát, phá vỡ cấm chế! Lão hộc máu tháo chạy, ngươi đoạt lại đan dược và bí kíp.",
+          "flags": [
+            "mo_defeated"
+          ],
+          "linhThach": 200,
+          "tuVi": 120,
+          "items": [
+            "hoang_long_dan",
+            "thien_menh_phu"
+          ],
+          "stats": {
+            "than_thuc": 1,
+            "can_co": 1
+          }
+        }
+      },
+      {
+        "text": "Liều mạng chiến đấu sinh tử",
+        "pass": {
+          "text": "Ngươi vận hết linh lực, nghênh chiến Mặc đại phu!",
+          "combat": "moc_dai_phu"
+        }
+      },
+      {
+        "text": "Thả ám khí rồi phá cửa đào tẩu",
+        "subText": "Gieo d20 Thân Pháp (DC 13)",
+        "check": {
+          "stat": "than_phap",
+          "dc": 13
+        },
+        "pass": {
+          "text": "Ngươi thoát thân trong gang tấc, rời bỏ Thất Huyền Môn hướng về Gia Nguyên Thành.",
+          "flags": [
+            "mo_escaped"
+          ],
+          "stats": {
+            "than_phap": 1
+          },
+          "tuVi": 50
+        },
+        "fail": {
+          "text": "Bị trận pháp phản phệ, ngươi trọng thương nhưng vẫn phải đánh sinh tử!",
+          "hp": -35,
+          "combat": "moc_dai_phu"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ev_thai_nhac_meet",
+    "arc": "main",
+    "title": "Thăng Tiên Đại Hội Việt Quốc",
+    "once": true,
+    "minStage": 2,
+    "text": "Thái Nhạc Sơn Mạch mây mù cuộn trào. Thất Đại Tông Môn Việt Quốc mở đại hội tuyển chọn đệ tử. Cơ hội thoát kiếp tán tu đã tới!",
+    "choices": [
+      {
+        "text": "Tham gia tỉ thí giành lệnh bài Hoàng Phong Cốc",
+        "subText": "Gieo d20 Ngộ Tính (DC 12)",
+        "check": {
+          "stat": "ngo_tinh",
+          "dc": 12
+        },
+        "pass": {
+          "text": "Ngươi thắng liên tiếp hai trận, thuận lợi ghi danh Hoàng Phong Cốc và nhận Trúc Cơ Đan.",
+          "flags": [
+            "viet_quoc_disciple"
+          ],
+          "rep": {
+            "chinh": 15
+          },
+          "items": [
+            "truc_co_dan"
+          ],
+          "linhThach": 120
+        },
+        "fail": {
+          "text": "Không lọt top đầu, nhưng ngươi vẫn đổi được linh thạch và kinh nghiệm.",
+          "rep": {
+            "chinh": 6,
+            "giang_ho": 5
+          },
+          "tuVi": 75
+        }
+      },
+      {
+        "text": "Đứng ngoài kết giao tán tu, thu thập tình báo",
+        "pass": {
+          "text": "Ngươi làm quen nhiều tán tu, nâng cao danh tiếng giang hồ.",
+          "rep": {
+            "giang_ho": 12
+          },
+          "linhThach": 90,
+          "stats": {
+            "khi_van": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ev_huyet_sac",
+    "arc": "main",
+    "title": "Huyết Sắc Cấm Địa",
+    "once": true,
+    "minStage": 2,
+    "locationId": "duoc_coc",
+    "npcName": "Nam Cung Uyển",
+    "npcImg": "/assets/npcs/2004001.webp",
+    "text": "Màn sương đỏ rực bao phủ cấm địa. Trước cửa hang cổ, một nữ tu áo trắng Yểm Nguyệt Tông đang giao tranh cùng Mặc Giao Thú hộ dược.",
+    "choices": [
+      {
+        "text": "Hiệp trợ Nam Cung Uyển trảm yêu",
+        "pass": {
+          "text": "Ngươi lao vào chiến trận, đối mặt Mặc Giao Thú!",
+          "combat": "yeu_thu_cam_dia"
+        }
+      },
+      {
+        "text": "Âm thầm hái trộm linh dược rồi rút lui",
+        "subText": "Gieo d20 Thân Pháp (DC 13)",
+        "check": {
+          "stat": "than_phap",
+          "dc": 13
+        },
+        "pass": {
+          "text": "Ngươi thu được hai gốc linh thảo trăm năm cùng Trúc Cơ Đan mà không ai hay biết.",
+          "items": [
+            "truc_co_dan",
+            "linh_thao"
+          ],
+          "rep": {
+            "ma": 6
+          }
+        },
+        "fail": {
+          "text": "Mặc Giao Thú nổi giận quật đuôi trúng ngươi!",
+          "hp": -55
+        }
+      }
+    ]
+  },
+  {
+    "id": "ev_loan_tinh_hai",
+    "arc": "main",
+    "title": "Cổ Truyền Tống Trận Tới Ngoại Hải",
+    "once": true,
+    "minStage": 3,
+    "text": "Việt Quốc đại chiến Chính Ma bùng nổ! Dưới lòng đất lộ ra một cổ truyền tống trận bị phong bụi. Phía bên kia là Loạn Tinh Hải rộng lớn vô biên.",
+    "choices": [
+      {
+        "text": "Kích hoạt trận pháp tới Loạn Tinh Hải",
+        "subText": "Gieo d20 Thần Thức (DC 13)",
+        "check": {
+          "stat": "than_thuc",
+          "dc": 13
+        },
+        "pass": {
+          "text": "Trận pháp phát sáng! Ngươi đặt chân tới ngoại hải, nhận được Đại Na Di Lệnh và tu vi tăng mạnh.",
+          "flags": [
+            "entered_star_sea"
+          ],
+          "items": [
+            "dai_na_di_lenh"
+          ],
+          "tuVi": 240,
+          "linhThach": 250
+        },
+        "fail": {
+          "text": "Không gian chấn động khiến ngươi tổn hao tinh lực, nhưng vẫn tới nơi an toàn.",
+          "flags": [
+            "entered_star_sea"
+          ],
+          "spirit": -25,
+          "tuVi": 120
+        }
+      },
+      {
+        "text": "Ở lại tham chiến Chính Ma kiếm chiến công",
+        "subText": "Gieo d20 Nhục Thân (DC 13)",
+        "check": {
+          "stat": "nhuc_than",
+          "dc": 13
+        },
+        "pass": {
+          "text": "Ngươi chém giết ma tu, lập đại công, được ban thưởng hậu hĩnh.",
+          "rep": {
+            "chinh": 20,
+            "ma": -10
+          },
+          "linhThach": 300,
+          "tuVi": 200
+        },
+        "fail": {
+          "text": "Vòng vây quá dày, ngươi trọng thương mới thoát được.",
+          "hp": -70,
+          "rep": {
+            "chinh": 8
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ev_hoa_than_trib",
+    "arc": "main",
+    "title": "Hóa Thần Thiên Kiếp",
+    "once": true,
+    "minStage": 5,
+    "npcName": "Tâm Ma",
+    "npcImg": "/assets/npcs/2008001.webp",
+    "text": "Mây đen cuộn kín chín tầng trời. Khi Nguyên Anh bắt đầu hóa thần, chấp niệm cả đời tụ thành Tâm Ma Hóa Thân chặn trước đạo lộ của ngươi!",
+    "choices": [
+      {
+        "text": "Rút kiếm nghênh chiến Tâm Ma Hóa Thân",
+        "pass": {
+          "text": "Lôi quang xé toạc bầu trời, trận chiến quyết định cảnh giới Hóa Thần bắt đầu!",
+          "combat": "thien_kiep_ao_anh"
+        }
+      },
+      {
+        "text": "Dùng đạo tâm kiên định hóa giải (Gieo d20)",
+        "subText": "Gieo d20 Ngộ Tính (DC 16)",
+        "check": {
+          "stat": "ngo_tinh",
+          "dc": 16
+        },
+        "pass": {
+          "text": "Tâm cảnh sáng như gương, tâm ma tự vỡ vụn! Ngươi đột phá Hóa Thần.",
+          "flags": [
+            "hoa_than_ok"
+          ],
+          "tuVi": 550,
+          "stats": {
+            "ngo_tinh": 2,
+            "than_thuc": 2
+          }
+        },
+        "fail": {
+          "text": "Chấp niệm quá sâu! Tâm ma lao tới buộc ngươi phải giao chiến.",
+          "combat": "thien_kiep_ao_anh"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ev_break_world",
+    "arc": "sect",
+    "title": "Phá Vỡ Tiểu Thế Giới",
+    "once": true,
+    "minStage": 9,
+    "text": "Đại thiên kiếp qua đi, ngươi nhìn thấy bức màn mỏng manh của tiểu thế giới rạn nứt. Phía ngoài là chư thiên vạn giới, hai cánh cổng song song đang phát sáng gọi tên ngươi.",
+    "choices": [
+      {
+        "text": "Vượt thiên môn, phi thăng Tiên Giới",
+        "pass": {
+          "text": "Thân hóa một vệt sáng giữa trời.",
+          "die": "e_ascend"
+        }
+      },
+      {
+        "text": "Bước vào Nghịch Thiên Chi Môn (Tuyến Tiên Nghịch)",
+        "pass": {
+          "text": "Hào quang xám trắng nuốt lấy thân ảnh ngươi...",
+          "die": "e_gate_nghich"
+        }
+      },
+      {
+        "text": "Bước vào Bách Luyện Chi Môn (Tuyến Bách Luyện Thành Tiên)",
+        "pass": {
+          "text": "Biển lửa rèn đạo mở ra trước mắt...",
+          "die": "e_gate_bailuyen"
+        }
+      },
+      {
+        "text": "Ở lại trấn thủ Linh Giới",
+        "pass": {
+          "text": "Ngươi quay lưng lại với vết nứt, tọa trấn Thiên Uyên Thành.",
+          "die": "e_stay_linh_gioi"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ex_herb_cave",
+    "arc": "explore",
+    "title": "Sơn Động Dược Thảo",
+    "text": "Một khe núi phủ đầy sương mù lộ ra hang đá nhỏ. Bên trong thoang thoảng mùi linh dược chín muồi.",
+    "weight": 1.4,
+    "choices": [
+      {
+        "text": "Dùng thần thức dò cấm chế rồi hái thuốc",
+        "subText": "Gieo d20 Thần Thức (DC 11)",
+        "check": {
+          "stat": "than_thuc",
+          "dc": 11
+        },
+        "pass": {
+          "text": "Ngươi tháo gỡ trận pháp nhỏ, hái được linh thảo nguyên vẹn!",
+          "items": [
+            "linh_thao"
+          ],
+          "tuVi": 35,
+          "linhThach": 45
+        },
+        "crit": {
+          "text": "Đại thu hoạch! Trong hang có cả Hoàng Long Đan lẫn Thiên Mệnh Phù cổ nhân để lại.",
+          "items": [
+            "hoang_long_dan",
+            "thien_menh_phu"
+          ],
+          "tuVi": 70,
+          "linhThach": 90
+        },
+        "fail": {
+          "text": "Chạm phải trận pháp khí độc, bị thương nhẹ.",
+          "hp": -22
+        }
+      },
+      {
+        "text": "Ngồi ngay cửa hang hấp thu linh khí dư thừa",
+        "pass": {
+          "text": "Linh khí thuần khiết giúp tu vi tăng thêm một ít.",
+          "tuVi": 30,
+          "spirit": 15
+        }
+      }
+    ]
+  },
+  {
+    "id": "ex_bandits",
+    "arc": "explore",
+    "title": "Sơn Tặc Chặn Đường",
+    "text": "Từ sau rặng thông, mấy tên đạo tặc cầm đao nhảy ra: \"Muốn qua đường, để lại túi linh thạch!\"",
+    "maxStage": 3,
+    "weight": 1.3,
+    "choices": [
+      {
+        "text": "Đánh tới cùng",
+        "pass": {
+          "text": "Ngươi rút binh khí nghênh chiến!",
+          "combat": "son_tac"
+        }
+      },
+      {
+        "text": "Dùng lời lẽ và uy thế dọa chúng",
+        "subText": "Gieo d20 Khí Vận (DC 12)",
+        "check": {
+          "stat": "khi_van",
+          "dc": 12
+        },
+        "pass": {
+          "text": "Chúng tưởng ngươi là đệ tử nội môn đại phái, vội vàng quỳ xin tha rồi bỏ chạy.",
+          "rep": {
+            "giang_ho": 5
+          },
+          "tuVi": 25
+        },
+        "fail": {
+          "text": "Chúng không tin, xông lên đánh!",
+          "combat": "son_tac"
+        }
+      },
+      {
+        "text": "Ném 40 linh thạch giải quyết nhanh",
+        "req": [
+          {
+            "minLinhThach": 40,
+            "label": "Cần 40 Linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Tiền đi thay người, ngươi bình an rời đi.",
+          "linhThach": -40
+        }
+      }
+    ]
+  },
+  {
+    "id": "ex_ma_tu",
+    "arc": "explore",
+    "title": "Ma Tu Đoạt Bảo",
+    "text": "Một bóng đen bay lướt qua rồi dừng lại trước mặt ngươi, khí tức lạnh lẽo từ Quỷ Linh Môn.",
+    "minStage": 2,
+    "weight": 1.1,
+    "choices": [
+      {
+        "text": "Nghênh chiến ma tu",
+        "pass": {
+          "text": "Ngươi lập tức tế pháp khí giao chiến!",
+          "combat": "ma_tu_tan"
+        }
+      },
+      {
+        "text": "Cải trang tán tu, chia lợi để tránh xung đột",
+        "subText": "Gieo d20 Ngộ Tính (DC 13)",
+        "check": {
+          "stat": "ngo_tinh",
+          "dc": 13
+        },
+        "pass": {
+          "text": "Ngươi nói vài mật ngữ giang hồ, gã ma tu gật đầu cho đi và còn trao chút tin tức.",
+          "rep": {
+            "ma": 6
+          },
+          "tuVi": 45
+        },
+        "fail": {
+          "text": "Gã cười gằn nhận ra ngươi nói dối!",
+          "combat": "ma_tu_tan"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ex_moon_epiphany",
+    "arc": "explore",
+    "title": "Minh Nguyệt Đốn Ngộ",
+    "text": "Đêm trăng tròn sáng vằng vặc, tiếng suối róc rách bên vách đá khiến tâm cảnh ngươi bỗng lắng đọng lạ thường.",
+    "weight": 1,
+    "choices": [
+      {
+        "text": "Tĩnh tọa ngộ đạo tới bình minh",
+        "subText": "Gieo d20 Ngộ Tính (DC 12)",
+        "check": {
+          "stat": "ngo_tinh",
+          "dc": 12
+        },
+        "pass": {
+          "text": "Một tia linh quang lóe sáng trong thức hải! Ngộ tính và tu vi đều tăng.",
+          "stats": {
+            "ngo_tinh": 1
+          },
+          "tuVi": 95,
+          "spirit": 25
+        },
+        "fail": {
+          "text": "Gió lạnh thổi qua khiến ngươi phân tâm, nhưng tinh thần cũng sảng khoái hơn.",
+          "spirit": 20,
+          "tuVi": 25
+        }
+      },
+      {
+        "text": "Ôn luyện thân pháp dưới ánh trăng",
+        "pass": {
+          "text": "Bước chân nhẹ nhàng hơn trước nhiều.",
+          "stats": {
+            "than_phap": 1
+          },
+          "tuVi": 35
+        }
+      }
+    ]
+  },
+  {
+    "id": "ex_tomb",
+    "arc": "explore",
+    "title": "Cổ Tu Di Phủ",
+    "text": "Bên sườn núi sạt lở lộ ra cánh cửa đá khắc cổ phù. Có vẻ là động phủ của một vị tán tu đã tọa hóa.",
+    "minStage": 2,
+    "weight": 0.9,
+    "choices": [
+      {
+        "text": "Mạnh tay phá cấm chế vào trong",
+        "subText": "Gieo d20 Nhục Thân (DC 13)",
+        "check": {
+          "stat": "nhuc_than",
+          "dc": 13
+        },
+        "pass": {
+          "text": "Cửa đá vỡ toang! Bên trong còn nguyên túi trữ vật của tiền nhân.",
+          "linhThach": 160,
+          "items": [
+            "hoang_long_dan"
+          ],
+          "tuVi": 60
+        },
+        "fail": {
+          "text": "Cấm chế nổ tung khiến ngươi bị thương.",
+          "hp": -40
+        }
+      },
+      {
+        "text": "Cúng bái tiền bối trước khi tìm kiếm",
+        "subText": "Gieo d20 Khí Vận (DC 11)",
+        "check": {
+          "stat": "khi_van",
+          "dc": 11
+        },
+        "pass": {
+          "text": "Bàn thờ tự mở ra ngăn bí mật, để lại Định Nhan Đan kéo dài thọ nguyên!",
+          "items": [
+            "dinh_nhan_dan"
+          ],
+          "rep": {
+            "chinh": 5
+          }
+        },
+        "fail": {
+          "text": "Không có gì xảy ra, nhưng đạo tâm thêm yên tĩnh.",
+          "spirit": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "ex_wandering_merchant",
+    "arc": "market",
+    "title": "Thương Nhân Quỷ Thị",
+    "text": "Một lão già đội nón lá trải tấm vải đen ven đường. \"Khách quan có muốn thử vận may mua Thiên Mệnh Phù hay đan dược hiếm không?\"",
+    "weight": 1,
+    "choices": [
+      {
+        "text": "Mua Thiên Mệnh Phù (70 Linh thạch)",
+        "req": [
+          {
+            "minLinhThach": 70,
+            "label": "Cần 70 Linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Ngươi thu được một lá Thiên Mệnh Phù để gieo lại xúc xắc khi hiểm nguy!",
+          "linhThach": -70,
+          "rerollToken": 1
+        }
+      },
+      {
+        "text": "Mua Hoàng Long Đan (40 Linh thạch)",
+        "req": [
+          {
+            "minLinhThach": 40,
+            "label": "Cần 40 Linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Ngươi nhận được Hoàng Long Đan chính tông.",
+          "linhThach": -40,
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Mặc cả xem có hàng gì bí ẩn",
+        "subText": "Gieo d20 Khí Vận (DC 12)",
+        "check": {
+          "stat": "khi_van",
+          "dc": 12
+        },
+        "pass": {
+          "text": "Lão cười ha ha, tặng không ngươi một viên Kim Tủy Hoàn làm quen.",
+          "items": [
+            "kim_tuy_dan"
+          ],
+          "linhThach": 30
+        },
+        "fail": {
+          "text": "Lão phất tay áo bỏ đi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ex_retire",
+    "arc": "explore",
+    "title": "Ý Niệm Quy Ẩn",
+    "text": "Nhiều năm bôn ba, thấy không ít đồng đạo vẫn lạc dưới đao kiếm. Thoáng qua trong đầu ngươi ý nghĩ buông kiếm về làng sống đời bình dị.",
+    "minAge": 45,
+    "maxStage": 4,
+    "weight": 0.4,
+    "choices": [
+      {
+        "text": "Giữ vững đạo tâm, tiếp tục tiên lộ",
+        "pass": {
+          "text": "Ánh mắt ngươi sáng rực. Chưa thấy trường sinh, há có thể quay đầu!",
+          "stats": {
+            "can_co": 1
+          },
+          "tuVi": 50
+        }
+      },
+      {
+        "text": "Quy ẩn phàm trần (Kết thúc hành trình)",
+        "pass": {
+          "text": "Ngươi cởi bỏ đạo bào, trở về bên khói bếp bình yên.",
+          "die": "e_retire"
+        }
+      }
+    ]
+  }
+]

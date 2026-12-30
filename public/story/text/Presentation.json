@@ -1,0 +1,22 @@
+{
+  "music": "Nhạc và âm cảnh",
+  "effects": "Âm thanh thao tác",
+  "motion": "Giảm chuyển động",
+  "desc": "Tắt hiệu ứng chớp, rung và chuyển cảnh. Game cũng theo thiết lập giảm chuyển động của thiết bị.",
+  "crit": "Bạo kích",
+  "dodge": "Né đòn",
+  "major": "Phá cảnh",
+  "minor": "Tinh tiến",
+  "fail": "Khí mạch nghịch hành",
+  "win": "Toàn thắng",
+  "loss": "Bại trận",
+  "miss": "Trượt",
+  "journey": "Đã đến",
+  "shield": "Hộ thân",
+  "strike": "Xuất chiêu",
+  "forge": "Tế luyện thành công",
+  "bond": "Kết khế thành công",
+  "cultivate": "Tu vi",
+  "gift": "Di sản",
+  "critical": "Bạo kích!"
+}

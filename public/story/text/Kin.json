@@ -1,0 +1,120 @@
+{
+  "title": "Nhân duyên",
+  "line": "Gia phả",
+  "home": "Động phủ",
+  "rank": "Thân phận",
+  "sect": [
+    "Ngoại môn",
+    "Nội môn",
+    "Chấp sự",
+    "Trưởng lão"
+  ],
+  "promote": "Xin thăng chức",
+  "credit": "cống hiến",
+  "season": "mùa",
+  "year": "Năm",
+  "ready": "Tri kỷ",
+  "love": "Kết làm đạo lữ",
+  "adopt": "Nhận con nuôi",
+  "child": "Con nuôi",
+  "age": "tuổi",
+  "build": "Dựng động phủ",
+  "heir": "Nối gia phả",
+  "stranger": "Người ngoài",
+  "choose": "Duyên tiền kiếp",
+  "parent": "Đời trước",
+  "rest": "Khép lại một đời",
+  "confirm": "Khép lại cuộc đời này và ghi vào gia phả?",
+  "after": "Hậu truyện",
+  "years": "Niên đại",
+  "empty": "Chưa có đời trước.",
+  "elders": "Trưởng lão được thêm 15 linh thạch mỗi lần làm việc tông môn. Các bậc trước lần lượt thêm 5 và 10.",
+  "locked": "Đủ 18 tuổi và bật nội dung trưởng thành để kết duyên. Tri kỷ vẫn có thể cùng ngươi chăm sóc trẻ mồ côi.",
+  "family": "Đủ 18 tuổi, có tri kỷ và 40 linh thạch để nhận con nuôi.",
+  "cave": "Từ Luyện Khí, chọn nơi đang đứng để lưu một phần cơ nghiệp. Kiếp sau phải đích thân trở về.",
+  "return": "Tìm động phủ cũ tại",
+  "claim": "Mở hòm đá",
+  "donate": "Đem của cải lập nghĩa học",
+  "inherited": "Ấn gia truyền mở được ngăn bí mật. Nhận 90 linh thạch và 2 lần gieo lại.",
+  "found": "Sau ba lớp đá là một túi tiền và tấm bản đồ. Nhận 45 linh thạch và 1 lần gieo lại.",
+  "school": "Nhà học sáng đèn suốt mùa đông. Danh vọng giang hồ tăng 15, tâm ma giảm 10.",
+  "kinHint": "Kế thừa quan hệ gia đình và ấn mở hòm. Ngươi vẫn tự chọn tên cùng căn cơ.",
+  "outHint": "Mười năm sau, một đứa trẻ khác bước vào thế giới này. Dấu tích các đời trước vẫn còn.",
+  "waiting": "Không đủ thời gian hoặc đang vướng biến cố.",
+  "benefits": [
+    "Nhận 1 lần gieo lại.",
+    "Trị thương, hồi 30% sinh lực tối đa.",
+    "Giảm 8 tâm ma."
+  ],
+  "names": [
+    "A Nghiên",
+    "Lục Sơ",
+    "Tạ Vân"
+  ],
+  "roles": [
+    "Người chép địa chí",
+    "Y sư bến đò",
+    "Đệ tử giữ giới"
+  ],
+  "meet": "Gặp tại",
+  "talk": "Đến thăm",
+  "sectOnly": "Gia nhập tông môn để gặp",
+  "trust": "Tín nghĩa",
+  "people": [
+    [
+      "Nghiên đè một hòn đá lên góc giấy. Bản đồ của quan phủ vẽ sông đi thẳng qua nhà nàng. Nàng hỏi ngươi có dám cùng nàng đi đo lại bờ nước.",
+      "Cọc mốc cũ còn dấu dao. Nghiên lội xuống bùn, gỡ một chiếc giày trẻ nhỏ khỏi đầu cọc. Làng bị xóa tên, người vẫn ở đây.",
+      "Tờ địa chí mới đã in xong. Nghiên chừa một khoảng trắng ở bờ nam, nhờ ngươi viết vào đó tên từng nhà."
+    ],
+    [
+      "Lục Sơ đứng chặn đầu đò. Y cần một tay chèo để đưa người sốt sang bờ bên kia. Đám lái buôn giục ngươi mặc kệ.",
+      "Người bệnh tỉnh lại, đem hai đồng tiền đen trả công. Lục Sơ dùng cả hai mua một bát cháo, lặng lẽ bẻ đôi chiếc thìa tre.",
+      "Ba năm học thuốc, y vẫn chưa biết ghi giá một mạng người thế nào. Y giao ngươi giữ hòm thuốc, còn mình xuống bến chờ đò."
+    ],
+    [
+      "Tạ Vân đứng ngoài từ đường, tay cầm hai bản môn quy. Cùng một lỗi, nội môn phạt bổng, ngoại môn phế tu vi. Hắn muốn ngươi làm chứng.",
+      "Chấp sự đòi lại bản cũ. Tạ Vân biết ngươi đã thuộc từng dòng, bèn đưa lưng ra nhận roi trước sân.",
+      "Sáng nay hai tấm bia được đục lại. Tạ Vân xin thôi giữ giới. Lần đầu tiên ngươi thấy hắn cười mà không nhìn quanh."
+    ]
+  ],
+  "children": [
+    "An",
+    "Hoài",
+    "Tâm",
+    "Dư",
+    "Nguyệt",
+    "Kỳ"
+  ],
+  "epilogues": [
+    "Người giữ chìa khóa còn nhớ tiếng chân ngươi. Mỗi năm, họ mở cửa một lần để nắng hong khô những cuốn sách cũ.",
+    "Đứa trẻ từng ngủ bên bếp đã thuộc đường về nhà. Trên cây cột cửa, một vạch mực mới nằm cao hơn vạch cuối cùng ngươi để lại.",
+    "Môn đồ không dựng tượng. Họ giữ nguyên chiếc ghế trống trong buổi nghị sự đầu xuân.",
+    "Nơi hai người từng trú mưa, có người trồng một giàn hoa. Chẳng ai biết vì sao cứ đến ngày ấy lại có hai chén trà.",
+    "Một người ghé bến hỏi thăm ngươi. Người lái đò không biết tên, chỉ nhớ có lần thuyền đầy, ngươi đã nhường chỗ.",
+    "Mỗi năm vào đêm cuối đông, người ta thả đèn từ bến cũ. Đèn nào cũng mang tên một người từng được ngươi đưa về. Qua khúc ngoặt, cả dòng sông như một con đường sáng."
+  ],
+  "none": "Chưa đặt chân vào gia phả nào.",
+  "born": "Sinh năm",
+  "past": "Dòng đời",
+  "memory": "Lần cuối gặp",
+  "dead": "Đã khuất",
+  "visit": "Tìm lại dấu xưa",
+  "noTime": "Đã hết thời gian",
+  "ageLimit": "Người phàm đã qua đời, chỉ còn tên trong gia phả.",
+  "generation": "đời",
+  "gift": "Ân tình",
+  "money": "linh thạch",
+  "open": "Mở gia phả",
+  "result": "Một mùa sau",
+  "reward": "Tín vật",
+  "leave": "Cần rời tông môn hiện tại trước khi gia nhập nơi khác.",
+  "successor": "Đời sau của",
+  "ageGate": "Đủ 18 tuổi",
+  "paid": "Đã mở",
+  "later": "Đã tìm thấy",
+  "vow": "Đạo lữ",
+  "ageChild": "Tuổi người con",
+  "closeReward": "Ấn gia truyền · 90 linh thạch và 2 lần gieo lại.",
+  "farReward": "Hòm ngoài · 45 linh thạch và 1 lần gieo lại.",
+  "schoolReward": "Hoặc dùng tiền mở trường · +15 danh vọng giang hồ, −10 tâm ma."
+}

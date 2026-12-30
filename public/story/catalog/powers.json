@@ -1,0 +1,44 @@
+[
+  null,
+  null,
+  {
+    "name": "Nội thị",
+    "effect": "Hồi 15% khí huyết",
+    "cost": 6
+  },
+  {
+    "name": "Tẩy tủy",
+    "effect": "Tăng 1 căn cơ",
+    "cost": 18
+  },
+  {
+    "name": "Đan hỏa",
+    "effect": "Luyện 2 viên Hoàng Long Đan",
+    "cost": 28
+  },
+  {
+    "name": "Nguyên anh xuất khiếu",
+    "effect": "Thêm 1 lần gieo lại",
+    "cost": 40
+  },
+  {
+    "name": "Hóa thần ngộ đạo",
+    "effect": "Tăng 1 ngộ tính",
+    "cost": 55
+  },
+  {
+    "name": "Hư không dẫn khí",
+    "effect": "Thu 12% tu vi tầng hiện tại",
+    "cost": 65
+  },
+  {
+    "name": "Pháp thân hợp nhất",
+    "effect": "Hồi đầy khí huyết và tăng 1 nhục thân",
+    "cost": 80
+  },
+  {
+    "name": "Hộ đạo",
+    "effect": "Giảm 30 tâm ma và thêm 1 lần gieo lại",
+    "cost": 90
+  }
+]

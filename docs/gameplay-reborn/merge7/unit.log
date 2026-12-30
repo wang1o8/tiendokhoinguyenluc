@@ -1,0 +1,69 @@
+
+> tien-do-khoi-nguyen-luc@1.0.0 test
+> vitest run
+
+
+ RUN  v3.2.7 D:/idle
+
+ ✓ tests/unit/orchestra-data.test.ts (3 tests) 239ms
+ ✓ tests/unit/combat_crafting.test.ts (10 tests) 184ms
+ ✓ tests/unit/cultivation.test.ts (14 tests) 264ms
+ ✓ tests/unit/challenger_probes.test.ts (18 tests) 876ms
+   ✓ Probe 6: Long-Run Simulation & Bounded Buffer Stress > runs 2,000 continuous combat + cultivation ticks with bounded EventBus (<=250) and finite numbers  589ms
+ ✓ tests/unit/formulas.test.ts (50 tests) 1307ms
+   ✓ Cultivation Exp Speed & Yunqi Crit Distribution > rolls Yunqi multipliers {1, 2, 5, 10} matching weighted distribution (60/30/8/2%, EV ~1.8)  1097ms
+ ✓ tests/unit/kin.test.ts (5 tests) 153ms
+ ✓ tests/unit/tutien.test.ts (4 tests) 124ms
+ ✓ tests/unit/workshop.test.ts (10 tests) 133ms
+ ✓ tests/unit/world.test.ts (4 tests) 211ms
+ ✓ tests/unit/expedition.test.ts (3 tests) 463ms
+   ✓ equips every entry once and preserves the two slots  303ms
+ ✓ tests/unit/heaven.test.ts (9 tests) 610ms
+ ✓ tests/unit/river.test.ts (3 tests) 1270ms
+   ✓ ensures a path with loot and rejects replays and teleportation  584ms
+   ✓ both seals are distinct, require planning and cannot be farmed  675ms
+ ✓ tests/unit/khoi.test.ts (10 tests) 1544ms
+ ✓ tests/unit/dossier.test.ts (6 tests) 1760ms
+   ✓ all seven trades finish as mortals and descendants dispose of each asset once  807ms
+   ✓ muoi_ba_tieng_mo · replay every saved subending and withhold its evidence  336ms
+ ✓ tests/unit/khoi-progress.test.ts (3 tests) 367ms
+ ✓ tests/unit/duel.test.ts (3 tests) 217ms
+ ✓ tests/unit/dao.test.ts (10 tests) 459ms
+stdout | tests/unit/confluence.test.ts > manifest, all EX files, location gates, chain targets and item effects
+packs 103 events 2798 EX 473
+
+stdout | tests/unit/confluence.test.ts > all four bell perspectives and all three war perspectives through the normal calendar
+muoi_ba_tieng_mo kiem_tu 57 end_vs_noncombat_balance undefined
+muoi_ba_tieng_mo ngu_thu_tu 57 end_yt_wild_migration undefined
+muoi_ba_tieng_mo merchant 57 end_tn_crew_coop undefined
+muoi_ba_tieng_mo undefined 57 end_kd_debt_cleared undefined
+viet_quoc_phong_hoa phap_tu 55 vqph_end_01_kim_dan_hai_ngoai undefined
+viet_quoc_phong_hoa quy_tu 56 vqph_end_01_kim_dan_hai_ngoai undefined
+viet_quoc_phong_hoa undefined 55 vqph_end_01_kim_dan_hai_ngoai undefined
+
+ ✓ tests/unit/confluence.test.ts (11 tests) 1755ms
+   ✓ all four bell perspectives and all three war perspectives through the normal calendar  654ms
+ ✓ tests/unit/save_offline.test.ts (3 tests) 58ms
+ ✓ tests/unit/presentation.test.ts (4 tests) 46ms
+ ✓ tests/unit/first-journey.test.ts (3 tests) 36ms
+ ✓ tests/unit/story.test.ts (6 tests) 36ms
+ ✓ tests/unit/content-settings.test.ts (2 tests) 27ms
+stdout | tests/unit/orchestra.test.ts > ben_song_khong_ten · eight filters, all scenes and endings
+ben_song_khong_ten 48 6 10 []
+
+stdout | tests/unit/orchestra.test.ts > muoi_ba_tieng_mo · eight filters, all scenes and endings
+muoi_ba_tieng_mo 55 15 16 []
+
+stdout | tests/unit/orchestra.test.ts > viet_quoc_phong_hoa · eight filters, all scenes and endings
+viet_quoc_phong_hoa 43 9 12 []
+
+ ✓ tests/unit/orchestra.test.ts (4 tests) 21991ms
+   ✓ ben_song_khong_ten · eight filters, all scenes and endings  14444ms
+   ✓ muoi_ba_tieng_mo · eight filters, all scenes and endings  4795ms
+   ✓ viet_quoc_phong_hoa · eight filters, all scenes and endings  2718ms
+
+ Test Files  24 passed (24)
+      Tests  198 passed (198)
+   Start at  01:24:32
+   Duration  39.71s (transform 18.41s, setup 0ms, collect 96.98s, tests 34.13s, environment 247.91s, prepare 44.47s)
+

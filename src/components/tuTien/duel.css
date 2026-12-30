@@ -1,0 +1,61 @@
+.duel{height:clamp(155px,24vh,234px);position:relative;isolation:isolate;overflow:hidden;border-radius:8px;margin:9px 0 0;background:linear-gradient(0deg,#344957ad,#b2966630 60%),url('/assets/bg/van-tan.png') 72% 40%/cover;border:1px solid #816644}
+.duel .ridge{position:absolute;inset:0;background:url('/assets/bg/dongfu7.webp') center 60%/100% auto;opacity:.55}
+.duel .dais{position:absolute;inset:76% 0 0;background:repeating-linear-gradient(0deg,transparent 0 12px,#44332150 13px 14px),linear-gradient(#c7af87,#63544a);border-top:4px double #4a3326;box-shadow:0 -14px 22px #f5da9f61}
+.duel .side{position:absolute;bottom:7%;height:84%;width:38%;display:flex;align-items:flex-end;justify-content:center;filter:drop-shadow(1px 4px 2px #0f171954)}
+.duel .hero{left:3%}.duel .enemy{right:3%}
+.duel .fighter{width:100%;height:100%;overflow:visible}
+.duel .enemy .fighter{transform:scaleX(-1)}
+.duel .enemy img{height:84%;max-width:98%;object-fit:contain;margin-bottom:5%}
+.duel .blade{transform-origin:70px 66px}.duel .torso{transform-origin:62px 95px;animation:breath 3s ease-in-out infinite alternate}
+.duel .enemy .torso{animation-delay:-1s}
+.duel #combat-impact{position:absolute;left:78%;top:48%;scale:.72}
+.duel.exchange .hero{animation:rush .86s both}
+.duel.exchange .blade{animation:cut-arm .42s both}
+.duel.exchange .enemy{animation:answer .91s both}
+.duel.exchange .enemy .blade{animation-delay:.42s}
+.duel.win .enemy{animation:fall .65s .22s both}
+.duel.lose .hero{animation:fall .5s .55s both}
+.duel .cut{position:absolute;height:78%;width:22%;top:8%;left:58%;border-right:6px solid #e3fff4;border-radius:50%;filter:drop-shadow(1px 1px 5px #14b9c5);animation:arc .28s .14s both}
+.duel .cut.reply{left:20%;border-color:#ffcd7c;filter:drop-shadow(1px 1px 5px #e73a1f);scale:-1 1;animation-delay:.54s}
+.duel .number{position:absolute;top:14%;right:10%;color:white;font-size:1.32rem;text-shadow:0 2px 3px black,1px 0 2px black;animation:ascend .64s .17s both}
+.duel .number.reply{right:auto;left:10%;color:#ffe5b7;animation-delay:.52s}
+#root [data-testid=combat-card]:has(.exchange) button{pointer-events:none}
+.telegraph{padding:7px 10px;font-size:.84rem;line-height:1.6;color:#f6ead1;background:#213835;margin-bottom:8px}
+.telegraph b{color:#ffe1a1}.telegraph[data-move=heavy]{background:#712e25}
+@keyframes breath{to{transform:rotate(3deg) translateY(-2px)}}
+@keyframes rush{0%,55%,100%{transform:none}24%,32%{transform:translateX(87%)}75%{transform:translateX(-7%)}}
+@keyframes answer{0%,45%,100%{transform:none}25%{transform:translateX(9%) rotate(6deg)}68%,75%{transform:translateX(-83%)}}
+@keyframes cut-arm{0%,100%{transform:none}33%{transform:rotate(-68deg)}70%{transform:rotate(29deg)}}
+@keyframes fall{to{transform:translateY(40%) rotate(50deg);opacity:.34}}
+@keyframes arc{from{transform:rotate(-115deg) scale(.5);opacity:0}50%{opacity:1}to{transform:rotate(50deg);opacity:0}}
+@keyframes ascend{from{opacity:0;transform:translateY(30px)}30%,75%{opacity:1}to{opacity:0;transform:translateY(-10px)}}
+.array{margin:12px 0;padding:15px;background:#142e2f;color:#e8dbc1;border-radius:8px;font-size:.88rem;line-height:1.65}
+.array strong,.array summary{color:#ffda8b}.array summary{cursor:pointer;padding:10px 0;border-top:1px solid #c3a262}
+.array .met{color:#8adbb7}.array p{margin:8px 0}
+.array button{background:#234a48;color:#ffe4aa;border:1px solid #dbbf80;border-radius:5px;min-height:43px;padding:8px;margin:2px}
+.array button:disabled{opacity:.52}.array button:enabled{cursor:pointer;box-shadow:0 0 8px #f2d48155}
+.array .matrix{display:grid;grid-template-columns:repeat(4,1fr);max-width:330px;margin:8px auto}
+.matrix button{font-size:21px;aspect-ratio:1.17}
+.matrix button.trail{background:#75caae;color:#132b25;opacity:1}
+.matrix button.fire{color:#ff8467}.matrix button.exit{background:#bf883b;color:white}
+.illustration{width:clamp(50px,6vw,76px);height:auto;flex:none;float:left;margin:0 10px 7px 0}
+.tm-equip-slot .illustration{display:block;float:none;margin:0 auto;width:38px}
+.tm-pick-card:has(.illustration),.tm-dark-panel:has(>.illustration){display:flow-root}
+.family-tree{display:flex;flex-wrap:wrap;justify-content:space-evenly;gap:16px;background:#0c2121;padding:14px;border-radius:8px}
+.family-tree section{flex:1 1 170px;min-width:0;text-align:center}
+.family-tree .person{padding:10px;border:1px solid #9d8557;background:#1a3431;border-radius:6px;font-size:.85rem}
+.family-tree .person.now{color:#ffe5a3;border-color:#f3c36d;background:#453b25}
+.family-tree .stem{display:block;height:22px;width:1px;background:#e2bf78;margin:auto}
+.family-tree .pair{display:flex;align-items:center;justify-content:center;gap:4px}
+.family-tree .pair>*{min-width:0}
+.family-tree .pair i{color:#df976d}
+
+
+.pulse-track{position:relative;overflow:hidden;background:#102223;height:34px;border:1px solid #b69862;border-radius:7px;margin:15px 0}
+.pulse-track i{position:absolute;inset-block:0;width:20%;background:linear-gradient(90deg,#336459,#69c7a3,#336459);border-inline:2px solid #92e4d6}
+.pulse-track span{position:absolute;top:0;bottom:0;width:5px;background:#fff0ad;box-shadow:0 0 9px #f5ce65;animation:measure-qi 1s linear infinite alternate}
+@keyframes measure-qi{from{left:0}to{left:calc(100% - 5px)}}
+.exchange-log{text-align:center;background:#493727;color:#fff2cc;font-size:.8rem;padding:4px 0}
+.duel.exchange.brace .hero{animation:brace-in .8s both}
+@keyframes brace-in{25%{transform:translateX(51%)}68%{filter:drop-shadow(0 0 8px #aefff5);transform:rotate(-8deg)}}
+@media(max-width:550px){.duel{height:148px}.duel .side{width:41%;bottom:5%}.duel .hero{left:1%}.duel .enemy{right:1%}}

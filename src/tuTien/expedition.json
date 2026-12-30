@@ -1,0 +1,3259 @@
+{
+ "gear": [
+  {
+   "id": "trs_bskt_chay_dong_sut_mieng",
+   "name": "Chiếc Chày Đồng Sứt Miệng & Cối Đá Giã Thuốc",
+   "slot": "treasures",
+   "kind": "h",
+   "power": 1
+  },
+  {
+   "id": "trs_bskt_luoi_ca_chi_do_va_so_ho_do",
+   "name": "Lưới Cá Chỉ Đỏ & Sổ Hộ Đò Bìa Da Cá Trê",
+   "slot": "treasures",
+   "kind": "w",
+   "power": 1
+  },
+  {
+   "id": "trs_bskt_so_ben_bia_xanh_va_ban_tinh",
+   "name": "Sổ Bến Bìa Xanh, Bàn Tính Gỗ Không Hạt & Mảnh Bìa Rách",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 1
+  },
+  {
+   "id": "trs_bskt_tui_duc_sat_mui_so_ba",
+   "name": "Túi Đục Sắt Cán Gỗ Sồi (Mũi Đục Số 3 Sứt Trăng Khuyết)",
+   "slot": "treasures",
+   "kind": "w",
+   "power": 1
+  },
+  {
+   "id": "trs_bskt_an_dong_pho_quan_kho",
+   "name": "Ấn Đồng Phó Quản Kho & Chuỗi Hạt Gỗ Trầm",
+   "slot": "treasures",
+   "kind": "w",
+   "power": 1
+  },
+  {
+   "id": "trs_bskt_thuyen_nan_va_ghe_cho_muoi",
+   "name": "Thuyền Nan Bến Lệ Thủy & Ghe Chở Muối Đáy Bằng",
+   "slot": "treasures",
+   "kind": "v",
+   "power": 1
+  },
+  {
+   "id": "trs_bskt_la_ban_dong_nut_kinh",
+   "name": "La Bàn Đồng Nứt Kính (Lữ Thanh)",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 1
+  },
+  {
+   "id": "trs_bskt_dong_phu_tran_tuc_va_so_tre",
+   "name": "Động Phủ Chưa Xây Xong, Kho Thóc Ngầm & Cuốn Sổ Chi Tiêu Thẻ Tre",
+   "slot": "treasures",
+   "kind": "r",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_chuong_thien_binh",
+   "name": "Bình Nhỏ Màu Xanh (Chưởng Thiên Bình)",
+   "slot": "treasures",
+   "kind": "h",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_dan_hon_chung",
+   "name": "Dẫn Hồn Chung",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_khuc_hon_thi_khoi",
+   "name": "Khúc Hồn / Thiết Nô (Thi Khôi Trương Thiết)",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_noan_duong_bao_ngoc",
+   "name": "Noãn Dương Bảo Ngọc",
+   "slot": "treasures",
+   "kind": "d",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_thang_tien_lenh",
+   "name": "Thăng Tiên Lệnh (Hoàng Phong Cốc)",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_kim_truc_but",
+   "name": "Kim Trúc Bút",
+   "slot": "treasures",
+   "kind": "w",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_manh_vo_phap_bao_an_khi",
+   "name": "Mảnh Vỡ Pháp Bảo Ẩn Khí Tức",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_ngan_ti_dinh",
+   "name": "Ngân Ti Đỉnh",
+   "slot": "treasures",
+   "kind": "w",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_kim_quang_chuyen",
+   "name": "Phù Bảo Kim Quang Chuyên",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_thien_loi_tu",
+   "name": "Thiên Lôi Tử",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_huyen_thiet_phi_thien_thuan",
+   "name": "Huyền Thiết Phi Thiên Thuẫn",
+   "slot": "treasures",
+   "kind": "d",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_thanh_giao_ky",
+   "name": "Thanh Giao Kỳ",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_kim_phu_tu_mau_nhan",
+   "name": "Kim Phù Tử Mẫu Nhận",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_dap_van_ngoa",
+   "name": "Đạp Vân Ngoa (Đôi Ủng Đen)",
+   "slot": "treasures",
+   "kind": "v",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_hoang_la_tan",
+   "name": "Hoàng La Tán (Đã Hủy)",
+   "slot": "treasures",
+   "kind": "d",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_thanh_ngung_kinh_va_thuy_tinh_cau",
+   "name": "Thanh Ngưng Kính & Cầu Thủy Tinh Ăn Mòn",
+   "slot": "treasures",
+   "kind": "d",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_nguyet_duong_bao_chau",
+   "name": "Nguyệt Dương Bảo Châu",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_vo_uu_cham",
+   "name": "Bộ Châm Pháp Vô Ưu & Vong Trần Hoàn",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "trs_pntt_hoang_long_dan",
+   "name": "Hoàng Long Đan",
+   "slot": "treasures",
+   "kind": "h",
+   "power": 2
+  },
+  {
+   "id": "trs_pntt_kim_tuy_hoan",
+   "name": "Kim Tủy Hoàn",
+   "slot": "treasures",
+   "kind": "h",
+   "power": 2
+  },
+  {
+   "id": "trs_pntt_thanh_linh_tan",
+   "name": "Thanh Linh Tán",
+   "slot": "treasures",
+   "kind": "r",
+   "power": 2
+  },
+  {
+   "id": "trs_pntt_truu_tuy_hoan",
+   "name": "Trừu Tủy Hoàn",
+   "slot": "treasures",
+   "kind": "h",
+   "power": 2
+  },
+  {
+   "id": "trs_pntt_truc_co_dan",
+   "name": "Trúc Cơ Đan",
+   "slot": "treasures",
+   "kind": "r",
+   "power": 2
+  },
+  {
+   "id": "trs_pntt_dinh_nhan_dan",
+   "name": "Định Nhan Đan",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 2
+  },
+  {
+   "id": "trs_pntt_dinh_than_phu",
+   "name": "Định Thần Phù",
+   "slot": "treasures",
+   "kind": "d",
+   "power": 2
+  },
+  {
+   "id": "trs_nnvh_quy_van_oa",
+   "name": "Quy Văn Oa (Nồi Đen Vân Rùa)",
+   "slot": "treasures",
+   "kind": "h",
+   "power": 2
+  },
+  {
+   "id": "trs_tn_thien_nghich_chau",
+   "name": "Thiên Nghịch Châu",
+   "slot": "treasures",
+   "kind": "r",
+   "power": 2
+  },
+  {
+   "id": "trs_user_nghich_hat_chau",
+   "name": "Nghịch Hạt Châu",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 2
+  },
+  {
+   "id": "trs_user_la_ban_dinh_gioi",
+   "name": "La Bàn Định Giới",
+   "slot": "treasures",
+   "kind": "v",
+   "power": 2
+  },
+  {
+   "id": "trs_ccn_chi_ton_tien_thai_co",
+   "name": "Chí Tôn Tiên Thai Cổ (Cửu Chuyển)",
+   "slot": "treasures",
+   "kind": "r",
+   "power": 2
+  },
+  {
+   "id": "trs_bltt_tien_phu_ngoc_long",
+   "name": "Tiên Phủ Ngọc Long Cốc (và Tiên Phủ Thâm Không)",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 2
+  },
+  {
+   "id": "trs_bltt_kiem_bich_ba_va_phi_dao",
+   "name": "Kiếm Bích Ba (Di Tác Xa Đạo Tử) & Tàn Phá Phi Đao",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "trs_kl_tram_ngoc_va_kiem_so_nhat_thap_ngu",
+   "name": "Trâm Ngọc Bích Tề Tĩnh Xuân, Phôi Kiếm Sơ Nhất & Thập Ngũ, Hồ Lô Dưỡng Kiếm",
+   "slot": "treasures",
+   "kind": "d",
+   "power": 2
+  },
+  {
+   "id": "trs_cm_manh_da_den_chinh_lo_va_chuong_ham_son",
+   "name": "Mảnh Đá Đen (Mảnh Đỉnh Chín Lỗ) & Chuông Hàm Sơn",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 2
+  },
+  {
+   "id": "trs_sm_mat_na_vinh_hang_va_thien_gioi_bi",
+   "name": "Mặt Nạ Vĩnh Hằng (NNVH) & Tàn Phiến Thiên Giới Bi (Sủng Mị)",
+   "slot": "treasures",
+   "kind": "v",
+   "power": 2
+  },
+  {
+   "id": "trs_shk_le_khi_ngoc_bich_va_trong_da_quy",
+   "name": "Lễ Khí Ngọc Bích/Khuê & Trống Da Thú Quỳ",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 2
+  },
+  {
+   "id": "trs_bltt_nghiep_hoa_kiem",
+   "name": "Nghiệp Hỏa Kiếm (Lò Tà Lang)",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "trs_tn_cam_phien",
+   "name": "Cấm Phiên Mặc Gian Thạch",
+   "slot": "treasures",
+   "kind": "d",
+   "power": 2
+  },
+  {
+   "id": "trs_pntt_duong_tinh_dan_va_hop_hoan_dan_va_tieu_hon_tan",
+   "name": "Dưỡng Tinh Đan, Thi Trùng Hoàn, Tiếu Hồn Tán & Hợp Hoan Đan",
+   "slot": "treasures",
+   "kind": "r",
+   "power": 2
+  },
+  {
+   "id": "trs_pntt_vo_hinh_cham_va_dung_linh_phu",
+   "name": "Vô Hình Châm & Dung Linh Phù",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "trs_v2_catalog_items_and_artifacts_sync",
+   "name": "Nhóm Vật Phẩm V2 Catalog (Đối Chiếu Cần Xác Minh Hồi Sau)",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 2
+  },
+  {
+   "id": "trs_shk_ba_doc_ca_va_chuot",
+   "name": "Bả Độc Cá & Thuốc Độc Chuột Sơn Hải Kinh",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "trs_cm_thoi_tan_va_doat_linh_tan",
+   "name": "Thối Tán & Đoạt Linh Tán",
+   "slot": "treasures",
+   "kind": "v",
+   "power": 2
+  },
+  {
+   "id": "trs_nnvh_phi_kiem_luyen_linh",
+   "name": "Phi Kiếm Ngân Văn & Linh Dược Tứ Sắc Luyện Linh",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "trs_pntt_noi_thuoc_than_thu_coc",
+   "name": "Nồi & Lò Thuốc Thần Thủ Cốc",
+   "slot": "treasures",
+   "kind": "w",
+   "power": 3
+  },
+  {
+   "id": "trs_bskt_kim_va_khung_luoi",
+   "name": "Kim Vá Lưới & Khung Gỗ Phơi Da Cá Bến Lệ Thủy",
+   "slot": "treasures",
+   "kind": "w",
+   "power": 3
+  },
+  {
+   "id": "trs_shk_coi_da_gia_doc",
+   "name": "Cối Đá Giã Độc Tách Biệt Sơn Hải Kinh",
+   "slot": "treasures",
+   "kind": "h",
+   "power": 3
+  },
+  {
+   "id": "trs_nnvh_bach_thu_vien_chuong_thu",
+   "name": "Chuồng Thú & Dục Thú Chủng Bách Thú Viện",
+   "slot": "treasures",
+   "kind": "w",
+   "power": 3
+  },
+  {
+   "id": "trs_bltt_lo_dong_ta_lang",
+   "name": "Lò Đồng Tế Hồn Của Tà Lang",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 3
+  },
+  {
+   "id": "trs_pntt_thanh_truc_phong_van_kiem",
+   "name": "Thanh Trúc Phong Vân Kiếm (Đồ Phổ Kim Trang M0241 / Chuẩn Bị M0398)",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 3
+  },
+  {
+   "id": "trs_pntt_dai_na_di_lenh",
+   "name": "Đại Na Di Lệnh",
+   "slot": "treasures",
+   "kind": "r",
+   "power": 3
+  },
+  {
+   "id": "trs_pntt_than_phong_chu_o_long_doat",
+   "name": "Thần Phong Chu, Thanh Hỏa Chướng & Ô Long Đoạt",
+   "slot": "treasures",
+   "kind": "v",
+   "power": 3
+  },
+  {
+   "id": "trs_pntt_luc_hoang_kiem",
+   "name": "Lục Hoàng Kiếm",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 3
+  },
+  {
+   "id": "trs_pntt_hong_tuyen_don_quang_cham",
+   "name": "Hồng Tuyến Độn Quang Châm (13 cây)",
+   "slot": "treasures",
+   "kind": "a",
+   "power": 3
+  },
+  {
+   "id": "trs_pntt_tu_hon_bat_hac_huyet_dao",
+   "name": "Tụ Hồn Bát & Hắc Huyết Đao",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 3
+  },
+  {
+   "id": "trs_pntt_hon_nguyen_bat_can_thien_qua",
+   "name": "Hỗn Nguyên Bát & Đôi Can Thiên Qua",
+   "slot": "treasures",
+   "kind": "d",
+   "power": 3
+  },
+  {
+   "id": "trs_pntt_phuong_truyen_tong_co_tran",
+   "name": "Bản Vẽ Cổ Truyền Tống Trận (Tân Như Âm sửa) & Khăn Gấm Bản Đồ",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 3
+  },
+  {
+   "id": "trs_pntt_phong_loi_si",
+   "name": "Phong Lôi Sí (M0401+ Chưa Đọc)",
+   "slot": "treasures",
+   "kind": "v",
+   "power": 3
+  },
+  {
+   "id": "trs_pntt_giang_van_dan",
+   "name": "Giáng Vân Đan (M0401+ Chưa Đọc)",
+   "slot": "treasures",
+   "kind": "r",
+   "power": 3
+  },
+  {
+   "id": "trs_mbtm_toi_go_thiet_moc",
+   "name": "Tời Gỗ Thiết Mộc & Chốt Hãm Sắt Cống Tam Nhịp",
+   "slot": "treasures",
+   "kind": "w",
+   "power": 3
+  },
+  {
+   "id": "trs_mbtm_binh_dong_ly_co_va_dui_mo",
+   "name": "Bình Đồng Ông Chín Đò, Dùi Mõ Gãy & Thẻ Đò Đôi Khách Đêm",
+   "slot": "treasures",
+   "kind": "c",
+   "power": 3
+  },
+  {
+   "id": "trs_mbtm_so_no_hai_ban_ba_hai_khau",
+   "name": "Hai Bản Sổ Nợ Bà Hai Khâu & Xấp Biên Nhận Góp Công",
+   "slot": "treasures",
+   "kind": "w",
+   "power": 3
+  },
+  {
+   "id": "truong_xuan_cong",
+   "name": "Trường Xuân Công",
+   "slot": "methods",
+   "kind": "r",
+   "power": 1
+  },
+  {
+   "id": "tuong_giap_cong",
+   "name": "Tượng Giáp Công",
+   "slot": "methods",
+   "kind": "d",
+   "power": 1
+  },
+  {
+   "id": "chinh_duong_kinh",
+   "name": "Chính Dương Kính",
+   "slot": "methods",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "la_yen_bo",
+   "name": "La Yên Bộ",
+   "slot": "methods",
+   "kind": "v",
+   "power": 1
+  },
+  {
+   "id": "trat_nhan_kiem_phap",
+   "name": "Trát Nhãn Kiếm Pháp",
+   "slot": "methods",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "cuong_mang_kinh",
+   "name": "Cuồng Mãng Kình",
+   "slot": "methods",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "bon_loi_dao_phap",
+   "name": "Bôn Lôi Đao Pháp (Phong Lôi Đao Pháp)",
+   "slot": "methods",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "liem_tuc_nguy_nac",
+   "name": "Liễm Tức Công & Ngụy Nặc Thuật",
+   "slot": "methods",
+   "kind": "v",
+   "power": 1
+  },
+  {
+   "id": "ngu_hanh_tieu_thuat",
+   "name": "Ngũ Hành Tiểu Thuật (Hỏa Đạn / Ngự Phong / Khống Vật / Thiên Nhãn / Định Thần)",
+   "slot": "methods",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "liem_khi_nac_hinh_thuat",
+   "name": "Liễm Khí Thuật & Nặc Hình Thuật",
+   "slot": "methods",
+   "kind": "v",
+   "power": 1
+  },
+  {
+   "id": "dao_che_phu_va_phu_bao",
+   "name": "Đạo Chế Phù & Kích Hoạt Phù Bảo",
+   "slot": "methods",
+   "kind": "w",
+   "power": 1
+  },
+  {
+   "id": "luyen_dan_thao_duoc_pham_gioi",
+   "name": "Luyện Đan Thuật (Dược Lý Mặc Cư Nhân -> Địa Phế Chi Hỏa)",
+   "slot": "methods",
+   "kind": "h",
+   "power": 1
+  },
+  {
+   "id": "doat_xa_tam_dai_thiet_tac",
+   "name": "Đoạt Xá Bí Thuật & Thất Quỷ Phệ Hồn",
+   "slot": "methods",
+   "kind": "c",
+   "power": 1
+  },
+  {
+   "id": "luyen_thi_dan_hon_chung",
+   "name": "Luyện Thi Khôi & Dẫn Hồn Chung",
+   "slot": "methods",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "am_duong_khien_dan_thuat",
+   "name": "Âm Dương Khiên Dẫn Thuật",
+   "slot": "methods",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "ngu_thu_linh_thu_son",
+   "name": "Ngự Thú Thuật Linh Thú Sơn",
+   "slot": "methods",
+   "kind": "c",
+   "power": 1
+  },
+  {
+   "id": "tran_phap_bat_quai_me_tung",
+   "name": "Trận Pháp Điền Đạo & Mê Tung Trận",
+   "slot": "methods",
+   "kind": "d",
+   "power": 1
+  },
+  {
+   "id": "thanh_nguyen_kiem_quyet",
+   "name": "Thanh Nguyên Kiếm Quyết",
+   "slot": "methods",
+   "kind": "r",
+   "power": 1
+  },
+  {
+   "id": "dai_dien_quyet",
+   "name": "Đại Diễn Quyết",
+   "slot": "methods",
+   "kind": "c",
+   "power": 1
+  },
+  {
+   "id": "thien_sat_chan_ma",
+   "name": "Thiên Sát Chân Ma Công",
+   "slot": "methods",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "dung_nguyen_tien_thuat",
+   "name": "Dung Nguyên Tiên Thuật (Hợp Nhất Chưởng Thiên Bình)",
+   "slot": "methods",
+   "kind": "r",
+   "power": 1
+  },
+  {
+   "id": "lac_diep_kiem",
+   "name": "Lạc Diệp Kiếm Pháp",
+   "slot": "methods",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "kim_cang_than_the",
+   "name": "Kim Cang Thân Thể",
+   "slot": "methods",
+   "kind": "d",
+   "power": 1
+  },
+  {
+   "id": "huyet_sat_ma_cong",
+   "name": "Huyết Sát Ma Công",
+   "slot": "methods",
+   "kind": "a",
+   "power": 1
+  },
+  {
+   "id": "ngu_khi_hoa_thanh",
+   "name": "Ngũ Khí Hóa Thanh",
+   "slot": "methods",
+   "kind": "r",
+   "power": 1
+  },
+  {
+   "id": "khong_vat_ngu_khi_thuat",
+   "name": "Khống Vật Ngự Khí & Kích Hoạt Pháp Khí Đỉnh Cấp",
+   "slot": "methods",
+   "kind": "v",
+   "power": 1
+  },
+  {
+   "id": "thuat_trom_cap_tu_tien_ngo_cuu_chi",
+   "name": "Thuật Trộm Cắp Tu Tiên (Ngô Cửu Chỉ)",
+   "slot": "methods",
+   "kind": "w",
+   "power": 2
+  },
+  {
+   "id": "cu_kiem_mon_tu_thach_ban",
+   "name": "Cự Kiếm Môn Ngự Trọng Kiếm (Từ Thạch Bàn)",
+   "slot": "methods",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "hon_nguyen_thu_huyen_am_chi",
+   "name": "Hỗn Nguyên Thủ & Huyền Âm Chỉ",
+   "slot": "methods",
+   "kind": "d",
+   "power": 2
+  },
+  {
+   "id": "ham_son_pho",
+   "name": "Hám Sơn Phổ (Tẩu Thung / Kiếm Lô / Thiên Thu)",
+   "slot": "methods",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "thap_bat_dinh_va_am_hoi",
+   "name": "Thập Bát Đình & Kiếm Khí Ẩm Hồi",
+   "slot": "methods",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "kiem_khi_tam_thuc_ly_chau",
+   "name": "Kiếm Khí Tam Thức (Ông Nội Thôi Sàm)",
+   "slot": "methods",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "ve_phu_phong_tuyet_tieu_truy",
+   "name": "Vẽ Phù & Rèn Khí Phủ (Phong Tuyết Tiểu Trùy)",
+   "slot": "methods",
+   "kind": "w",
+   "power": 2
+  },
+  {
+   "id": "ngung_khi_hang_nhac_dan_luc",
+   "name": "Ngưng Khí Quyết Hằng Nhạc & Dẫn Lực Thuật",
+   "slot": "methods",
+   "kind": "r",
+   "power": 2
+  },
+  {
+   "id": "cuc_canh_hoang_tuyen_thang_khieu",
+   "name": "Cực Cảnh (Dị Biến) & Hoàng Tuyền Thăng Khiếu Quyết",
+   "slot": "methods",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "te_luyen_phi_kiem_ban_menh",
+   "name": "Tế Luyện Phi Kiếm (Tỷ Lệ 1:15) & Ất Mộc Độn Pháp",
+   "slot": "methods",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "uc_chi_truyen_thua_co_than",
+   "name": "Ức Chi Truyền Thừa (Cổ Thần Quyết)",
+   "slot": "methods",
+   "kind": "c",
+   "power": 2
+  },
+  {
+   "id": "than_dao_phan_than_cam_che",
+   "name": "Thần Đạo Thuật (Phân Thân) & Cấm Phiên",
+   "slot": "methods",
+   "kind": "c",
+   "power": 2
+  },
+  {
+   "id": "tu_man_ngung_huyet_khai_tran",
+   "name": "Tu Man Pháp (Ngưng Huyết -> Khai Trần -> Tế Cốt)",
+   "slot": "methods",
+   "kind": "r",
+   "power": 2
+  },
+  {
+   "id": "huyet_hoa_diep_nhien",
+   "name": "Huyết Hỏa Điệp Nhiên & Thú Hồn Nhập Thể",
+   "slot": "methods",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "thoi_tan_doat_linh_tan",
+   "name": "Bào Chế Thối Tán & Đoạt Linh Tán",
+   "slot": "methods",
+   "kind": "w",
+   "power": 2
+  },
+  {
+   "id": "ngung_khi_tieu_kiem_ham_khong",
+   "name": "Ngưng Khí Tiểu Kiếm (Tàn Kiếm Hàm Không)",
+   "slot": "methods",
+   "kind": "r",
+   "power": 2
+  },
+  {
+   "id": "luyen_loi_manh_dinh_den_man_van",
+   "name": "Luyện Lôi Mảnh Đỉnh Đen 9 Lỗ & Man Văn",
+   "slot": "methods",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "khong_khieu_duong_dung_luyen",
+   "name": "Cổ Sư Tam Đạo (Không Khiếu — Dưỡng, Dùng, Luyện)",
+   "slot": "methods",
+   "kind": "c",
+   "power": 2
+  },
+  {
+   "id": "luc_dao_bach_thi_bach_ngoc",
+   "name": "Lực Đạo Tích Lũy (Bạch Thỉ Cổ / Hắc Thỉ Cổ / Bạch Ngọc Cổ)",
+   "slot": "methods",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "huyet_dao_nhan_thu_tang_sinh",
+   "name": "Huyết Đạo & Nhân Thú Táng Sinh Cổ (Huyết Lô)",
+   "slot": "methods",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "moc_mi_trinh_sat_than_bo",
+   "name": "Cấm Thuật Mộc Mị & Thần Bộ Trinh Sát (Trực Giác / Trúc Quân Tử)",
+   "slot": "methods",
+   "kind": "d",
+   "power": 2
+  },
+  {
+   "id": "no_dao_thien_hac_do_thach",
+   "name": "Nô Đạo Khu Thú & Đổ Thạch Giám Cổ",
+   "slot": "methods",
+   "kind": "c",
+   "power": 2
+  },
+  {
+   "id": "tu_khi_ngu_dinh_long_tuong",
+   "name": "Tử Khí Ngự Đỉnh Công -> Long Tượng Hóa Hải -> Tử Khí Thông Thiên Quyết",
+   "slot": "methods",
+   "kind": "a",
+   "power": 2
+  },
+  {
+   "id": "bat_tu_truong_sinh_cong",
+   "name": "Bất Tử Trường Sinh Công (Bất Tử Quyển)",
+   "slot": "methods",
+   "kind": "r",
+   "power": 2
+  },
+  {
+   "id": "duoc_su_quai_dan_thao_moc",
+   "name": "Dược Sư Quái Đan & Thảo Mộc Chiến Đồ",
+   "slot": "methods",
+   "kind": "h",
+   "power": 2
+  },
+  {
+   "id": "quy_van_oa_luyen_linh",
+   "name": "Quy Văn Oa Luyện Linh (Đa Sắc Hỏa) vs Niệm Linh Cổ Pháp",
+   "slot": "methods",
+   "kind": "r",
+   "power": 2
+  },
+  {
+   "id": "huyet_khe_thuy_trach_quoc_do",
+   "name": "Thủy Trạch Quốc Độ & Huyết Khê Thi/Huyết Kiếm Pháp",
+   "slot": "methods",
+   "kind": "d",
+   "power": 3
+  },
+  {
+   "id": "thai_thuong_luyen_khi_thien_dia_dung_lo",
+   "name": "Thái Thượng Luyện Khí Pháp (Thiên Địa Dung Lô)",
+   "slot": "methods",
+   "kind": "r",
+   "power": 3
+  },
+  {
+   "id": "thien_ma_than_quyen_ta_khi",
+   "name": "Thiên Ma Thần Quyền & Luyện Khí Tà Khí Sư",
+   "slot": "methods",
+   "kind": "a",
+   "power": 3
+  },
+  {
+   "id": "kinh_than_thu_nhat_nguyet_tinh_than",
+   "name": "Kinh Thần Thứ & Nhật Nguyệt Tinh Thần Đồ",
+   "slot": "methods",
+   "kind": "c",
+   "power": 3
+  },
+  {
+   "id": "hon_uoc_hon_giap_hon_ky",
+   "name": "Hồn Sủng Sư (Hồn Ước / Hồn Giáp / Hồn Kỹ)",
+   "slot": "methods",
+   "kind": "c",
+   "power": 3
+  },
+  {
+   "id": "dung_hop_bach_yem_ma_bich_tuyen",
+   "name": "Dung Hợp Bạch Yểm Ma (Bán Ma) & Bích Tuyền",
+   "slot": "methods",
+   "kind": "a",
+   "power": 3
+  },
+  {
+   "id": "duoc_te_uc_dich_huan_sung",
+   "name": "Nghề Dược Tề Sư & Thuốc Ức Dịch Cưỡng Ép Thú",
+   "slot": "methods",
+   "kind": "h",
+   "power": 3
+  },
+  {
+   "id": "nghi_le_te_son_than_mao_tu",
+   "name": "Nghi Lễ Tế Sơn Thần (Mao Tử / Ngọc Bích / Tinh Mễ)",
+   "slot": "methods",
+   "kind": "r",
+   "power": 3
+  },
+  {
+   "id": "vu_ham_luc_vu_y_thuat_doc_duoc",
+   "name": "Vu Hàm / Lục Vu Y Thuật & Dược Thảo – Độc Thú Truyền Khẩu",
+   "slot": "methods",
+   "kind": "c",
+   "power": 3
+  },
+  {
+   "id": "nghe_mach_nuoc_go_chay_toan_quy",
+   "name": "Nghe Mạch Nước – Gõ Chày Toàn Quy",
+   "slot": "methods",
+   "kind": "v",
+   "power": 3
+  },
+  {
+   "id": "phu_muc_tran_tuc_tu_thuy_tan_khi",
+   "name": "Phù Mục Trần Túc & Tụ Thủy Tán Khí Trận",
+   "slot": "methods",
+   "kind": "c",
+   "power": 3
+  },
+  {
+   "id": "thu_cong_duc_da_va_luoi_kho_thoc",
+   "name": "Thủ Công Đục Đá – Vá Lưới & Kho Thóc Cộng Sinh Nấm–Bọ",
+   "slot": "methods",
+   "kind": "w",
+   "power": 3
+  },
+  {
+   "id": "to_nu_luan_hoi_cong",
+   "name": "Tố Nữ Luân Hồi Công & Luân Hồi Chân Quyết",
+   "slot": "methods",
+   "kind": "r",
+   "power": 3
+  },
+  {
+   "id": "tam_chuyen_trong_nguyen_cong",
+   "name": "Tam Chuyển Trọng Nguyên Công",
+   "slot": "methods",
+   "kind": "r",
+   "power": 3
+  },
+  {
+   "id": "huyet_linh_dai_phap",
+   "name": "Huyết Linh Đại Pháp & Sinh Tử Chú",
+   "slot": "methods",
+   "kind": "a",
+   "power": 3
+  },
+  {
+   "id": "huyen_nguyet_hap_am_cong",
+   "name": "Huyền Nguyệt Hấp Âm Công",
+   "slot": "methods",
+   "kind": "a",
+   "power": 3
+  },
+  {
+   "id": "dien_dao_ngu_hanh_tran",
+   "name": "Điên Đảo Ngũ Hành Trận & Vân Tiêu Tâm Thuật",
+   "slot": "methods",
+   "kind": "d",
+   "power": 3
+  },
+  {
+   "id": "huyet_luyen_than_quang",
+   "name": "Huyết Luyện Thần Quang & Thân Ngoại Hóa Thân",
+   "slot": "methods",
+   "kind": "d",
+   "power": 3
+  },
+  {
+   "id": "huyen_am_ma_khi",
+   "name": "Huyền Âm Công & Huyền Âm Ma Khí",
+   "slot": "methods",
+   "kind": "a",
+   "power": 3
+  },
+  {
+   "id": "luc_don_thuy_ba_dai_tran",
+   "name": "Lục Độn Thủy Ba Đại Trận",
+   "slot": "methods",
+   "kind": "r",
+   "power": 3
+  },
+  {
+   "id": "vo_danh_liem_khi_thuat",
+   "name": "Vô Danh Liễm Khí Thuật (Bản Tiêu Gia)",
+   "slot": "methods",
+   "kind": "v",
+   "power": 3
+  },
+  {
+   "id": "mbtm_quyen_cuoc_da_lanh",
+   "name": "Võ Đường Đá Lạnh — Thế Chân Thăng Bằng & Gậy Áp Tiêu",
+   "slot": "methods",
+   "kind": "v",
+   "power": 3
+  },
+  {
+   "id": "mbtm_he_thong_tieng_mo_toi",
+   "name": "Nghiệp Vụ Cống Tam Nhịp — Tời Thiết Mộc & Lệ 12/13 Tiếng Mõ",
+   "slot": "methods",
+   "kind": "d",
+   "power": 3
+  },
+  {
+   "id": "mbtm_giac_quan_thuy_toc",
+   "name": "Giác Quan Theo Loài — Rung Chấn, Dòng Nước & Luồng Gió",
+   "slot": "methods",
+   "kind": "w",
+   "power": 3
+  }
+ ],
+ "towns": [
+  {
+   "id": "pl_viet_quoc",
+   "name": "Việt Quốc",
+   "hub": true
+  },
+  {
+   "id": "pl_kinh_chau",
+   "name": "Kính Châu",
+   "hub": false
+  },
+  {
+   "id": "pl_xom_nho_ben_nui",
+   "name": "Xóm nhỏ bên núi (Thôn họ Hàn)",
+   "hub": false
+  },
+  {
+   "id": "pl_thanh_nguu_tran",
+   "name": "Thanh Ngưu Trấn",
+   "hub": false
+  },
+  {
+   "id": "pl_thanh_nguu_khach_diem",
+   "name": "Thanh Ngưu Khách Điếm",
+   "hub": false
+  },
+  {
+   "id": "pl_xuan_huong_tuu_lau",
+   "name": "Xuân Hương Tửu Lâu",
+   "hub": false
+  },
+  {
+   "id": "pl_thai_ha_son",
+   "name": "Thái Hà Sơn",
+   "hub": false
+  },
+  {
+   "id": "that_huyen",
+   "name": "Sơn môn Thất Huyền Môn (Lạc Nhật Phong)",
+   "hub": false
+  },
+  {
+   "id": "pl_luyen_cot_nhai",
+   "name": "Luyện Cốt Nhai",
+   "hub": false
+  },
+  {
+   "id": "pl_than_thu_coc",
+   "name": "Thần Thủ Cốc",
+   "hub": false
+  },
+  {
+   "id": "pl_lac_sa_pha",
+   "name": "Lạc Sa Pha",
+   "hub": false
+  },
+  {
+   "id": "pl_lam_chau",
+   "name": "Lam Châu",
+   "hub": false
+  },
+  {
+   "id": "pl_dai_van_ha_huong_lo",
+   "name": "Đại Vận Hà Hương Lỗ",
+   "hub": false
+  },
+  {
+   "id": "gia_nguyen",
+   "name": "Gia Nguyên Thành",
+   "hub": false
+  },
+  {
+   "id": "pl_mac_phu",
+   "name": "Mặc Phủ (Gia Nguyên Thành)",
+   "hub": false
+  },
+  {
+   "id": "pl_huong_gia_tuu_lau",
+   "name": "Hương Gia Tửu Lâu",
+   "hub": false
+  },
+  {
+   "id": "pl_tieu_tuong_vien",
+   "name": "Tiêu Tương Viện",
+   "hub": false
+  },
+  {
+   "id": "pl_quang_quy_thanh",
+   "name": "Quảng Quý Thành",
+   "hub": false
+  },
+  {
+   "id": "pl_thai_nam_son",
+   "name": "Thái Nam Sơn & Thái Nam Tự",
+   "hub": false
+  },
+  {
+   "id": "pl_thai_nam_coc",
+   "name": "Thái Nam Cốc (Thái Nam Tiểu Hội & Thiên Vụ Đài)",
+   "hub": false
+  },
+  {
+   "id": "pl_kho_nhai_son",
+   "name": "Khô Nhai Sơn",
+   "hub": false
+  },
+  {
+   "id": "pl_kien_chau",
+   "name": "Kiến Châu",
+   "hub": false
+  },
+  {
+   "id": "thai_nhac",
+   "name": "Thái Nhạc Sơn Mạch",
+   "hub": false
+  },
+  {
+   "id": "hoang_phong",
+   "name": "Sơn môn Hoàng Phong Cốc",
+   "hub": false
+  },
+  {
+   "id": "pl_bach_duoc_vien",
+   "name": "Bách Dược Viên (Thanh Thạch Lĩnh / Kim Phù Lĩnh)",
+   "hub": false
+  },
+  {
+   "id": "pl_nhac_loc_dien",
+   "name": "Nhạc Lộc Điện (Vu Quân Sơn)",
+   "hub": false
+  },
+  {
+   "id": "pl_phuong_thi_thai_nhac",
+   "name": "Phường thị Hoàng Phong Cốc (Vạn Bảo Lâu)",
+   "hub": false
+  },
+  {
+   "id": "yen_gia",
+   "name": "Yến Gia Bảo",
+   "hub": false
+  },
+  {
+   "id": "duoc_coc",
+   "name": "Cửa vào Huyết Sắc Cấm Địa (Biên giới Việt – Nguyên Vũ)",
+   "hub": false
+  },
+  {
+   "id": "pl_nguyen_vu_quoc",
+   "name": "Nguyên Vũ Quốc",
+   "hub": false
+  },
+  {
+   "id": "hac_moc",
+   "name": "Hắc Mộc Sơn",
+   "hub": false
+  },
+  {
+   "id": "loan_tinh",
+   "name": "Loạn Tinh Hải",
+   "hub": false
+  },
+  {
+   "id": "thien_tinh",
+   "name": "Thiên Tinh Thành",
+   "hub": false
+  },
+  {
+   "id": "con_ngo",
+   "name": "Côn Ngô Sơn",
+   "hub": false
+  },
+  {
+   "id": "linh_gioi",
+   "name": "Thiên Uyên Thành",
+   "hub": false
+  },
+  {
+   "id": "ben_song_khong_ten",
+   "name": "Bến sông không tên",
+   "hub": false
+  },
+  {
+   "id": "ben_do_le_thuy",
+   "name": "Bến đò Lệ Thủy",
+   "hub": false
+  },
+  {
+   "id": "khe_lo_can",
+   "name": "Khe Lỗ Cạn",
+   "hub": false
+  },
+  {
+   "id": "hai_tam_bia_tran_tuc",
+   "name": "Bãi Bia Đôi Trần Túc",
+   "hub": false
+  },
+  {
+   "id": "kho_thoc_ngam",
+   "name": "Kho thóc ngầm (Dưới Tấm bia #1)",
+   "hub": false
+  },
+  {
+   "id": "dong_phu_tran_tuc",
+   "name": "Động phủ Trần Túc (Hang vách đá vôi)",
+   "hub": false
+  },
+  {
+   "id": "y_quan_cu_a_luc",
+   "name": "Y quán cũ ven dốc đất đỏ",
+   "hub": false
+  },
+  {
+   "id": "shk_chieu_dieu_son",
+   "name": "Núi Chiêu Diêu & Sông Lệ Lộc",
+   "hub": false
+  },
+  {
+   "id": "shk_nuu_duong_hien_duc",
+   "name": "Núi Nữu Dương & Sông Hiến Dực",
+   "hub": false
+  },
+  {
+   "id": "shk_nam_ngu_son",
+   "name": "Núi Nam Ngu & Ổ huyệt mùa Đông–Hạ",
+   "hub": false
+  },
+  {
+   "id": "shk_thai_hoa_son",
+   "name": "Núi Thái Hoa",
+   "hub": false
+  },
+  {
+   "id": "shk_hung_son_va_thien_tinh",
+   "name": "Hùng Sơn & Giếng Thiên Tỉnh / Siêu Sơn",
+   "hub": false
+  },
+  {
+   "id": "shk_van_son",
+   "name": "Vân Sơn",
+   "hub": false
+  },
+  {
+   "id": "shk_dong_dinh_son",
+   "name": "Khu Động Đình & Mạch Đồng Sắt Ngũ Tàng",
+   "hub": false
+  },
+  {
+   "id": "shk_con_lon_do_thanh",
+   "name": "Đô thành Côn Lôn (Hạ Đô Thiên Đế)",
+   "hub": false
+  },
+  {
+   "id": "shk_luu_ba_son",
+   "name": "Núi/Đảo Lưu Ba",
+   "hub": false
+  },
+  {
+   "id": "kl_ly_chau_dong_thien",
+   "name": "Ly Châu Động Thiên (Huyện Long Tuyền & Nê Bình Hạng)",
+   "hub": false
+  },
+  {
+   "id": "kl_hong_chuc_tran",
+   "name": "Bến Hồng Chúc Trấn (Khe Long Tu / Sông Thiết Phù)",
+   "hub": false
+  },
+  {
+   "id": "kl_lac_phach_son",
+   "name": "Núi Lạc Phách (Trúc Lâu)",
+   "hub": false
+  },
+  {
+   "id": "tn_hang_nhac_son",
+   "name": "Sơn môn Hằng Nhạc Phái (Triệu Quốc)",
+   "hub": false
+  },
+  {
+   "id": "tn_quyet_minh_coc",
+   "name": "Quyết Minh Cốc",
+   "hub": false
+  },
+  {
+   "id": "tn_nam_dau_thanh",
+   "name": "Nam Đấu Thành (Tu Ma Hải)",
+   "hub": false
+  },
+  {
+   "id": "cm_o_son_bo",
+   "name": "Ô Sơn Bộ (Tây Minh)",
+   "hub": false
+  },
+  {
+   "id": "cm_thanh_ne_thach",
+   "name": "Thành Nê Thạch (Phong Quyến Bộ)",
+   "hub": false
+  },
+  {
+   "id": "cm_ham_son_thanh",
+   "name": "Hàm Sơn Thành (Nam Thần Chi Địa)",
+   "hub": false
+  },
+  {
+   "id": "ccn_thanh_mao_son",
+   "name": "Thanh Mao Sơn (Cổ Nguyệt Sơn Trại)",
+   "hub": false
+  },
+  {
+   "id": "nnvh_linh_khe_tong_son",
+   "name": "Chủng Đạo Sơn (Linh Khê Tông Bờ Nam / Bờ Bắc)",
+   "hub": false
+  },
+  {
+   "id": "nnvh_huyet_khe_tong_son",
+   "name": "Bàn tay khổng lồ Huyết Khê Tông (Huyết Châu)",
+   "hub": false
+  },
+  {
+   "id": "bltt_thanh_van_tong_son",
+   "name": "Sơn môn Thanh Vân Tông (33 Ngọn Núi)",
+   "hub": false
+  },
+  {
+   "id": "sm_yem_ma_dao",
+   "name": "Thanh Yểm Ma Đảo",
+   "hub": false
+  },
+  {
+   "id": "sm_bat_hu_thanh",
+   "name": "Bất Hủ Thành",
+   "hub": false
+  },
+  {
+   "id": "shk_thuong_duong_son",
+   "name": "Núi Thường Dương",
+   "hub": false
+  },
+  {
+   "id": "sm_ly_thanh",
+   "name": "Ly Thành",
+   "hub": false
+  },
+  {
+   "id": "van_tan",
+   "name": "Vân Tấn",
+   "hub": false
+  },
+  {
+   "id": "truc_hai",
+   "name": "Trúc Hải",
+   "hub": false
+  },
+  {
+   "id": "thach_kieu",
+   "name": "Thạch Kiều",
+   "hub": false
+  },
+  {
+   "id": "bach_lo",
+   "name": "Bạch Lộ",
+   "hub": false
+  },
+  {
+   "id": "hai_mon",
+   "name": "Hải Môn",
+   "hub": false
+  },
+  {
+   "id": "han_dam",
+   "name": "Hàn Đàm",
+   "hub": false
+  },
+  {
+   "id": "tinh_sa",
+   "name": "Tinh Sa",
+   "hub": false
+  },
+  {
+   "id": "thien_ha",
+   "name": "Thiên Hà",
+   "hub": false
+  },
+  {
+   "id": "van_khuyet",
+   "name": "Vân Khuyết",
+   "hub": false
+  },
+  {
+   "id": "lac_tinh",
+   "name": "Lạc Tinh",
+   "hub": false
+  },
+  {
+   "id": "pl_thach_dien_cam_dia",
+   "name": "Thạch Điện & Đầm Lầy Ngầm (Hoàn Hình Sơn)",
+   "hub": false
+  },
+  {
+   "id": "pl_nhac_loc_dien_dia_hoa",
+   "name": "Địa Hỏa Ốc Phòng 18 (Nhạc Lộc Điện)",
+   "hub": false
+  },
+  {
+   "id": "pl_linh_nhan_chi_tuyen",
+   "name": "Động Phủ Linh Nhãn Chi Tuyền",
+   "hub": false
+  },
+  {
+   "id": "pl_phuong_thi_thien_tinh",
+   "name": "Phường Thị Thiên Tinh Tông & Mật Điếm",
+   "hub": false
+  },
+  {
+   "id": "pl_yen_linh_bao",
+   "name": "Yến Linh Bảo (Yến Lương Sơn)",
+   "hub": false
+  },
+  {
+   "id": "pl_linh_thach_khoang_co_truyen_tong",
+   "name": "Mỏ Linh Thạch Biên Cảnh & Hang Cổ Truyền Tống Trận",
+   "hub": false
+  },
+  {
+   "id": "pl_kim_ma_thanh",
+   "name": "Kim Mã Thành & Thanh Tuyền Trà Quán",
+   "hub": false
+  },
+  {
+   "id": "pl_viet_kinh",
+   "name": "Việt Kinh (Tần Trạch, Tiêu Gia, Hinh Vương Phủ)",
+   "hub": false
+  },
+  {
+   "id": "pl_hoang_cung_viet_kinh",
+   "name": "Hoàng Cung Việt Kinh & Huyết Lao",
+   "hub": false
+  },
+  {
+   "id": "pl_gia_nguyen_ly_phu",
+   "name": "Gia Nguyên Thành (Tứ Bình Bang & Lý Phủ)",
+   "hub": false
+  },
+  {
+   "id": "pl_bach_tri_son",
+   "name": "Bạch Trì Sơn (Tây Phong)",
+   "hub": false
+  },
+  {
+   "id": "pl_co_dao_tay_nam",
+   "name": "Cô Đảo Vô Danh Tây Nam Loạn Tinh Hải",
+   "hub": false
+  },
+  {
+   "id": "pl_khoi_tinh_dao",
+   "name": "Khôi Tinh Đảo (Thanh Vân Sơn, Thiên Đô Nhai)",
+   "hub": false
+  },
+  {
+   "id": "pl_tieu_hoan_dao",
+   "name": "Tiểu Hoàn Đảo",
+   "hub": false
+  },
+  {
+   "id": "pl_hai_vien_dao",
+   "name": "Hải Viên Đảo",
+   "hub": false
+  },
+  {
+   "id": "pl_thien_tinh_thanh",
+   "name": "Thiên Tinh Thành (Thánh Sơn 81 Tầng & Tinh Không Điện)",
+   "hub": false
+  },
+  {
+   "id": "pl_ngung_thuy_dao_hong_ho",
+   "name": "Ngưng Thúy Đảo & Hồng Hồ Đảo (Ngoại Tinh Hải)",
+   "hub": false
+  },
+  {
+   "id": "pl_thien_la_quoc",
+   "name": "Thiên La Quốc & Vùng Ma Đạo Lục Tông",
+   "hub": false
+  },
+  {
+   "id": "pl_cuu_quoc_minh",
+   "name": "Vùng Cửu Quốc Minh (Đại Lục Thiên Nam)",
+   "hub": false
+  },
+  {
+   "id": "pl_bac_luong_quoc",
+   "name": "Bắc Lương Quốc (Cố Địa Thiên Trúc Giáo)",
+   "hub": false
+  },
+  {
+   "id": "pl_cuc_am_dao",
+   "name": "Cực Âm Đảo (Loạn Tinh Hải)",
+   "hub": false
+  },
+  {
+   "id": "ben_do_song_tam_ha_ngan",
+   "name": "Bến Đò Sông Tầm Hạ Ngạn",
+   "hub": false
+  },
+  {
+   "id": "cong_tam_nhip",
+   "name": "Cống Tam Nhịp (Kênh Đá Mới)",
+   "hub": false
+  },
+  {
+   "id": "song_tam_truoc_cong",
+   "name": "Mặt Nước Sông Tầm Trước Cống",
+   "hub": false
+  },
+  {
+   "id": "bai_da_sau_cong_tam_nhip",
+   "name": "Bãi Đá Sau Cống Tam Nhịp",
+   "hub": false
+  },
+  {
+   "id": "bai_de_da_mem_song_tam",
+   "name": "Bãi Đẻ Đá Mềm Sông Tầm",
+   "hub": false
+  },
+  {
+   "id": "khe_nuoc_tay_song_tam",
+   "name": "Khe Nước Tây Sông Tầm",
+   "hub": false
+  },
+  {
+   "id": "bai_cat_ha_luu",
+   "name": "Bãi Cát Hạ Lưu Sông Tầm",
+   "hub": false
+  },
+  {
+   "id": "vo_duong_da_lanh_ben_ha_ngan",
+   "name": "Võ Đường Đá Lạnh Bến Hạ Ngạn",
+   "hub": false
+  },
+  {
+   "id": "hieu_buon_ben_ha_ngan",
+   "name": "Hiệu Buôn Bến Hạ Ngạn",
+   "hub": false
+  },
+  {
+   "id": "cho_phuong_ha_ngan",
+   "name": "Chợ Phường Hạ Ngạn",
+   "hub": false
+  },
+  {
+   "id": "cong_duong_phu_nha_ha_ngan",
+   "name": "Công Đường Phủ Nha Hạ Ngạn",
+   "hub": false
+  },
+  {
+   "id": "de_song_tam",
+   "name": "Đê Sông Tầm",
+   "hub": false
+  },
+  {
+   "id": "nha_tro_ven_ben_ha_ngan",
+   "name": "Nhà Trọ Ven Bến Hạ Ngạn",
+   "hub": false
+  },
+  {
+   "id": "thuyen_hoa_ben_ha_ngan",
+   "name": "Xà Lan & Thuyền Hàng Bến Hạ Ngạn",
+   "hub": false
+  },
+  {
+   "id": "tuu_lau_ben_ha_ngan",
+   "name": "Tửu Lầu Bến Hạ Ngạn",
+   "hub": false
+  },
+  {
+   "id": "xuong_dong_thuyen_ha_ngan",
+   "name": "Xưởng Đóng Thuyền Hạ Ngạn",
+   "hub": false
+  },
+  {
+   "id": "pl_hang_ngam_bo_song_tam",
+   "name": "Khoang Hang Ngầm Bờ Sông Tầm",
+   "hub": false
+  }
+ ],
+ "edges": [
+  {
+   "a": "pl_xom_nho_ben_nui",
+   "b": "pl_thanh_nguu_tran",
+   "both": true,
+   "name": "Đường mòn Xóm nhỏ bên núi -> Thanh Ngưu Trấn",
+   "time": 1
+  },
+  {
+   "a": "pl_thanh_nguu_tran",
+   "b": "that_huyen",
+   "both": true,
+   "name": "Tuyến Thanh Ngưu Trấn -> Thất Huyền Môn (Thái Hà Sơn)",
+   "time": 1
+  },
+  {
+   "a": "that_huyen",
+   "b": "pl_luyen_cot_nhai",
+   "both": true,
+   "name": "Lối khảo hạch Thất Huyền Môn -> Luyện Cốt Nhai",
+   "time": 1
+  },
+  {
+   "a": "that_huyen",
+   "b": "pl_than_thu_coc",
+   "both": true,
+   "name": "Đường mòn Thất Huyền Môn -> Thần Thủ Cốc",
+   "time": 1
+  },
+  {
+   "a": "that_huyen",
+   "b": "pl_lac_sa_pha",
+   "both": true,
+   "name": "Đường xuống Lạc Sa Pha (Thái Hà Sơn -> Lạc Sa Pha)",
+   "time": 1
+  },
+  {
+   "a": "pl_kinh_chau",
+   "b": "gia_nguyen",
+   "both": true,
+   "name": "Đường bộ Kính Châu -> Lam Châu -> Gia Nguyên Thành",
+   "time": 1
+  },
+  {
+   "a": "pl_dai_van_ha_huong_lo",
+   "b": "gia_nguyen",
+   "both": true,
+   "name": "Đại Vận Hà Hương Lỗ -> Bến Gia Nguyên Thành",
+   "time": 1
+  },
+  {
+   "a": "gia_nguyen",
+   "b": "pl_quang_quy_thanh",
+   "both": true,
+   "name": "Tuyến Gia Nguyên Thành -> Quảng Quý Thành -> Thái Nam Sơn",
+   "time": 1
+  },
+  {
+   "a": "pl_quang_quy_thanh",
+   "b": "pl_thai_nam_coc",
+   "both": true,
+   "name": "Quảng Quý Thành -> Thái Nam Sơn -> Thái Nam Cốc",
+   "time": 1
+  },
+  {
+   "a": "pl_thai_nam_coc",
+   "b": "hoang_phong",
+   "both": true,
+   "name": "Quảng Quý / Thái Nam -> Kiến Châu -> Thái Nhạc Sơn Mạch (Hoàng Phong Cốc)",
+   "time": 1
+  },
+  {
+   "a": "hoang_phong",
+   "b": "duoc_coc",
+   "both": true,
+   "name": "Hoàng Phong Cốc -> Dược Cốc (cổng Huyết Sắc Cấm Địa)",
+   "time": 1
+  },
+  {
+   "a": "duoc_coc",
+   "b": "site_huyet_sac_cam_dia",
+   "both": false,
+   "name": "Cổng trận Dược Cốc -> Huyết Sắc Cấm Địa",
+   "time": 1
+  },
+  {
+   "a": "ben_song_khong_ten",
+   "b": "ben_do_le_thuy",
+   "both": true,
+   "name": "Đường thủy Bến sông không tên <-> Bến đò Lệ Thủy",
+   "time": 1
+  },
+  {
+   "a": "ben_do_le_thuy",
+   "b": "gia_nguyen",
+   "both": true,
+   "name": "Bến đò Lệ Thủy <-> Gia Nguyên Thành",
+   "time": 1
+  },
+  {
+   "a": "ben_song_khong_ten",
+   "b": "khe_lo_can",
+   "both": false,
+   "name": "Lối ẩn Khe Lộ Cạn (Bến sông không tên -> Khe Lộ Cạn)",
+   "time": 1
+  },
+  {
+   "a": "khe_lo_can",
+   "b": "kho_thoc_ngam",
+   "both": true,
+   "name": "Lối ẩn Khe Lộ Cạn -> Kho thóc ngầm dưới hai tấm bia",
+   "time": 1
+  },
+  {
+   "a": "kho_thoc_ngam",
+   "b": "dong_phu_tran_tuc",
+   "both": true,
+   "name": "Lối ẩn Kho thóc ngầm -> Động phủ Trần Túc",
+   "time": 1
+  },
+  {
+   "a": "ben_song_khong_ten",
+   "b": "y_quan_cu_a_luc",
+   "both": true,
+   "name": "Lối xóm bến -> Y quán cũ của A Lục",
+   "time": 1
+  },
+  {
+   "a": "gia_nguyen",
+   "b": "pl_phuong_thi_thai_nhac",
+   "both": true,
+   "name": "Tuyến buôn thảo dược Bến sông không tên -> Gia Nguyên -> Phường thị Thái Nhạc",
+   "time": 1
+  },
+  {
+   "a": "shk_chieu_dieu_son",
+   "b": "shk_nuu_duong_hien_duc",
+   "both": false,
+   "name": "Hướng Đông 300 dặm: Núi Chiêu Diêu -> Núi Nữu Dương (Sơn Hải Kinh)",
+   "time": 1
+  },
+  {
+   "a": "shk_hung_son_va_thien_tinh",
+   "b": "shk_van_son",
+   "both": false,
+   "name": "Hướng Bắc: Núi Hồn Sơn / Thiên Tính -> Bãi Bùn & Hệ Nước Sơn Hải Kinh",
+   "time": 1
+  },
+  {
+   "a": "kl_ly_chau_dong_thien",
+   "b": "kl_hong_chuc_tran",
+   "both": true,
+   "name": "Ly Châu Động Thiên -> Hồng Chúc Trấn (Hạo Nhiên Thiên Hạ)",
+   "time": 1
+  },
+  {
+   "a": "tn_hang_nhac_son",
+   "b": "tn_quyet_minh_coc",
+   "both": false,
+   "name": "Hằng Nhạc Sơn -> Quyết Minh Cốc (Chu Tước Tinh)",
+   "time": 1
+  },
+  {
+   "a": "cm_o_son_bo",
+   "b": "cm_ham_son_thanh",
+   "both": false,
+   "name": "Đông Hoang Ô Sơn Bộ -> Hàm Sơn Thành (Man Giới)",
+   "time": 1
+  },
+  {
+   "a": "nnvh_linh_khe_tong_son",
+   "b": "nnvh_huyet_khe_tong_son",
+   "both": true,
+   "name": "Trung-hạ du Thông Thiên Hà: Linh Khê Tông <-> Huyết Khê Tông",
+   "time": 1
+  },
+  {
+   "a": "sm_ly_thanh",
+   "b": "sm_bat_hu_thanh",
+   "both": true,
+   "name": "Hành lang Thiên Hạ Giới: Ly Thành <-> Bất Hủ Thành",
+   "time": 1
+  },
+  {
+   "a": "duoc_coc",
+   "b": "tn_quyet_minh_coc",
+   "both": false,
+   "name": "Khe Nứt Hư Không (Main World <-> Chu Tước Tu Ma Giới)",
+   "time": 3
+  },
+  {
+   "a": "hoang_phong",
+   "b": "cm_ham_son_thanh",
+   "both": false,
+   "name": "Hư Động Thời Gian (Main World <-> Man Giới Cầu Ma)",
+   "time": 3
+  },
+  {
+   "a": "pl_phuong_thi_thai_nhac",
+   "b": "ccn_thanh_mao_son",
+   "both": false,
+   "name": "Thương Lộ Khe Vực (Main World <-> Cổ Giới Nam Cương)",
+   "time": 3
+  },
+  {
+   "a": "gia_nguyen",
+   "b": "nnvh_linh_khe_tong_son",
+   "both": false,
+   "name": "Gương Cổ / Ức Dịch Liên Thông (Main World <-> Thông Thiên Giới)",
+   "time": 3
+  },
+  {
+   "a": "pl_phuong_thi_thai_nhac",
+   "b": "sm_bat_hu_thanh",
+   "both": false,
+   "name": "Chợ Đen Tấm Bia Biên Giới (Main World <-> Hồn Sủng Giới)",
+   "time": 3
+  },
+  {
+   "a": "ben_song_khong_ten",
+   "b": "kl_ly_chau_dong_thien",
+   "both": false,
+   "name": "Bến Thủy Công Nghệ Cổ (Main World <-> Hạo Nhiên Thiên Hạ)",
+   "time": 3
+  },
+  {
+   "a": "hoang_phong",
+   "b": "loan_tinh",
+   "both": false,
+   "name": "Truyền Tống Trận cổ -> Loạn Tinh Hải (Thiên Tinh Thành)",
+   "time": 1
+  },
+  {
+   "a": "site_huyet_sac_cam_dia",
+   "b": "pl_thach_dien_cam_dia",
+   "both": true,
+   "name": "Địa Đạo Cấm Địa -> Thạch Điện Ngầm",
+   "time": 1
+  },
+  {
+   "a": "hoang_phong",
+   "b": "pl_nhac_loc_dien_dia_hoa",
+   "both": true,
+   "name": "Hoàng Phong Cốc -> Địa Hỏa Ốc Phòng 18",
+   "time": 1
+  },
+  {
+   "a": "hoang_phong",
+   "b": "pl_linh_nhan_chi_tuyen",
+   "both": true,
+   "name": "Thái Nhạc -> Động Phủ Linh Nhãn Chi Tuyền",
+   "time": 1
+  },
+  {
+   "a": "hoang_phong",
+   "b": "pl_phuong_thi_thien_tinh",
+   "both": true,
+   "name": "Hoàng Phong Cốc -> Phường Thị Thiên Tinh Tông",
+   "time": 1
+  },
+  {
+   "a": "hoang_phong",
+   "b": "pl_yen_linh_bao",
+   "both": true,
+   "name": "Hoàng Phong Cốc -> Yến Linh Bảo (Lận Châu)",
+   "time": 1
+  },
+  {
+   "a": "pl_yen_linh_bao",
+   "b": "pl_linh_thach_khoang_co_truyen_tong",
+   "both": true,
+   "name": "Yến Linh Bảo -> Mỏ Linh Thạch Biên Cảnh",
+   "time": 1
+  },
+  {
+   "a": "pl_linh_thach_khoang_co_truyen_tong",
+   "b": "pl_kim_ma_thanh",
+   "both": true,
+   "name": "Mỏ Linh Thạch -> Kim Mã Thành",
+   "time": 1
+  },
+  {
+   "a": "pl_viet_kinh",
+   "b": "pl_hoang_cung_viet_kinh",
+   "both": true,
+   "name": "Việt Kinh -> Hoàng Cung Việt Kinh",
+   "time": 1
+  },
+  {
+   "a": "pl_viet_kinh",
+   "b": "pl_gia_nguyen_ly_phu",
+   "both": true,
+   "name": "Việt Kinh -> Gia Nguyên Thành (Tứ Bình Bang)",
+   "time": 1
+  },
+  {
+   "a": "pl_bach_tri_son",
+   "b": "pl_cuu_quoc_minh",
+   "both": true,
+   "name": "Bạch Trì Sơn -> Vùng Cửu Quốc Minh",
+   "time": 1
+  },
+  {
+   "a": "site_pntt_co_truyen_tong_tran_mo_linh_thach",
+   "b": "pl_co_dao_tay_nam",
+   "both": false,
+   "name": "Cổ Truyền Tống Trận Mỏ Linh Thạch -> Cô Đảo Loạn Tinh Hải",
+   "time": 1
+  },
+  {
+   "a": "pl_co_dao_tay_nam",
+   "b": "pl_khoi_tinh_dao",
+   "both": true,
+   "name": "Cô Đảo Tây Nam -> Khôi Tinh Đảo",
+   "time": 2
+  },
+  {
+   "a": "pl_khoi_tinh_dao",
+   "b": "pl_tieu_hoan_dao",
+   "both": true,
+   "name": "Khôi Tinh Đảo -> Tiểu Hoàn Đảo & Hải Viên Đảo",
+   "time": 2
+  },
+  {
+   "a": "pl_khoi_tinh_dao",
+   "b": "pl_thien_tinh_thanh",
+   "both": true,
+   "name": "Khôi Tinh Đảo -> Thiên Tinh Thành",
+   "time": 2
+  },
+  {
+   "a": "site_pntt_tinh_khong_dien_thien_tinh",
+   "b": "pl_ngung_thuy_dao_hong_ho",
+   "both": true,
+   "name": "Tinh Không Điện (Thiên Tinh Thành) -> Ngưng Thúy Đảo (Ngoại Hải)",
+   "time": 1
+  },
+  {
+   "a": "ben_do_song_tam_ha_ngan",
+   "b": "cong_tam_nhip",
+   "both": true,
+   "name": "Bến Đò Hạ Ngạn -> Trước Cống -> Cống Tam Nhịp -> Bãi Đá Sau Cống",
+   "time": 1
+  },
+  {
+   "a": "bai_de_da_mem_song_tam",
+   "b": "bai_cat_ha_luu",
+   "both": true,
+   "name": "Bãi Đẻ Đá Mềm -> Khe Nước Tây -> Bãi Cát Hạ Lưu",
+   "time": 1
+  },
+  {
+   "a": "cong_tam_nhip",
+   "b": "site_mbtm_hang_ngam_gam_san_cong",
+   "both": true,
+   "name": "Cống Tam Nhịp -> Khoang Ngầm Gầm Sàn Cống",
+   "time": 1
+  },
+  {
+   "a": "bai_de_da_mem_song_tam",
+   "b": "pl_hang_ngam_bo_song_tam",
+   "both": true,
+   "name": "Bãi Đẻ Đá Mềm -> Khoang Hang Ngầm Bờ Sông Tầm",
+   "time": 1
+  }
+ ],
+ "realms": [
+  {
+   "id": "pntt_phap_pham_nhan",
+   "name": "Phàm Nhân",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_luyen_khi",
+    "pntt_vo_giang_ho",
+    "pntt_linh_the_dac_thu",
+    "mbtm_vo_su_giang_ho",
+    "mbtm_thuong_nhan_phuong_hoi"
+   ],
+   "prep": "Học chữ, rèn tay nghề, giữ sổ sách hoặc giữ thân khỏe",
+   "risk": "Chết sớm trước 41 tuổi vì bệnh/tai nạn/bạo lực giang hồ"
+  },
+  {
+   "id": "pntt_vo_giang_ho",
+   "name": "Võ Công Giang Hồ (Phàm Nhân)",
+   "sys": "pntt_vo_hoc",
+   "next": [
+    "pntt_thi_khoi_khuc_hon"
+   ],
+   "prep": "Tích lũy ngân lượng mua thảo dược, tránh nội thương",
+   "risk": "Tử trận dưới quân nỏ hoặc pháp thuật (như Lạc Nhật Phong M0076–0095)"
+  },
+  {
+   "id": "pntt_thi_khoi_khuc_hon",
+   "name": "Thi Khôi / Luyện Thi (Khúc Hồn)",
+   "sys": "pntt_thi_khoi",
+   "next": [
+    "pntt_thi_khoi_sat_dan_hoa_than"
+   ],
+   "prep": "Nếu là đồng hành: tìm cách phá Dẫn Hồn Chung trước khi hoàn tất luyện thi",
+   "risk": "Hoàn toàn trở thành Khúc Hồn của Tứ Bình Bang (M0125)"
+  },
+  {
+   "id": "pntt_phap_luyen_khi",
+   "name": "Luyện Khí Kỳ",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_truc_co"
+   ],
+   "prep": "Kiếm đan dược (tự trồng/mua), giữ Trúc Cơ Đan trước khi kẹt tầng 10–13, tránh phế mạch như npc_bskt_tran_tuc (tầng 2)",
+   "risk": "Vỡ đan điền nhẹ, rớt 1–2 tầng hoặc kẹt vĩnh viễn ở tầng 2–4 (như Trần Túc / Lữ Thanh)"
+  },
+  {
+   "id": "pntt_phap_truc_co",
+   "name": "Trúc Cơ Kỳ",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_ket_dan",
+    "pntt_phap_tam_chuyen_trong_nguyen",
+    "pntt_phap_gia_dan_sat_dan"
+   ],
+   "prep": "Tích lũy 2–3 viên Trúc Cơ Đan nếu là ngụy linh căn, tìm linh mạch động phủ yên tĩnh",
+   "risk": "Hóa lỏng thất bại, kinh mạch vỡ nát, rớt về Luyện Khí tầng 9–10 hoặc tàn phế"
+  },
+  {
+   "id": "pntt_phap_ket_dan",
+   "name": "Kết Đan Kỳ",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_nguyen_anh"
+   ],
+   "prep": "Chuẩn bị Tuyết Linh Thủy, Thiên Hỏa Dịch, Hàng Trần Đan, động phủ linh mạch ổn định và Tam Chuyển Trọng Nguyên Công (M0376–M0398)",
+   "risk": "Đan nứt vỡ, trọng thương đạo cơ rớt về Trúc Cơ hậu kỳ"
+  },
+  {
+   "id": "pntt_phap_nguyen_anh",
+   "name": "Nguyên Anh Kỳ",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_hoa_than"
+   ],
+   "prep": "Tích lũy thần thức (Đại Diễn Quyết), chuẩn bị nhiều tầng đại trận hộ sơn",
+   "risk": "Kim Đan vỡ nát, chỉ còn tàn hồn trốn đoạt xá (như Dư Tử Đồng)"
+  },
+  {
+   "id": "pntt_phap_hoa_than",
+   "name": "Hóa Thần Kỳ",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_luyen_hu"
+   ],
+   "prep": "Tìm Không Gian Tiết Điểm hoặc đồng minh hợp lực ở bí cảnh Nhân Giới",
+   "risk": "Chết già tại Nhân Giới vì không vượt nổi màng ngăn Hóa Thần"
+  },
+  {
+   "id": "pntt_phap_luyen_hu",
+   "name": "Luyện Hư Kỳ",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_hop_the"
+   ],
+   "prep": "Chuẩn bị pháp bảo kháng lôi/hỏa kiếp và đội hình hộ pháp ở Thiên Uyên Thành",
+   "risk": "Thân tử đạo tiêu dưới Đại Thiên Kiếp"
+  },
+  {
+   "id": "pntt_phap_hop_the",
+   "name": "Hợp Thể Kỳ",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_dai_thua"
+   ],
+   "prep": "Luyện thành công pháp rèn thể & thần thức Linh Giới",
+   "risk": "Tan rã Pháp Tướng, tử vong trong kiếp"
+  },
+  {
+   "id": "pntt_phap_dai_thua",
+   "name": "Đại Thừa Kỳ",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_chan_tien"
+   ],
+   "prep": "Thu thập nguyên liệu tiên giới rơi rớt (Cực Nguyên Tinh, Chân Hồn Đan)",
+   "risk": "Vẫn lạc trong Đại Thiên Kiếp hoặc dưới tay Chân Tiên"
+  },
+  {
+   "id": "pntt_phap_chan_tien",
+   "name": "Độ Kiếp Phi Thăng → Chân Tiên",
+   "sys": "pntt_phap_tu",
+   "next": [],
+   "prep": "Hao hàng ngàn năm thu Cực Nguyên Tinh, luyện bảo khắc chế lôi, sắp xếp hậu sự Linh Giới",
+   "risk": "Hồn phi phách tán dưới kiếp phi thăng"
+  },
+  {
+   "id": "kl_vo_ne_phoi",
+   "name": "Nhất Cảnh · Nê Phôi",
+   "sys": "kl_vo_phu",
+   "next": [
+    "kl_vo_moc_thai"
+   ],
+   "prep": "Chuẩn bị thuốc ngâm, giữ nhịp hơi thở và bản tâm không gãy",
+   "risk": "Đứt hơi tiên thiên hoặc tổn thương thần ý, rớt bậc"
+  },
+  {
+   "id": "kl_vo_moc_thai",
+   "name": "Nhị Cảnh · Mộc Thai",
+   "sys": "kl_vo_phu",
+   "next": [
+    "kl_vo_thuy_ngan"
+   ],
+   "prep": "Chuẩn bị thuốc ngâm, giữ nhịp hơi thở và bản tâm không gãy",
+   "risk": "Đứt hơi tiên thiên hoặc tổn thương thần ý, rớt bậc"
+  },
+  {
+   "id": "kl_vo_thuy_ngan",
+   "name": "Tam Cảnh · Thủy Ngân",
+   "sys": "kl_vo_phu",
+   "next": [
+    "kl_vo_luyen_khi_tam_canh"
+   ],
+   "prep": "Chuẩn bị thuốc ngâm, giữ nhịp hơi thở và bản tâm không gãy",
+   "risk": "Đứt hơi tiên thiên hoặc tổn thương thần ý, rớt bậc"
+  },
+  {
+   "id": "kl_vo_luyen_khi_tam_canh",
+   "name": "Luyện Khí Tam Cảnh (Tứ · Ngũ · Lục Cảnh)",
+   "sys": "kl_vo_phu",
+   "next": [
+    "kl_vo_kim_than"
+   ],
+   "prep": "Chuẩn bị thuốc ngâm, giữ nhịp hơi thở và bản tâm không gãy",
+   "risk": "Đứt hơi tiên thiên hoặc tổn thương thần ý, rớt bậc"
+  },
+  {
+   "id": "kl_vo_kim_than",
+   "name": "Thất Cảnh · Kim Thân",
+   "sys": "kl_vo_phu",
+   "next": [
+    "kl_vo_vu_hoa"
+   ],
+   "prep": "Chuẩn bị thuốc ngâm, giữ nhịp hơi thở và bản tâm không gãy",
+   "risk": "Đứt hơi tiên thiên hoặc tổn thương thần ý, rớt bậc"
+  },
+  {
+   "id": "kl_vo_vu_hoa",
+   "name": "Bát Cảnh · Vũ Hóa (Viễn Du)",
+   "sys": "kl_vo_phu",
+   "next": [
+    "kl_vo_son_dien"
+   ],
+   "prep": "Chuẩn bị thuốc ngâm, giữ nhịp hơi thở và bản tâm không gãy",
+   "risk": "Đứt hơi tiên thiên hoặc tổn thương thần ý, rớt bậc"
+  },
+  {
+   "id": "kl_vo_son_dien",
+   "name": "Cửu Cảnh · Sơn Điên",
+   "sys": "kl_vo_phu",
+   "next": [
+    "kl_vo_chi_canh"
+   ],
+   "prep": "Chuẩn bị thuốc ngâm, giữ nhịp hơi thở và bản tâm không gãy",
+   "risk": "Đứt hơi tiên thiên hoặc tổn thương thần ý, rớt bậc"
+  },
+  {
+   "id": "kl_vo_chi_canh",
+   "name": "Thập Cảnh · Chỉ Cảnh",
+   "sys": "kl_vo_phu",
+   "next": [
+    "kl_vo_than_dao_quy_chan"
+   ],
+   "prep": "Chuẩn bị thuốc ngâm, giữ nhịp hơi thở và bản tâm không gãy",
+   "risk": "Đứt hơi tiên thiên hoặc tổn thương thần ý, rớt bậc"
+  },
+  {
+   "id": "kl_vo_than_dao_quy_chan",
+   "name": "Thập Nhất Cảnh · Thần Đạo / Quy Chân",
+   "sys": "kl_vo_phu",
+   "next": [],
+   "prep": "Chuẩn bị thuốc ngâm, giữ nhịp hơi thở và bản tâm không gãy",
+   "risk": "Đứt hơi tiên thiên hoặc tổn thương thần ý, rớt bậc"
+  },
+  {
+   "id": "kl_truong_sinh_kieu_dut",
+   "name": "Trường Sinh Kiều Đứt (Tàn Phế Luyện Khí)",
+   "sys": "kl_luyen_khi_si",
+   "next": [
+    "kl_vo_ne_phoi"
+   ],
+   "prep": "Nhờ người am hiểu bảo hộ hoặc nắm chặt một đạo lý sống",
+   "risk": "Chết sớm trước tuổi trưởng thành"
+  },
+  {
+   "id": "kl_lks_ha_ngu_canh",
+   "name": "Hạ Ngũ Cảnh (Cảnh 1–5 Luyện Khí Sĩ)",
+   "sys": "kl_luyen_khi_si",
+   "next": [
+    "kl_lks_dong_phu",
+    "kl_truong_sinh_kieu_dut"
+   ],
+   "prep": "Tránh 'ăn trước trả sau' bằng ngoại dược khiến kẹt trần ở Kim Đan (M0833)",
+   "risk": "Vỡ khí phủ hoặc hồn phi phách tán"
+  },
+  {
+   "id": "kl_lks_dong_phu",
+   "name": "Đệ Lục Cảnh · Động Phủ Cảnh",
+   "sys": "kl_luyen_khi_si",
+   "next": [
+    "kl_lks_quan_hai"
+   ],
+   "prep": "Tránh 'ăn trước trả sau' bằng ngoại dược khiến kẹt trần ở Kim Đan (M0833)",
+   "risk": "Vỡ khí phủ hoặc hồn phi phách tán"
+  },
+  {
+   "id": "kl_lks_quan_hai",
+   "name": "Đệ Thất Cảnh · Quan Hải Cảnh",
+   "sys": "kl_luyen_khi_si",
+   "next": [
+    "kl_lks_long_mon"
+   ],
+   "prep": "Tránh 'ăn trước trả sau' bằng ngoại dược khiến kẹt trần ở Kim Đan (M0833)",
+   "risk": "Vỡ khí phủ hoặc hồn phi phách tán"
+  },
+  {
+   "id": "kl_lks_long_mon",
+   "name": "Đệ Bát Cảnh · Long Môn Cảnh",
+   "sys": "kl_luyen_khi_si",
+   "next": [
+    "kl_lks_kim_dan"
+   ],
+   "prep": "Tránh 'ăn trước trả sau' bằng ngoại dược khiến kẹt trần ở Kim Đan (M0833)",
+   "risk": "Vỡ khí phủ hoặc hồn phi phách tán"
+  },
+  {
+   "id": "kl_lks_kim_dan",
+   "name": "Đệ Cửu Cảnh · Kim Đan Cảnh",
+   "sys": "kl_luyen_khi_si",
+   "next": [
+    "kl_lks_nguyen_anh"
+   ],
+   "prep": "Tránh 'ăn trước trả sau' bằng ngoại dược khiến kẹt trần ở Kim Đan (M0833)",
+   "risk": "Vỡ khí phủ hoặc hồn phi phách tán"
+  },
+  {
+   "id": "kl_lks_nguyen_anh",
+   "name": "Đệ Thập Cảnh · Nguyên Anh (Địa Tiên)",
+   "sys": "kl_luyen_khi_si",
+   "next": [
+    "kl_lks_ngoc_phac"
+   ],
+   "prep": "Tránh 'ăn trước trả sau' bằng ngoại dược khiến kẹt trần ở Kim Đan (M0833)",
+   "risk": "Vỡ khí phủ hoặc hồn phi phách tán"
+  },
+  {
+   "id": "kl_lks_ngoc_phac",
+   "name": "Đệ Thập Nhất Cảnh · Ngọc Phác Cảnh",
+   "sys": "kl_luyen_khi_si",
+   "next": [
+    "kl_lks_tien_nhan"
+   ],
+   "prep": "Tránh 'ăn trước trả sau' bằng ngoại dược khiến kẹt trần ở Kim Đan (M0833)",
+   "risk": "Vỡ khí phủ hoặc hồn phi phách tán"
+  },
+  {
+   "id": "kl_lks_tien_nhan",
+   "name": "Đệ Thập Nhị Cảnh · Tiên Nhân (Cầu Chân)",
+   "sys": "kl_luyen_khi_si",
+   "next": [
+    "kl_lks_phi_thang"
+   ],
+   "prep": "Tránh 'ăn trước trả sau' bằng ngoại dược khiến kẹt trần ở Kim Đan (M0833)",
+   "risk": "Vỡ khí phủ hoặc hồn phi phách tán"
+  },
+  {
+   "id": "kl_lks_phi_thang",
+   "name": "Đệ Thập Tam Cảnh · Phi Thăng Cảnh",
+   "sys": "kl_luyen_khi_si",
+   "next": [
+    "kl_lks_thap_tu"
+   ],
+   "prep": "Tránh 'ăn trước trả sau' bằng ngoại dược khiến kẹt trần ở Kim Đan (M0833)",
+   "risk": "Vỡ khí phủ hoặc hồn phi phách tán"
+  },
+  {
+   "id": "kl_lks_thap_tu",
+   "name": "Đệ Thập Tứ Cảnh (Hợp Đạo)",
+   "sys": "kl_luyen_khi_si",
+   "next": [
+    "kl_lks_thap_ngu"
+   ],
+   "prep": "Tránh 'ăn trước trả sau' bằng ngoại dược khiến kẹt trần ở Kim Đan (M0833)",
+   "risk": "Vỡ khí phủ hoặc hồn phi phách tán"
+  },
+  {
+   "id": "kl_lks_thap_ngu",
+   "name": "Đệ Thập Ngũ Cảnh (Ngụy / Chân)",
+   "sys": "kl_luyen_khi_si",
+   "next": [],
+   "prep": "Tránh 'ăn trước trả sau' bằng ngoại dược khiến kẹt trần ở Kim Đan (M0833)",
+   "risk": "Vỡ khí phủ hoặc hồn phi phách tán"
+  },
+  {
+   "id": "tn_phap_ngung_khi",
+   "name": "Ngưng Khí Kỳ (1–15 tầng)",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_truc_co"
+   ],
+   "prep": "Giữ kín bảo vật, chuẩn bị đan dược tránh đào thải của tông môn",
+   "risk": "Thất bại, tổn thọ hoặc mất thân xác phải đoạt xá"
+  },
+  {
+   "id": "tn_phap_truc_co",
+   "name": "Trúc Cơ Kỳ",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_ket_dan",
+    "tn_phap_cuc_canh"
+   ],
+   "prep": "Giữ kín bảo vật, chuẩn bị đan dược tránh đào thải của tông môn",
+   "risk": "Thất bại, tổn thọ hoặc mất thân xác phải đoạt xá"
+  },
+  {
+   "id": "tn_phap_ket_dan",
+   "name": "Kết Đan Kỳ (Chính thống)",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_nguyen_anh"
+   ],
+   "prep": "Giữ kín bảo vật, chuẩn bị đan dược tránh đào thải của tông môn",
+   "risk": "Thất bại, tổn thọ hoặc mất thân xác phải đoạt xá"
+  },
+  {
+   "id": "tn_phap_nguyen_anh",
+   "name": "Nguyên Anh Kỳ",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_hoa_than"
+   ],
+   "prep": "Giữ kín bảo vật, chuẩn bị đan dược tránh đào thải của tông môn",
+   "risk": "Thất bại, tổn thọ hoặc mất thân xác phải đoạt xá"
+  },
+  {
+   "id": "tn_phap_hoa_than",
+   "name": "Hóa Thần Kỳ",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_anh_bien"
+   ],
+   "prep": "Giữ kín bảo vật, chuẩn bị đan dược tránh đào thải của tông môn",
+   "risk": "Thất bại, tổn thọ hoặc mất thân xác phải đoạt xá"
+  },
+  {
+   "id": "tn_phap_anh_bien",
+   "name": "Anh Biến Kỳ",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_van_dinh"
+   ],
+   "prep": "Giữ kín bảo vật, chuẩn bị đan dược tránh đào thải của tông môn",
+   "risk": "Thất bại, tổn thọ hoặc mất thân xác phải đoạt xá"
+  },
+  {
+   "id": "tn_phap_van_dinh",
+   "name": "Vấn Đỉnh Kỳ",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_am_hu_duong_thuc"
+   ],
+   "prep": "Giữ kín bảo vật, chuẩn bị đan dược tránh đào thải của tông môn",
+   "risk": "Thất bại, tổn thọ hoặc mất thân xác phải đoạt xá"
+  },
+  {
+   "id": "tn_phap_cuc_canh",
+   "name": "Cực Cảnh (Dị Biến Âm Hàn — Ngõ Cụt Kết Anh)",
+   "sys": "tn_tu_chan_phap",
+   "next": [],
+   "prep": "Chuẩn bị Thần Đạo Thuật tách Phân Thân hoặc tìm truyền thừa Cổ Thần (Toái Tinh Loạn)",
+   "risk": "Cưỡng ép Kết Anh gây nổ Kim Đan tan xác"
+  },
+  {
+   "id": "tn_phap_am_hu_duong_thuc",
+   "name": "Âm Hư · Dương Thực",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_khuy_niet"
+   ],
+   "prep": "Tích lũy nhiều phân thân/bản nguyên",
+   "risk": "Sụp đổ bản nguyên, rớt cảnh nặng"
+  },
+  {
+   "id": "tn_phap_khuy_niet",
+   "name": "Khuy Niết Cảnh",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_tinh_niet"
+   ],
+   "prep": "Tích lũy nhiều phân thân/bản nguyên",
+   "risk": "Sụp đổ bản nguyên, rớt cảnh nặng"
+  },
+  {
+   "id": "tn_phap_tinh_niet",
+   "name": "Tịnh Niết Cảnh",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_toai_niet"
+   ],
+   "prep": "Tích lũy nhiều phân thân/bản nguyên",
+   "risk": "Sụp đổ bản nguyên, rớt cảnh nặng"
+  },
+  {
+   "id": "tn_phap_toai_niet",
+   "name": "Toái Niết Cảnh",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_khong_niet"
+   ],
+   "prep": "Tích lũy nhiều phân thân/bản nguyên",
+   "risk": "Sụp đổ bản nguyên, rớt cảnh nặng"
+  },
+  {
+   "id": "tn_phap_khong_niet",
+   "name": "Không Niết Cảnh",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_khong_linh"
+   ],
+   "prep": "Tích lũy nhiều phân thân/bản nguyên",
+   "risk": "Sụp đổ bản nguyên, rớt cảnh nặng"
+  },
+  {
+   "id": "tn_phap_khong_linh",
+   "name": "Không Linh Cảnh",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_khong_huyen"
+   ],
+   "prep": "Tích lũy nhiều phân thân/bản nguyên",
+   "risk": "Sụp đổ bản nguyên, rớt cảnh nặng"
+  },
+  {
+   "id": "tn_phap_khong_huyen",
+   "name": "Không Huyền Cảnh",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_khong_kiep"
+   ],
+   "prep": "Tích lũy nhiều phân thân/bản nguyên",
+   "risk": "Sụp đổ bản nguyên, rớt cảnh nặng"
+  },
+  {
+   "id": "tn_phap_khong_kiep",
+   "name": "Không Kiếp Cảnh (Đại Thiên Tôn)",
+   "sys": "tn_tu_chan_phap",
+   "next": [
+    "tn_phap_dap_thien"
+   ],
+   "prep": "Tích lũy nhiều phân thân/bản nguyên",
+   "risk": "Sụp đổ bản nguyên, rớt cảnh nặng"
+  },
+  {
+   "id": "tn_phap_dap_thien",
+   "name": "Đạp Thiên Cảnh (Bước Thứ Tư)",
+   "sys": "tn_tu_chan_phap",
+   "next": [],
+   "prep": "Tích lũy nhiều phân thân/bản nguyên",
+   "risk": "Sụp đổ bản nguyên, rớt cảnh nặng"
+  },
+  {
+   "id": "tn_cothan_nhat_tinh",
+   "name": "Cổ Thần Nhất Tinh (→ Tứ Tinh tái tổ hợp)",
+   "sys": "tn_co_than",
+   "next": [
+    "tn_cothan_cuu_tinh"
+   ],
+   "prep": "Tách Phân Thân đi đường Pháp Tu riêng để giữ nghề và tính linh hoạt (M0176–201)",
+   "risk": "Bị Thác Sâm đoạt xá hoặc nổ tung thân thể khi tái tổ hợp"
+  },
+  {
+   "id": "tn_cothan_cuu_tinh",
+   "name": "Cửu Tinh Cổ Thần / Hoàng Tôn → Cổ Tổ",
+   "sys": "tn_co_than",
+   "next": [],
+   "prep": "Bảo vệ Tổ Miếu",
+   "risk": "Tổn lạc trong đại chiến"
+  },
+  {
+   "id": "cm_man_ngung_huyet",
+   "name": "Ngưng Huyết Cảnh (1–999 Huyết Tuyến)",
+   "sys": "cm_tu_man",
+   "next": [
+    "cm_man_khai_tran",
+    "cm_man_ta_man"
+   ],
+   "prep": "Luyện Thối Tán trong mảnh đá đen, học Tâm Động Nhập Vi (6 con số thăng bằng M0067)",
+   "risk": "Vỡ mạch máu chết khi cưỡng ép tăng huyết tuyến"
+  },
+  {
+   "id": "cm_man_ta_man",
+   "name": "Tà Man (Đốt Thọ Cưỡng Ép)",
+   "sys": "cm_tu_man",
+   "next": [],
+   "prep": "Cân nhắc giải pháp giữ mạng khác trước khi ký khế ước Tà Man",
+   "risk": "Cháy sạch thọ nguyên chết tại trận (Nam Tùng)"
+  },
+  {
+   "id": "cm_man_khai_tran",
+   "name": "Khai Trần Cảnh (Thần Tướng)",
+   "sys": "cm_tu_man",
+   "next": [
+    "cm_man_te_cot"
+   ],
+   "prep": "Luyện Đoạt Linh Tán dẫn lôi (M0194), tách ý thức Tư Mã Tín khỏi bảo vật",
+   "risk": "Chết dưới thử thách Thần Tượng hoặc lôi kiếp"
+  },
+  {
+   "id": "cm_man_te_cot",
+   "name": "Tế Cốt Cảnh",
+   "sys": "cm_tu_man",
+   "next": [
+    "cm_man_hon"
+   ],
+   "prep": "Chuẩn bị Man Cốt và Lạc Ấn Thuật",
+   "risk": "Tàn phế xương cốt"
+  },
+  {
+   "id": "cm_man_hon",
+   "name": "Man Hồn Cảnh (Man Tượng)",
+   "sys": "cm_tu_man",
+   "next": [
+    "cm_man_than"
+   ],
+   "prep": "Tìm cách vượt sự đứt đoạn truyền thừa sau Man Hồn",
+   "risk": "Tụt về Tế Cốt suy yếu"
+  },
+  {
+   "id": "cm_man_than",
+   "name": "Man Thần (Vị Giới Chi Lực)",
+   "sys": "cm_tu_man",
+   "next": [
+    "cm_tien_dao_kiep_duong"
+   ],
+   "prep": "Hiểu bí mật Thánh Khí Man Tộc",
+   "risk": "Vỡ Vị Giới"
+  },
+  {
+   "id": "cm_tien_ngung_khi",
+   "name": "Tiên Pháp Ngưng Khí (Song Tu)",
+   "sys": "cm_tien_toc_ngoai_vuc",
+   "next": [
+    "cm_tien_linh_tien"
+   ],
+   "prep": "Che giấu khí tức Tiên Tộc trước Thánh Khí Man Tộc 50 năm/lần (M0613)",
+   "risk": "Vỡ Ảnh Thân (Xuân/Hạ/Thu Ảnh) gây trọng thương bản thể (M1407)"
+  },
+  {
+   "id": "cm_tien_linh_tien",
+   "name": "Linh Tiên → Mệnh Hồn → Sinh Sinh Bất Tức",
+   "sys": "cm_tien_toc_ngoai_vuc",
+   "next": [
+    "cm_tien_dao_kiep_duong"
+   ],
+   "prep": "Che giấu khí tức Tiên Tộc trước Thánh Khí Man Tộc 50 năm/lần (M0613)",
+   "risk": "Vỡ Ảnh Thân (Xuân/Hạ/Thu Ảnh) gây trọng thương bản thể (M1407)"
+  },
+  {
+   "id": "cm_tien_dao_kiep_duong",
+   "name": "Kiếp Dương Cảnh (qua Kiếp Nguyệt)",
+   "sys": "cm_tien_toc_ngoai_vuc",
+   "next": [
+    "cm_tien_chuong_duyen"
+   ],
+   "prep": "Che giấu khí tức Tiên Tộc trước Thánh Khí Man Tộc 50 năm/lần (M0613)",
+   "risk": "Vỡ Ảnh Thân (Xuân/Hạ/Thu Ảnh) gây trọng thương bản thể (M1407)"
+  },
+  {
+   "id": "cm_tien_chuong_duyen",
+   "name": "Chưởng Duyên Sinh Diệt → Đạo Vô Nhai",
+   "sys": "cm_tien_toc_ngoai_vuc",
+   "next": [
+    "cm_tien_dao_than_ton"
+   ],
+   "prep": "Che giấu khí tức Tiên Tộc trước Thánh Khí Man Tộc 50 năm/lần (M0613)",
+   "risk": "Vỡ Ảnh Thân (Xuân/Hạ/Thu Ảnh) gây trọng thương bản thể (M1407)"
+  },
+  {
+   "id": "cm_tien_dao_than_ton",
+   "name": "Đạo Linh → Đạo Thần (1–9 Trọng) → Đạo Tôn / Đạp Thiên",
+   "sys": "cm_tien_toc_ngoai_vuc",
+   "next": [],
+   "prep": "Che giấu khí tức Tiên Tộc trước Thánh Khí Man Tộc 50 năm/lần (M0613)",
+   "risk": "Vỡ Ảnh Thân (Xuân/Hạ/Thu Ảnh) gây trọng thương bản thể (M1407)"
+  },
+  {
+   "id": "ccn_cosu_nhat_chuyen",
+   "name": "Nhất Chuyển Cổ Sư",
+   "sys": "ccn_co_su",
+   "next": [
+    "ccn_cosu_nhi_chuyen"
+   ],
+   "prep": "Dự trữ nguyên thạch, thức ăn cổ, Tửu Trùng để cô đặc chân nguyên (M0017)",
+   "risk": "Vỡ vách Không Khiếu, tụt tiểu giai hoặc tàn phế"
+  },
+  {
+   "id": "ccn_cosu_nhi_chuyen",
+   "name": "Nhị Chuyển Cổ Sư",
+   "sys": "ccn_co_su",
+   "next": [
+    "ccn_cosu_tam_chuyen"
+   ],
+   "prep": "Dự trữ nguyên thạch, thức ăn cổ, Tửu Trùng để cô đặc chân nguyên (M0017)",
+   "risk": "Vỡ vách Không Khiếu, tụt tiểu giai hoặc tàn phế"
+  },
+  {
+   "id": "ccn_cosu_tam_chuyen",
+   "name": "Tam Chuyển Cổ Sư",
+   "sys": "ccn_co_su",
+   "next": [
+    "ccn_cosu_tu_chuyen",
+    "ccn_thap_tuyet_tu_bao"
+   ],
+   "prep": "Dự trữ nguyên thạch, thức ăn cổ, Tửu Trùng để cô đặc chân nguyên (M0017)",
+   "risk": "Vỡ vách Không Khiếu, tụt tiểu giai hoặc tàn phế"
+  },
+  {
+   "id": "ccn_cosu_tu_chuyen",
+   "name": "Tứ Chuyển Cổ Sư",
+   "sys": "ccn_co_su",
+   "next": [
+    "ccn_cosu_ngu_chuyen"
+   ],
+   "prep": "Dự trữ nguyên thạch, thức ăn cổ, Tửu Trùng để cô đặc chân nguyên (M0017)",
+   "risk": "Vỡ vách Không Khiếu, tụt tiểu giai hoặc tàn phế"
+  },
+  {
+   "id": "ccn_cosu_ngu_chuyen",
+   "name": "Ngũ Chuyển Cổ Sư",
+   "sys": "ccn_co_su",
+   "next": [
+    "ccn_cotien_luc_chuyen",
+    "ccn_phi_cuong_dead_end"
+   ],
+   "prep": "Dự trữ nguyên thạch, thức ăn cổ, Tửu Trùng để cô đặc chân nguyên (M0017)",
+   "risk": "Vỡ vách Không Khiếu, tụt tiểu giai hoặc tàn phế"
+  },
+  {
+   "id": "ccn_thap_tuyet_tu_bao",
+   "name": "Thập Tuyệt Thể (Nguy Cơ Tự Bạo)",
+   "sys": "ccn_co_su",
+   "next": [],
+   "prep": "Từ bỏ tu vi hoặc tìm cổ chuyển thân trước Tam–Tứ chuyển",
+   "risk": "Chết nổ tan xác cùng đồng minh và kẻ thù"
+  },
+  {
+   "id": "ccn_phi_cuong_dead_end",
+   "name": "Phi Cương (Tử Khiếu Đình Trệ)",
+   "sys": "ccn_co_su",
+   "next": [],
+   "prep": "Tìm cách phục sinh hoặc Chí Tôn Tiên Thai Cổ nếu muốn phá đường cụt",
+   "risk": "Chết dưới tay Thần Bộ hoặc Thiên Hạc Thượng Nhân"
+  },
+  {
+   "id": "ccn_cotien_luc_chuyen",
+   "name": "Lục Chuyển Cổ Tiên (Phúc Địa)",
+   "sys": "ccn_co_tien",
+   "next": [
+    "ccn_cotien_that_chuyen"
+   ],
+   "prep": "Chuẩn bị sát chiêu Tiên Đạo, điều chỉnh dòng chảy thời gian Phúc Địa",
+   "risk": "Chết trong Hạo Kiếp, Phúc Địa rơi xuống thành Bí Cảnh"
+  },
+  {
+   "id": "ccn_cotien_that_chuyen",
+   "name": "Thất Chuyển Cổ Tiên (Phúc Địa)",
+   "sys": "ccn_co_tien",
+   "next": [
+    "ccn_cotien_bat_chuyen"
+   ],
+   "prep": "Chuẩn bị sát chiêu Tiên Đạo, điều chỉnh dòng chảy thời gian Phúc Địa",
+   "risk": "Chết trong Hạo Kiếp, Phúc Địa rơi xuống thành Bí Cảnh"
+  },
+  {
+   "id": "ccn_cotien_bat_chuyen",
+   "name": "Bát Chuyển Cổ Tiên (Động Thiên & Á Tiên Tôn)",
+   "sys": "ccn_co_tien",
+   "next": [
+    "ccn_cotien_cuu_chuyen"
+   ],
+   "prep": "Chuẩn bị sát chiêu Tiên Đạo, điều chỉnh dòng chảy thời gian Phúc Địa",
+   "risk": "Chết trong Hạo Kiếp, Phúc Địa rơi xuống thành Bí Cảnh"
+  },
+  {
+   "id": "ccn_cotien_cuu_chuyen",
+   "name": "Cửu Chuyển Tôn Giả (Tiên Tôn / Ma Tôn)",
+   "sys": "ccn_co_tien",
+   "next": [],
+   "prep": "Chuẩn bị sát chiêu Tiên Đạo, điều chỉnh dòng chảy thời gian Phúc Địa",
+   "risk": "Chết trong Hạo Kiếp, Phúc Địa rơi xuống thành Bí Cảnh"
+  },
+  {
+   "id": "nnvh_phap_ngung_khi",
+   "name": "Ngưng Khí Kỳ (1–10 Tầng)",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [
+    "nnvh_phap_truc_co_pham",
+    "nnvh_phap_truc_co_dia",
+    "nnvh_phap_truc_co_thien"
+   ],
+   "prep": "Tìm công pháp Nhập Vi nhiều tầng (Địa Mạch) hoặc suất Vẫn Kiếm Thâm Uyên (Thiên Đạo)",
+   "risk": "Hỏng khí hải trong lúc Trúc Cơ"
+  },
+  {
+   "id": "nnvh_phap_truc_co_pham",
+   "name": "Phàm Đạo Trúc Cơ (Ngõ Cụt Kết Đan)",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [],
+   "prep": "Tránh chọn lộ trình này nếu còn muốn lên Kết Đan",
+   "risk": "Vỡ đan điền không Trúc Cơ nổi"
+  },
+  {
+   "id": "nnvh_phap_truc_co_dia",
+   "name": "Địa Mạch Trúc Cơ (1–9 Triều Tịch)",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [
+    "nnvh_phap_ket_dan"
+   ],
+   "prep": "Sưu tầm nhiều công pháp Nhập Vi trước khi xuống Thâm Uyên",
+   "risk": "Rơi xuống Phàm Đạo Trúc Cơ hoặc trọng thương"
+  },
+  {
+   "id": "nnvh_phap_truc_co_thien",
+   "name": "Thiên Đạo Trúc Cơ",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [
+    "nnvh_phap_ket_dan"
+   ],
+   "prep": "Chuẩn bị át chủ bài (Bất Tử Trường Sinh Công) chống lại đồng loạt thiên kiêu",
+   "risk": "Chết trong Vẫn Kiếm Thâm Uyên"
+  },
+  {
+   "id": "nnvh_phap_ket_dan",
+   "name": "Kết Đan (Hàn Môn / Địa / Thiên Đan)",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [
+    "nnvh_phap_nguyen_anh"
+   ],
+   "prep": "Chuẩn bị Thiên Đạo chi khí / Vĩnh Hằng Chi Hoa",
+   "risk": "Tổn thọ nặng"
+  },
+  {
+   "id": "nnvh_phap_nguyen_anh",
+   "name": "Nguyên Anh (Phàm / Địa / Thiên Đạo)",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [
+    "nnvh_phap_thien_nhan"
+   ],
+   "prep": "Chuẩn bị Thiên Đạo chi khí / Vĩnh Hằng Chi Hoa",
+   "risk": "Tổn thọ nặng"
+  },
+  {
+   "id": "nnvh_phap_thien_nhan",
+   "name": "Thiên Nhân Cảnh",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [
+    "nnvh_phap_ban_than"
+   ],
+   "prep": "Chuẩn bị Thiên Đạo chi khí / Vĩnh Hằng Chi Hoa",
+   "risk": "Tổn thọ nặng"
+  },
+  {
+   "id": "nnvh_phap_ban_than",
+   "name": "Bán Thần Cảnh",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [
+    "nnvh_phap_thien_ton"
+   ],
+   "prep": "Chuẩn bị Thiên Đạo chi khí / Vĩnh Hằng Chi Hoa",
+   "risk": "Tổn thọ nặng"
+  },
+  {
+   "id": "nnvh_phap_thien_ton",
+   "name": "Thiên Tôn Cảnh",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [
+    "nnvh_phap_thai_co"
+   ],
+   "prep": "Chuẩn bị Thiên Đạo chi khí / Vĩnh Hằng Chi Hoa",
+   "risk": "Tổn thọ nặng"
+  },
+  {
+   "id": "nnvh_phap_thai_co",
+   "name": "Thái Cổ Cảnh",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [
+    "nnvh_phap_chua_te"
+   ],
+   "prep": "Chuẩn bị Thiên Đạo chi khí / Vĩnh Hằng Chi Hoa",
+   "risk": "Tổn thọ nặng"
+  },
+  {
+   "id": "nnvh_phap_chua_te",
+   "name": "Chúa Tể Cảnh",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [
+    "nnvh_phap_vinh_hang"
+   ],
+   "prep": "Chuẩn bị Thiên Đạo chi khí / Vĩnh Hằng Chi Hoa",
+   "risk": "Tổn thọ nặng"
+  },
+  {
+   "id": "nnvh_phap_vinh_hang",
+   "name": "Vĩnh Hằng Cảnh",
+   "sys": "nnvh_phap_thong_thien",
+   "next": [],
+   "prep": "Chuẩn bị Thiên Đạo chi khí / Vĩnh Hằng Chi Hoa",
+   "risk": "Tổn thọ nặng"
+  },
+  {
+   "id": "nnvh_the_bat_tu_bi",
+   "name": "Bất Tử Bì (Thiết · Đồng · Ngân · Kim)",
+   "sys": "nnvh_the_bat_tu",
+   "next": [
+    "nnvh_the_bat_tu_kim_cuong"
+   ],
+   "prep": "Luyện thuốc hồi sinh cơ (Dược Sư) trước mỗi lần bộc phát",
+   "risk": "Nứt vỡ thân xác kiệt lực"
+  },
+  {
+   "id": "nnvh_the_bat_tu_kim_cuong",
+   "name": "Bất Tử Nhục / Kim Cương (Thập Tượng Man Quỷ Thân)",
+   "sys": "nnvh_the_bat_tu",
+   "next": [
+    "nnvh_the_bat_tu_can"
+   ],
+   "prep": "Luyện thuốc hồi sinh cơ (Dược Sư) trước mỗi lần bộc phát",
+   "risk": "Nứt vỡ thân xác kiệt lực"
+  },
+  {
+   "id": "nnvh_the_bat_tu_can",
+   "name": "Bất Tử Cân",
+   "sys": "nnvh_the_bat_tu",
+   "next": [
+    "nnvh_the_bat_tu_cot"
+   ],
+   "prep": "Luyện thuốc hồi sinh cơ (Dược Sư) trước mỗi lần bộc phát",
+   "risk": "Nứt vỡ thân xác kiệt lực"
+  },
+  {
+   "id": "nnvh_the_bat_tu_cot",
+   "name": "Bất Tử Cốt (Thối Cốt Cảnh)",
+   "sys": "nnvh_the_bat_tu",
+   "next": [
+    "nnvh_the_bat_tu_huyet"
+   ],
+   "prep": "Luyện thuốc hồi sinh cơ (Dược Sư) trước mỗi lần bộc phát",
+   "risk": "Nứt vỡ thân xác kiệt lực"
+  },
+  {
+   "id": "nnvh_the_bat_tu_huyet",
+   "name": "Bất Tử Huyết → Trường Sinh Quyển",
+   "sys": "nnvh_the_bat_tu",
+   "next": [],
+   "prep": "Luyện thuốc hồi sinh cơ (Dược Sư) trước mỗi lần bộc phát",
+   "risk": "Nứt vỡ thân xác kiệt lực"
+  },
+  {
+   "id": "bltt_nhuc_than_ngu_trong",
+   "name": "Nhục Thân Ngũ Trọng (Luyện Bì → Tủy)",
+   "sys": "bltt_luyen_khi_chi_than",
+   "next": [
+    "bltt_tien_thien"
+   ],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "bltt_tien_thien",
+   "name": "Sinh Linh Tiên Thiên",
+   "sys": "bltt_luyen_khi_chi_than",
+   "next": [
+    "bltt_chieu_than"
+   ],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "bltt_chieu_than",
+   "name": "Chiếu Thần Cảnh",
+   "sys": "bltt_luyen_khi_chi_than",
+   "next": [
+    "bltt_than_dan"
+   ],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "bltt_than_dan",
+   "name": "Thần Đan Cảnh",
+   "sys": "bltt_luyen_khi_chi_than",
+   "next": [
+    "bltt_hu_kiep"
+   ],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "bltt_hu_kiep",
+   "name": "Hư Kiếp Cảnh",
+   "sys": "bltt_luyen_khi_chi_than",
+   "next": [
+    "bltt_sinh_tu"
+   ],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "bltt_sinh_tu",
+   "name": "Sinh Tử Cảnh",
+   "sys": "bltt_luyen_khi_chi_than",
+   "next": [
+    "bltt_than_hai"
+   ],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "bltt_than_hai",
+   "name": "Thần Hải Cảnh",
+   "sys": "bltt_luyen_khi_chi_than",
+   "next": [
+    "bltt_than_cuc"
+   ],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "bltt_than_cuc",
+   "name": "Thần Cực Cảnh",
+   "sys": "bltt_luyen_khi_chi_than",
+   "next": [
+    "bltt_gioi_chu"
+   ],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "bltt_gioi_chu",
+   "name": "Giới Chủ → Thiên Tôn",
+   "sys": "bltt_luyen_khi_chi_than",
+   "next": [
+    "bltt_chan_than"
+   ],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "bltt_chan_than",
+   "name": "Chân Thần → Thánh Nhân",
+   "sys": "bltt_luyen_khi_chi_than",
+   "next": [
+    "bltt_bi_ngan"
+   ],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "bltt_bi_ngan",
+   "name": "Bỉ Ngạn Cảnh",
+   "sys": "bltt_bi_ngan_hon_don",
+   "next": [
+    "bltt_hon_don_co_than"
+   ],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "bltt_hon_don_co_than",
+   "name": "Hỗn Độn Cổ Thần / Chung Cuộc (M1 Ch.3903)",
+   "sys": "bltt_bi_ngan_hon_don",
+   "next": [],
+   "prep": "Chuẩn bị Nhật Nguyệt Tinh Thần Đồ hỗ trợ thần hồn (M0148)",
+   "risk": "Nổ thức hải hoặc cháy rụi kinh mạch"
+  },
+  {
+   "id": "sm_hon_su_hon_do",
+   "name": "Hồn Đồ (1–9 Niệm)",
+   "sys": "sm_hon_sung_su",
+   "next": [
+    "sm_hon_su_hon_si"
+   ],
+   "prep": "Chọn giữa khổ tu tự nguyện (giữ trung thành) hay dùng Ức Dịch (nhanh nhưng hủy ý chí thú Ch.444)",
+   "risk": "Linh hồn bị phản phệ hoặc Bạch Yểm Ma chiếm xác"
+  },
+  {
+   "id": "sm_hon_su_hon_si",
+   "name": "Hồn Sĩ",
+   "sys": "sm_hon_sung_su",
+   "next": [
+    "sm_hon_su_hon_su"
+   ],
+   "prep": "Chọn giữa khổ tu tự nguyện (giữ trung thành) hay dùng Ức Dịch (nhanh nhưng hủy ý chí thú Ch.444)",
+   "risk": "Linh hồn bị phản phệ hoặc Bạch Yểm Ma chiếm xác"
+  },
+  {
+   "id": "sm_hon_su_hon_su",
+   "name": "Hồn Sư (tới 9 Niệm)",
+   "sys": "sm_hon_sung_su",
+   "next": [
+    "sm_hon_su_hon_chu",
+    "sm_ban_ma_hoa"
+   ],
+   "prep": "Chọn giữa khổ tu tự nguyện (giữ trung thành) hay dùng Ức Dịch (nhanh nhưng hủy ý chí thú Ch.444)",
+   "risk": "Linh hồn bị phản phệ hoặc Bạch Yểm Ma chiếm xác"
+  },
+  {
+   "id": "sm_hon_su_hon_chu",
+   "name": "Hồn Chủ",
+   "sys": "sm_hon_sung_su",
+   "next": [
+    "sm_hon_su_hon_hoang"
+   ],
+   "prep": "Chọn giữa khổ tu tự nguyện (giữ trung thành) hay dùng Ức Dịch (nhanh nhưng hủy ý chí thú Ch.444)",
+   "risk": "Linh hồn bị phản phệ hoặc Bạch Yểm Ma chiếm xác"
+  },
+  {
+   "id": "sm_hon_su_hon_hoang",
+   "name": "Hồn Hoàng",
+   "sys": "sm_hon_sung_su",
+   "next": [
+    "sm_hon_su_hon_ton"
+   ],
+   "prep": "Chọn giữa khổ tu tự nguyện (giữ trung thành) hay dùng Ức Dịch (nhanh nhưng hủy ý chí thú Ch.444)",
+   "risk": "Linh hồn bị phản phệ hoặc Bạch Yểm Ma chiếm xác"
+  },
+  {
+   "id": "sm_hon_su_hon_ton",
+   "name": "Hồn Tôn → Hồn Tể / Lãnh Tụ",
+   "sys": "sm_hon_sung_su",
+   "next": [],
+   "prep": "Chọn giữa khổ tu tự nguyện (giữ trung thành) hay dùng Ức Dịch (nhanh nhưng hủy ý chí thú Ch.444)",
+   "risk": "Linh hồn bị phản phệ hoặc Bạch Yểm Ma chiếm xác"
+  },
+  {
+   "id": "sm_sung_no_boc",
+   "name": "Hồn Sủng · Nô Bộc",
+   "sys": "sm_hon_sung_chung_toc",
+   "next": [
+    "sm_sung_chien_tuong"
+   ],
+   "prep": "Thu thập Linh vật đúng hệ (Băng/Diễm/Lôi/Mộc) và giữ an toàn cho thú",
+   "risk": "Thú tử vong hoặc tụt giai đoạn"
+  },
+  {
+   "id": "sm_sung_chien_tuong",
+   "name": "Hồn Sủng · Chiến Tướng",
+   "sys": "sm_hon_sung_chung_toc",
+   "next": [
+    "sm_sung_thong_linh"
+   ],
+   "prep": "Thu thập Linh vật đúng hệ (Băng/Diễm/Lôi/Mộc) và giữ an toàn cho thú",
+   "risk": "Thú tử vong hoặc tụt giai đoạn"
+  },
+  {
+   "id": "sm_sung_thong_linh",
+   "name": "Hồn Sủng · Thống Lĩnh",
+   "sys": "sm_hon_sung_chung_toc",
+   "next": [
+    "sm_sung_quan_chu"
+   ],
+   "prep": "Thu thập Linh vật đúng hệ (Băng/Diễm/Lôi/Mộc) và giữ an toàn cho thú",
+   "risk": "Thú tử vong hoặc tụt giai đoạn"
+  },
+  {
+   "id": "sm_sung_quan_chu",
+   "name": "Hồn Sủng · Quân Chủ",
+   "sys": "sm_hon_sung_chung_toc",
+   "next": [
+    "sm_sung_de_hoang"
+   ],
+   "prep": "Thu thập Linh vật đúng hệ (Băng/Diễm/Lôi/Mộc) và giữ an toàn cho thú",
+   "risk": "Thú tử vong hoặc tụt giai đoạn"
+  },
+  {
+   "id": "sm_sung_de_hoang",
+   "name": "Hồn Sủng · Đế Hoàng",
+   "sys": "sm_hon_sung_chung_toc",
+   "next": [
+    "sm_sung_chua_te"
+   ],
+   "prep": "Thu thập Linh vật đúng hệ (Băng/Diễm/Lôi/Mộc) và giữ an toàn cho thú",
+   "risk": "Thú tử vong hoặc tụt giai đoạn"
+  },
+  {
+   "id": "sm_sung_chua_te",
+   "name": "Hồn Sủng · Chúa Tể",
+   "sys": "sm_hon_sung_chung_toc",
+   "next": [
+    "sm_sung_bat_hu"
+   ],
+   "prep": "Thu thập Linh vật đúng hệ (Băng/Diễm/Lôi/Mộc) và giữ an toàn cho thú",
+   "risk": "Thú tử vong hoặc tụt giai đoạn"
+  },
+  {
+   "id": "sm_sung_bat_hu",
+   "name": "Hồn Sủng · Bất Hủ",
+   "sys": "sm_hon_sung_chung_toc",
+   "next": [
+    "sm_sung_bat_tu"
+   ],
+   "prep": "Thu thập Linh vật đúng hệ (Băng/Diễm/Lôi/Mộc) và giữ an toàn cho thú",
+   "risk": "Thú tử vong hoặc tụt giai đoạn"
+  },
+  {
+   "id": "sm_sung_bat_tu",
+   "name": "Hồn Sủng · Bất Tử",
+   "sys": "sm_hon_sung_chung_toc",
+   "next": [],
+   "prep": "Thu thập Linh vật đúng hệ (Băng/Diễm/Lôi/Mộc) và giữ an toàn cho thú",
+   "risk": "Thú tử vong hoặc tụt giai đoạn"
+  },
+  {
+   "id": "sm_ban_ma_hoa",
+   "name": "Bán Ma Hóa & Thánh Huyết Bích Tuyền",
+   "sys": "sm_ban_ma_hoa",
+   "next": [
+    "sm_hon_su_hon_ton"
+   ],
+   "prep": "Mang theo kỳ trân băng hạ nhiệt hồn",
+   "risk": "Bị Bạch Yểm Ma phản phệ nuốt hồn"
+  },
+  {
+   "id": "shk_pham_son_dan",
+   "name": "Sơn Dân Phàm Tục (Sơn Hải Kinh)",
+   "sys": "shk_nghi_le_sinh_ton",
+   "next": [
+    "shk_vu_y_chuc_te"
+   ],
+   "prep": "Trai giới, chuẩn bị lễ vật đúng phương sơn kinh",
+   "risk": "Chết vì độc thảo hoặc thú dữ"
+  },
+  {
+   "id": "shk_vu_y_chuc_te",
+   "name": "Vu Y & Chúc Tế Sơn Thần",
+   "sys": "shk_nghi_le_sinh_ton",
+   "next": [],
+   "prep": "Kiểm tra kỹ kiêng kỵ vùng (Sơn Bắc không dùng gạo cúng)",
+   "risk": "Thảm họa thiên nhiên ập xuống vùng"
+  },
+  {
+   "id": "pntt_phap_tam_chuyen_trong_nguyen",
+   "name": "Trúc Cơ Tán Công Trùng Tu (Tam Chuyển Trọng Nguyên Công)",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_ket_dan"
+   ],
+   "prep": "Chuẩn bị động phủ yên tĩnh nhiều chục năm",
+   "risk": "Đứt đoạn phải dừng ở Trúc Cơ hậu kỳ"
+  },
+  {
+   "id": "pntt_phap_gia_dan_sat_dan",
+   "name": "Giả Đan / Sát Đan (Ngưỡng Chuyển Kết Đan)",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_ket_dan"
+   ],
+   "prep": "Đánh giá cái giá dài hạn trước khi dùng đan tà đạo",
+   "risk": "Đan vỡ tẩu hỏa"
+  },
+  {
+   "id": "pntt_thi_khoi_sat_dan_hoa_than",
+   "name": "Thân Ngoại Hóa Thân — Luyện Thi Sát Đan (Khúc Hồn M0386)",
+   "sys": "pntt_thi_khoi",
+   "next": [
+    "pntt_phap_ket_dan"
+   ],
+   "prep": "Đảm bảo thần thức bản tôn đủ mạnh (Đại Diễn Quyết tầng 2)",
+   "risk": "Hóa thân hủy hoại phản chấn bản tôn"
+  },
+  {
+   "id": "pntt_linh_the_dac_thu",
+   "name": "Thể Chất Đặc Thù Việt Quốc (Mị Cốt / Tam Dương Chi Thể / Long Ngâm Chi Chất)",
+   "sys": "pntt_phap_tu",
+   "next": [
+    "pntt_phap_truc_co"
+   ],
+   "prep": "Tìm minh chủ bảo hộ hoặc bí pháp điều hòa",
+   "risk": "Bị luyện làm đỉnh lô"
+  },
+  {
+   "id": "mbtm_vo_su_giang_ho",
+   "name": "Võ Sư Giang Hồ & Tuổi Nghề Phàm Tục (V4.1)",
+   "sys": "mbtm_giang_ho",
+   "next": [
+    "mbtm_vo_su_tho_nghe_phi_chien"
+   ],
+   "prep": "Giữ chứng cứ minh bạch cho đồ đệ",
+   "risk": "Mất uy tín hợp đồng và đứt truyền thừa"
+  },
+  {
+   "id": "mbtm_vo_su_tho_nghe_phi_chien",
+   "name": "Nghệ Nhân Thăng Bằng, Phân Xử & Hậu Cần Phi Chiến Đấu",
+   "sys": "mbtm_giang_ho",
+   "next": [],
+   "prep": "Giữ hòa khí với thuyền viên",
+   "risk": "Bỏ nghề phiêu bạt"
+  },
+  {
+   "id": "mbtm_thuong_nhan_phuong_hoi",
+   "name": "Thương Nhân Chợ Phường & Chủ Thuyền Hạ Ngạn (Không Linh Căn)",
+   "sys": "mbtm_thuong_nghiep",
+   "next": [],
+   "prep": "Tách lãi giấy khỏi tiền mặt thực",
+   "risk": "Vỡ nợ phủ nha"
+  },
+  {
+   "id": "mbtm_yeu_thu_con_non",
+   "name": "Yêu Thú Con Non — Giác Quan Bản Năng Bầy (V4.1)",
+   "sys": "mbtm_yeu_sinh",
+   "next": [
+    "mbtm_yeu_thu_truong_thanh",
+    "mbtm_yeu_thu_tien_hoa_khong_hoa_hinh"
+   ],
+   "prep": "Bám theo nhịp rung an toàn của bầy",
+   "risk": "Bị dòng xoáy cuốn mất đàn"
+  },
+  {
+   "id": "mbtm_yeu_thu_truong_thanh",
+   "name": "Yêu Thú Trưởng Thành Giữ Nguyên Thú Thân",
+   "sys": "mbtm_yeu_sinh",
+   "next": [
+    "mbtm_yeu_thu_thu_linh_di_cu"
+   ],
+   "prep": "Giữ ranh giới không tấn công bừa bãi",
+   "risk": "Bị xua đuổi mất bãi đẻ"
+  },
+  {
+   "id": "mbtm_yeu_thu_tien_hoa_khong_hoa_hinh",
+   "name": "Tiến Hóa Thú Thân Có Đánh Đổi Giác Quan",
+   "sys": "mbtm_yeu_sinh",
+   "next": [
+    "mbtm_yeu_thu_thu_linh_di_cu"
+   ],
+   "prep": "Đánh giá lợi hại cho thế hệ con non",
+   "risk": "Bị dòng đẩy ra hạ lưu"
+  },
+  {
+   "id": "mbtm_yeu_thu_thu_linh_di_cu",
+   "name": "Thủ Lĩnh Dẫn Đàn & Di Sản Tuyến Di Cư (`pha_he_bay`)",
+   "sys": "mbtm_yeu_sinh",
+   "next": [],
+   "prep": "Không nhầm lẫn tài sản hang với sự sống của bầy",
+   "risk": "Bãi đẻ bị lấp đứt đoạn"
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+  "phap_tu": {
+    "name": "Dòng sông chảy ngược",
+    "scene": "Mỗi lần ngươi vận chuyển chu thiên, nước dưới chân núi lại rút đi một tấc. Con gái người lái đò mang tới một cái bát đầy bùn.",
+    "protect": [
+      "Dời mắt trận về thượng nguồn",
+      "Linh khí tản vào ruộng lúa. Người lái đò để lại cho ngươi tấm đồ hình bằng vỏ cây.",
+      {
+        "stats": {
+          "than_thuc": 2
+        }
+      }
+    ],
+    "take": [
+      "Giữ mạch nước trong đan điền",
+      "Một con sông nhỏ cuộn trong lòng bàn tay. Dưới bến, thuyền nằm nghiêng trên cát.",
+      {
+        "stats": {
+          "ngo_tinh": 2
+        },
+        "linhThach": 90
+      }
+    ],
+    "echo": [
+      "Con gái người lái đò đã già. Bà nhận ra tấm vỏ cây và chỉ cho ngươi nhánh sông thứ sáu.",
+      "Một đoàn người gánh nước vượt núi. Trên vai người đi đầu vẫn là chiếc bát sứt năm xưa."
+    ],
+    "final": "Đến ngày nước lớn, dòng sông trong trận đồ đột nhiên đòi một cái tên.",
+    "legacy": [
+      "Người chèo đò sau này đều biết cách dẫn một dòng nước qua đất hạn.",
+      "Mỗi trăm năm, một con sông lại hiện trên trời đúng một đêm."
+    ]
+  },
+  "kiem_tu": {
+    "name": "Đường kiếm thứ hai",
+    "scene": "Ở bến Vân Tân, kiếm khách mù nhờ ngươi đấu với con trai ông. Cậu bé giấu một tay bị thương trong ống áo.",
+    "protect": [
+      "Đổi sang tay trái, đấu ngang sức",
+      "Hai thanh kiếm cùng rơi xuống sàn. Lần đầu tiên cậu bé chịu cười.",
+      {
+        "stats": {
+          "than_phap": 2
+        }
+      }
+    ],
+    "take": [
+      "Một kiếm đoạt bảng vàng",
+      "Thanh kiếm gỗ vỡ làm đôi. Tên ngươi đứng đầu bảng, tên cậu bé bị gạch bỏ.",
+      {
+        "stats": {
+          "nhuc_than": 2
+        },
+        "linhThach": 120
+      }
+    ],
+    "echo": [
+      "Người bạn tập cũ đã sáng chế một đường kiếm dành cho kẻ chỉ còn một cánh tay.",
+      "Một kiếm sĩ cụt tay gửi đến mảnh gỗ gãy. Vết chém vẫn khớp với lưỡi kiếm của ngươi."
+    ],
+    "final": "Kiếm khách mù mất đi, chỉ để lại một vỏ kiếm rỗng. Ai sẽ được học chiêu cuối?",
+    "legacy": [
+      "Trong sân tập bên sông, đệ tử mới nhập môn đều luyện bằng tay không thuận.",
+      "Đường kiếm không người kế thừa trở thành một vệt sáng cắt ngang đỉnh núi."
+    ]
+  },
+  "the_tu": {
+    "name": "Cây cầu bằng xương",
+    "scene": "Cầu đá sập giữa mùa lũ. Trên lưng ngươi là khối huyền thiết dùng để tôi cốt, còn dưới nước có tiếng trẻ con.",
+    "protect": [
+      "Bỏ thiết, đỡ nhịp cầu",
+      "Qua một đêm chống lũ, xương vai ngươi liền thành một khối.",
+      {
+        "stats": {
+          "can_co": 2
+        }
+      }
+    ],
+    "take": [
+      "Mang huyền thiết lên đỉnh",
+      "Lò rèn sáng suốt ba đêm. Đến khi ngươi xuống núi, đường qua sông đã mất.",
+      {
+        "stats": {
+          "nhuc_than": 3
+        }
+      }
+    ],
+    "echo": [
+      "Bọn trẻ đã lớn và tự xây một chiếc cầu. Chúng nhờ ngươi đặt viên đá cuối.",
+      "Người thợ rèn năm xưa nay phải cõng từng người qua sông. Ông không còn nhận ra ngươi."
+    ],
+    "final": "Một vết nứt hiện giữa thiên môn. Phải có thứ gì đó giữ cho hai bờ khỏi rời nhau.",
+    "legacy": [
+      "Mỗi cây cầu trong vùng đều có một phiến đá khắc bài quyền hộ thân.",
+      "Dấu chân trên đỉnh núi sâu thêm sau mỗi trận lôi đình."
+    ]
+  },
+  "ma_tu": {
+    "name": "Khế ước dưới da",
+    "scene": "Một chữ nợ hiện dưới cổ tay. Chủ khế ước đồng ý xóa tên ngươi nếu có người khác viết tên vào chỗ trống.",
+    "protect": [
+      "Chịu nợ thay người kế tiếp",
+      "Nét mực bò ngược đến khuỷu tay rồi dừng lại. Ngươi học cách chịu đau mà không đánh mất mình.",
+      {
+        "stats": {
+          "than_thuc": 2
+        },
+        "lifespan": 8
+      }
+    ],
+    "take": [
+      "Chuyển khế cho người truy sát",
+      "Kẻ truy sát quỳ xuống. Mười năm sinh lực của hắn tràn vào huyết mạch ngươi.",
+      {
+        "lifespan": 10,
+        "stats": {
+          "can_co": 2
+        }
+      }
+    ],
+    "echo": [
+      "Người được ngươi cứu đã tìm thấy cuốn sổ gốc. Trang cuối vẫn trắng.",
+      "Chữ nợ trở lại, lần này mang nét bút của đứa con kẻ truy sát."
+    ],
+    "final": "Cuốn sổ mở ra giữa biển máu. Tên ngươi nằm trên cùng, bên dưới là cả một dòng họ.",
+    "legacy": [
+      "Từ đó người mắc khế có thể tự tay xóa tên mình.",
+      "Có một chữ đỏ không bao giờ phai trên trang cuối của ma điển."
+    ]
+  },
+  "co_tu": {
+    "name": "Kén cuối mùa đông",
+    "scene": "Cổ mẫu chỉ còn đủ tơ để sưởi ấm một tổ trứng. Nếu rút tơ ngay, ngươi có thể luyện thành một con Kim Tàm.",
+    "protect": [
+      "Ủ cả tổ bằng thân nhiệt",
+      "Một đàn cổ non nhận mùi máu ngươi làm dấu về nhà.",
+      {
+        "stats": {
+          "khi_van": 2
+        }
+      }
+    ],
+    "take": [
+      "Rút tơ luyện Kim Tàm",
+      "Kim Tàm cắn đứt chiếc kén cuối và ngủ trong mạch tay ngươi.",
+      {
+        "stats": {
+          "ngo_tinh": 2
+        },
+        "items": [
+          "linh_thao",
+          "linh_thao"
+        ]
+      }
+    ],
+    "echo": [
+      "Đàn cổ non trở về sau vạn dặm, mang theo hạt phấn của một khu rừng đã mất.",
+      "Kim Tàm chưa từng nghe tiếng đồng loại. Nó nhả tơ kết thành hình một khu rừng."
+    ],
+    "final": "Cổ mẫu sắp thay xác. Ký ức của cả đàn có thể truyền lại hoặc gom vào một chiếc kén.",
+    "legacy": [
+      "Mỗi mùa xuân, một đàn bướm lại gieo hạt xuống chân núi.",
+      "Một chiếc kén bất hoại trôi qua khe nứt giữa các giới."
+    ]
+  },
+  "quy_tu": {
+    "name": "Chuyến đò không vé",
+    "scene": "Trên bến âm có một hồn ma không nhớ tên. Người lái đò đòi một năm dương thọ để đưa nó qua.",
+    "protect": [
+      "Đổi một năm thọ nguyên lấy vé",
+      "Sang bờ bên kia, nó ngoái lại gọi ngươi là người nhà.",
+      {
+        "lifespan": -1,
+        "stats": {
+          "than_thuc": 3
+        }
+      }
+    ],
+    "take": [
+      "Thu hồn vào đèn",
+      "Đèn cháy xanh. Một giọng lạ bắt đầu đọc kinh trong giấc ngủ.",
+      {
+        "stats": {
+          "ngo_tinh": 2
+        },
+        "rerollToken": 2
+      }
+    ],
+    "echo": [
+      "Một đứa trẻ lạ mặt đặt vào tay ngươi nửa tấm vé đò đã cháy.",
+      "Mỗi lần thắp đèn, ngươi lại quên đi một tiếng trong tên mình."
+    ],
+    "final": "Bến âm sắp biến mất. Ngọn đèn cuối cùng chỉ đủ soi một con đường.",
+    "legacy": [
+      "Những linh hồn không tên giờ có một bến đò để trở về.",
+      "Giữa đêm không trăng, người lạc đường vẫn thấy một đốm sáng xanh."
+    ]
+  },
+  "dan_phu_tu": {
+    "name": "Một lò hai mệnh",
+    "scene": "Lão dược sư ho ra máu. Lò thuốc trước mặt có thể chia thành mười liều cứu dịch hoặc cô lại thành một viên nối mệnh.",
+    "protect": [
+      "Chia thuốc cho xóm chài",
+      "Lão dược sư gật đầu. Mười nhà mang đến mười loại thảo dược khác nhau.",
+      {
+        "items": [
+          "linh_thao",
+          "linh_thao",
+          "hoang_long_dan"
+        ],
+        "stats": {
+          "ngo_tinh": 1
+        }
+      }
+    ],
+    "take": [
+      "Giữ viên thuốc cho thầy",
+      "Thầy sống qua mùa đông. Ông truyền cho ngươi cách giữ lửa trong tro lạnh.",
+      {
+        "lifespan": 18,
+        "stats": {
+          "can_co": 1
+        }
+      }
+    ],
+    "echo": [
+      "Mười nhà góp tiền dựng y quán. Trong phòng khám có một chỗ trống mang tên thầy ngươi.",
+      "Thầy vẫn giữ nguyên mười chiếc bát thuốc trên bàn. Không chiếc nào từng được dùng."
+    ],
+    "final": "Đan phương cuối cùng có một nét mực chưa khô. Thêm nét ấy sẽ biến thuốc cứu người thành thuốc trường sinh.",
+    "legacy": [
+      "Bản phương thuốc được sao lại trên vách mọi y quán ven biển.",
+      "Trong lò tro lạnh có một viên đan vẫn còn ấm."
+    ]
+  },
+  "ngu_thu_tu": {
+    "name": "Dấu chân trên tuyết",
+    "scene": "Linh hồ dẫn ngươi tới con non mắc bẫy. Khế ước sẽ bền nhất nếu được lập lúc con thú yếu nhất.",
+    "protect": [
+      "Cắt dây rồi lùi lại",
+      "Đến sáng, con non tự tìm đến ngủ bên chân ngươi.",
+      {
+        "stats": {
+          "khi_van": 2
+        },
+        "rerollToken": 1
+      }
+    ],
+    "take": [
+      "Khắc khế trước khi tháo bẫy",
+      "Ngươi nghe được mọi ý nghĩ của nó, trừ điều nó muốn nói nhất.",
+      {
+        "stats": {
+          "than_thuc": 2
+        },
+        "linhThach": 80
+      }
+    ],
+    "echo": [
+      "Linh hồ dẫn cả đàn về đón ngươi. Không con nào đeo vòng khế.",
+      "Con non đã thành yêu vương. Nó cúi đầu, nhưng đôi mắt nhìn về rừng tuyết."
+    ],
+    "final": "Cánh cửa hai giới mở ra. Chỉ cần một tiếng gọi, cả đàn sẽ theo ngươi rời quê hương.",
+    "legacy": [
+      "Dấu chân người và thú song hành đến tận bìa rừng rồi tách đôi.",
+      "Đêm nào trên trời cũng hiện một đàn hồ ly chạy ngang dải Ngân Hà."
+    ]
+  }
+}

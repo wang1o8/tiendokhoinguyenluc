@@ -1,0 +1,93 @@
+[
+  {
+    "id": "that_huyen_mon",
+    "name": "Thất Huyền Môn",
+    "faction": "giang_ho",
+    "pathTag": "Võ Đạo · Phàm Tục",
+    "desc": "Môn phái võ lâm Kính Châu, thích hợp cho tán tu mới nhập môn làm bàn đạp.",
+    "minRep": 10,
+    "locationId": "that_huyen",
+    "shopSkills": [
+      "truong_xuan_cong",
+      "lac_diep_kiem"
+    ]
+  },
+  {
+    "id": "hoang_phong_coc",
+    "name": "Hoàng Phong Cốc",
+    "faction": "chinh",
+    "pathTag": "Đan Đạo · Chính Đạo",
+    "desc": "Tông môn Việt Quốc nổi tiếng với dược viên rộng lớn và công pháp mộc - thổ hệ.",
+    "minRep": 30,
+    "locationId": "hoang_phong",
+    "shopSkills": [
+      "thanh_nguyen_kiem_quyet",
+      "ngu_khi_hoa_thanh"
+    ]
+  },
+  {
+    "id": "linh_thu_son",
+    "name": "Linh Thú Sơn",
+    "faction": "chinh",
+    "pathTag": "Ngự Thú · Chính Đạo",
+    "desc": "Chuyên thuần dưỡng yêu thú hộ pháp và luyện thể đồng tu.",
+    "minRep": 35,
+    "locationId": "thai_nhac",
+    "shopSkills": [
+      "kim_cang_than_the",
+      "ngu_khi_hoa_thanh"
+    ]
+  },
+  {
+    "id": "yem_nguyet_tong",
+    "name": "Yểm Nguyệt Tông",
+    "faction": "chinh",
+    "pathTag": "Kiếm Đạo · Chính Đạo",
+    "desc": "Đứng đầu Việt Quốc Thất Phái, nơi Nam Cung Uyển tu hành.",
+    "minRep": 50,
+    "locationId": "thai_nhac",
+    "shopSkills": [
+      "thanh_nguyen_kiem_quyet",
+      "dai_dien_quyet"
+    ]
+  },
+  {
+    "id": "quy_linh_mon",
+    "name": "Quỷ Linh Môn",
+    "faction": "ma",
+    "pathTag": "Ma Đạo · Quỷ Tu",
+    "desc": "Luyện hồn khống thi, cường giả vi tôn, đãi ngộ hậu hĩnh nhưng tàn khốc.",
+    "minRep": 30,
+    "locationId": "hac_moc",
+    "shopSkills": [
+      "huyet_sat_ma_cong",
+      "dai_dien_quyet"
+    ]
+  },
+  {
+    "id": "hop_hoan_tong",
+    "name": "Hợp Hoan Tông",
+    "faction": "ma",
+    "pathTag": "Ma Đạo · Mị Hoặc",
+    "desc": "Thế lực ma đạo hùng mạnh nhất Thiên Nam, nắm giữ bí thuật dưỡng thần.",
+    "minRep": 45,
+    "locationId": "hac_moc",
+    "shopSkills": [
+      "huyet_sat_ma_cong",
+      "thien_sat_chan_ma"
+    ]
+  },
+  {
+    "id": "tinh_cung",
+    "name": "Thiên Tinh Cung",
+    "faction": "giang_ho",
+    "pathTag": "Ngoại Hải · Trung Lập",
+    "desc": "Bá chủ Loạn Tinh Hải, nắm giữ tinh trận cổ truyền và kho bảo vật vô tận.",
+    "minRep": 40,
+    "locationId": "thien_tinh",
+    "shopSkills": [
+      "dai_dien_quyet",
+      "thanh_nguyen_kiem_quyet"
+    ]
+  }
+]

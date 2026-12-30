@@ -1,0 +1,11 @@
+.leads{color:inherit;line-height:1.6;margin:12px 0;font-size:15px;overflow-wrap:anywhere}
+.leads summary,.field-notes summary{font-weight:600;cursor:pointer;padding:10px 0}
+.leads button,.leads input{display:block;width:100%;text-align:left;color:#f7eacb;background:#21413b;padding:11px 14px;margin:7px 0;border:1px solid #ad9465;border-radius:5px;font:inherit;white-space:normal;cursor:pointer}
+.leads button:disabled{opacity:.55}
+.local-thread,.field-notes{clear:both;overflow-wrap:anywhere;margin:12px 0;scroll-margin-top:12px;border-top:1px solid #80592e44;padding-top:8px}
+.local-thread .thread-pin{float:right;margin-left:8px}
+.local-thread .inline-story{clear:both}
+.atlas .local-thread .inline-story main{width:91%}
+.atlas .local-thread .inline-story button{white-space:normal}
+.atlas .field-notes select{width:100%;max-width:100%}
+.atlas .field-notes button{width:100%;margin-top:5px;white-space:normal}

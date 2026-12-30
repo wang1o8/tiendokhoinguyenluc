@@ -1,0 +1,5 @@
+
+> tien-do-khoi-nguyen-luc@1.0.0 typecheck
+> tsc --noEmit
+
+src/components/tuTien/Chronicles.tsx(6,25): error TS6133: 'bell' is declared but its value is never read.

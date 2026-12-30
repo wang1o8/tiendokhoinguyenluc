@@ -1,0 +1,56 @@
+{
+  "release": "debd9f530232495172af",
+  "routes": [
+    {
+      "id": "ben_song_khong_ten",
+      "title": "ben song khong ten",
+      "faces": [],
+      "version": "v4.2",
+      "nodes": 48
+    },
+    {
+      "id": "muoi_ba_tieng_mo",
+      "title": "muoi ba tieng mo",
+      "faces": [
+        "vo su",
+        "thuong nhan",
+        "yeu thu",
+        "khach dem"
+      ],
+      "version": "v4.1",
+      "nodes": 55
+    },
+    {
+      "id": "viet_quoc_phong_hoa",
+      "title": "Việt Quốc Phong Hỏa (M0204–M0400)",
+      "faces": [
+        "tan tu ngoai mon",
+        "the gia pham nhan",
+        "di dao khao co"
+      ],
+      "version": "v4.0",
+      "nodes": 43
+    },
+    {
+      "id": "ben_nuoc_cuoi_dong",
+      "title": "Bến nước cuối đông",
+      "faces": [],
+      "version": "v1.0",
+      "nodes": 2
+    }
+  ],
+  "counts": {
+    "creatures": 54,
+    "methods": 76,
+    "realms": 131,
+    "realm_comparisons": 60,
+    "recipes": 25,
+    "resources": 38,
+    "treasures": 70,
+    "ancient_sites": 25,
+    "battlefields": 20,
+    "connections": 52,
+    "factions": 59,
+    "places": 116
+  }
+}

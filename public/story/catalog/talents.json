@@ -1,0 +1,1380 @@
+[
+  {
+    "id": "tho_nguyen",
+    "name": "Trường thọ",
+    "desc": "Thọ nguyên tăng 15 năm.",
+    "cost": 0,
+    "quality": "green",
+    "lifespanBonus": 15
+  },
+  {
+    "id": "co_duyen",
+    "name": "Cơ duyên bất tận",
+    "desc": "Khởi đầu có thêm 2 lần gieo lại.",
+    "cost": 0,
+    "quality": "green",
+    "rerollStart": 2
+  },
+  {
+    "id": "kho_luyen",
+    "name": "Khổ luyện",
+    "desc": "Tăng 25% tốc độ tu luyện, mất 8 năm thọ nguyên.",
+    "cost": 0,
+    "quality": "green",
+    "tuViPct": 25,
+    "lifespanBonus": -8
+  },
+  {
+    "id": "can_than",
+    "name": "Cẩn Trọng Như Thần",
+    "quality": "green",
+    "desc": "+2 Thần Thức, +1 Khí Vận. Bước đi luôn chừa đường lui.",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 2,
+      "khi_van": 1
+    }
+  },
+  {
+    "id": "tich_luy",
+    "name": "Căn Cơ Thâm Hậu",
+    "quality": "green",
+    "desc": "+2 Căn Cơ, +15% tốc độ tu vi Tĩnh Thất.",
+    "cost": 0,
+    "stats": {
+      "can_co": 2
+    },
+    "tuViPct": 15
+  },
+  {
+    "id": "thien_dao_ho_than",
+    "name": "Thiên Đạo Hộ Thân",
+    "quality": "blue",
+    "desc": "+1 Khí Vận, +1 Thiên Mệnh Phù khởi đầu, +1 xúc xắc d20.",
+    "cost": 25,
+    "stats": {
+      "khi_van": 1
+    },
+    "checkBonus": 1,
+    "rerollStart": 1
+  },
+  {
+    "id": "kiem_dao_thien_tai",
+    "name": "Kiếm Đạo Thiên Tài",
+    "quality": "purple",
+    "desc": "+2 Thân Pháp, +1 Ngộ Tính, +2 phép thử chiến đấu.",
+    "cost": 40,
+    "stats": {
+      "than_phap": 2,
+      "ngo_tinh": 1
+    },
+    "checkBonus": 2
+  },
+  {
+    "id": "truong_tho",
+    "name": "Quy Tức Trường Thọ",
+    "quality": "blue",
+    "desc": "+45 năm thọ nguyên mọi cảnh giới.",
+    "cost": 45,
+    "lifespanBonus": 45
+  },
+  {
+    "id": "dinh_ngo",
+    "name": "Túc Huệ Thông Tuệ",
+    "quality": "orange",
+    "desc": "+3 Ngộ Tính, +25% tốc độ tu vi.",
+    "cost": 65,
+    "stats": {
+      "ngo_tinh": 3
+    },
+    "tuViPct": 25
+  },
+  {
+    "id": "gift_0_0",
+    "name": "Đồng Bì · Tụ khí",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 1
+    },
+    "desc": "Nhục Thân +1 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_0_1",
+    "name": "Đồng Bì · Trường xuân",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 1
+    },
+    "desc": "Nhục Thân +1 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_0_2",
+    "name": "Đồng Bì · Cải mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 1
+    },
+    "desc": "Nhục Thân +1 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_0_3",
+    "name": "Đồng Bì · Phá chướng",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 1
+    },
+    "desc": "Nhục Thân +1 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_0_4",
+    "name": "Đồng Bì · Thiêu mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 1
+    },
+    "desc": "Nhục Thân +1 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_0_5",
+    "name": "Đồng Bì · Chậm thành",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 1
+    },
+    "desc": "Nhục Thân +1 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_0_6",
+    "name": "Đồng Bì · Đoạt vận",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 1
+    },
+    "desc": "Nhục Thân +1 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_0_7",
+    "name": "Đồng Bì · Nghịch thiên",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "nhuc_than": 1
+    },
+    "desc": "Nhục Thân +1 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_1_0",
+    "name": "Phi Yến · Tụ khí",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_phap": 1
+    },
+    "desc": "Thân Pháp +1 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_1_1",
+    "name": "Phi Yến · Trường xuân",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_phap": 1
+    },
+    "desc": "Thân Pháp +1 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_1_2",
+    "name": "Phi Yến · Cải mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_phap": 1
+    },
+    "desc": "Thân Pháp +1 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_1_3",
+    "name": "Phi Yến · Phá chướng",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_phap": 1
+    },
+    "desc": "Thân Pháp +1 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_1_4",
+    "name": "Phi Yến · Thiêu mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_phap": 1
+    },
+    "desc": "Thân Pháp +1 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_1_5",
+    "name": "Phi Yến · Chậm thành",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_phap": 1
+    },
+    "desc": "Thân Pháp +1 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_1_6",
+    "name": "Phi Yến · Đoạt vận",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_phap": 1
+    },
+    "desc": "Thân Pháp +1 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_1_7",
+    "name": "Phi Yến · Nghịch thiên",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_phap": 1
+    },
+    "desc": "Thân Pháp +1 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_2_0",
+    "name": "Minh Tâm · Tụ khí",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 1
+    },
+    "desc": "Ngộ Tính +1 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_2_1",
+    "name": "Minh Tâm · Trường xuân",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 1
+    },
+    "desc": "Ngộ Tính +1 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_2_2",
+    "name": "Minh Tâm · Cải mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 1
+    },
+    "desc": "Ngộ Tính +1 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_2_3",
+    "name": "Minh Tâm · Phá chướng",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 1
+    },
+    "desc": "Ngộ Tính +1 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_2_4",
+    "name": "Minh Tâm · Thiêu mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 1
+    },
+    "desc": "Ngộ Tính +1 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_2_5",
+    "name": "Minh Tâm · Chậm thành",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 1
+    },
+    "desc": "Ngộ Tính +1 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_2_6",
+    "name": "Minh Tâm · Đoạt vận",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 1
+    },
+    "desc": "Ngộ Tính +1 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_2_7",
+    "name": "Minh Tâm · Nghịch thiên",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "ngo_tinh": 1
+    },
+    "desc": "Ngộ Tính +1 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_3_0",
+    "name": "Cát Tinh · Tụ khí",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "khi_van": 1
+    },
+    "desc": "Khí Vận +1 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_3_1",
+    "name": "Cát Tinh · Trường xuân",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "khi_van": 1
+    },
+    "desc": "Khí Vận +1 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_3_2",
+    "name": "Cát Tinh · Cải mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "khi_van": 1
+    },
+    "desc": "Khí Vận +1 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_3_3",
+    "name": "Cát Tinh · Phá chướng",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "khi_van": 1
+    },
+    "desc": "Khí Vận +1 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_3_4",
+    "name": "Cát Tinh · Thiêu mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "khi_van": 1
+    },
+    "desc": "Khí Vận +1 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_3_5",
+    "name": "Cát Tinh · Chậm thành",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "khi_van": 1
+    },
+    "desc": "Khí Vận +1 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_3_6",
+    "name": "Cát Tinh · Đoạt vận",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "khi_van": 1
+    },
+    "desc": "Khí Vận +1 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_3_7",
+    "name": "Cát Tinh · Nghịch thiên",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "khi_van": 1
+    },
+    "desc": "Khí Vận +1 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_4_0",
+    "name": "Ngọc Cốt · Tụ khí",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "can_co": 1
+    },
+    "desc": "Căn Cơ +1 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_4_1",
+    "name": "Ngọc Cốt · Trường xuân",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "can_co": 1
+    },
+    "desc": "Căn Cơ +1 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_4_2",
+    "name": "Ngọc Cốt · Cải mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "can_co": 1
+    },
+    "desc": "Căn Cơ +1 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_4_3",
+    "name": "Ngọc Cốt · Phá chướng",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "can_co": 1
+    },
+    "desc": "Căn Cơ +1 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_4_4",
+    "name": "Ngọc Cốt · Thiêu mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "can_co": 1
+    },
+    "desc": "Căn Cơ +1 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_4_5",
+    "name": "Ngọc Cốt · Chậm thành",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "can_co": 1
+    },
+    "desc": "Căn Cơ +1 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_4_6",
+    "name": "Ngọc Cốt · Đoạt vận",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "can_co": 1
+    },
+    "desc": "Căn Cơ +1 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_4_7",
+    "name": "Ngọc Cốt · Nghịch thiên",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "can_co": 1
+    },
+    "desc": "Căn Cơ +1 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_5_0",
+    "name": "Linh Nhãn · Tụ khí",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 1
+    },
+    "desc": "Thần Thức +1 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_5_1",
+    "name": "Linh Nhãn · Trường xuân",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 1
+    },
+    "desc": "Thần Thức +1 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_5_2",
+    "name": "Linh Nhãn · Cải mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 1
+    },
+    "desc": "Thần Thức +1 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_5_3",
+    "name": "Linh Nhãn · Phá chướng",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 1
+    },
+    "desc": "Thần Thức +1 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_5_4",
+    "name": "Linh Nhãn · Thiêu mệnh",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 1
+    },
+    "desc": "Thần Thức +1 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_5_5",
+    "name": "Linh Nhãn · Chậm thành",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 1
+    },
+    "desc": "Thần Thức +1 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_5_6",
+    "name": "Linh Nhãn · Đoạt vận",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 1
+    },
+    "desc": "Thần Thức +1 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_5_7",
+    "name": "Linh Nhãn · Nghịch thiên",
+    "quality": "green",
+    "cost": 0,
+    "stats": {
+      "than_thuc": 1
+    },
+    "desc": "Thần Thức +1 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_6_0",
+    "name": "Thiết Huyết · Tụ khí",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "nhuc_than": 2
+    },
+    "desc": "Nhục Thân +2 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_6_1",
+    "name": "Thiết Huyết · Trường xuân",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "nhuc_than": 2
+    },
+    "desc": "Nhục Thân +2 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_6_2",
+    "name": "Thiết Huyết · Cải mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "nhuc_than": 2
+    },
+    "desc": "Nhục Thân +2 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_6_3",
+    "name": "Thiết Huyết · Phá chướng",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "nhuc_than": 2
+    },
+    "desc": "Nhục Thân +2 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_6_4",
+    "name": "Thiết Huyết · Thiêu mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "nhuc_than": 2
+    },
+    "desc": "Nhục Thân +2 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_6_5",
+    "name": "Thiết Huyết · Chậm thành",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "nhuc_than": 2
+    },
+    "desc": "Nhục Thân +2 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_6_6",
+    "name": "Thiết Huyết · Đoạt vận",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "nhuc_than": 2
+    },
+    "desc": "Nhục Thân +2 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_6_7",
+    "name": "Thiết Huyết · Nghịch thiên",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "nhuc_than": 2
+    },
+    "desc": "Nhục Thân +2 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_7_0",
+    "name": "Vô Ảnh · Tụ khí",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_phap": 2
+    },
+    "desc": "Thân Pháp +2 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_7_1",
+    "name": "Vô Ảnh · Trường xuân",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_phap": 2
+    },
+    "desc": "Thân Pháp +2 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_7_2",
+    "name": "Vô Ảnh · Cải mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_phap": 2
+    },
+    "desc": "Thân Pháp +2 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_7_3",
+    "name": "Vô Ảnh · Phá chướng",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_phap": 2
+    },
+    "desc": "Thân Pháp +2 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_7_4",
+    "name": "Vô Ảnh · Thiêu mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_phap": 2
+    },
+    "desc": "Thân Pháp +2 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_7_5",
+    "name": "Vô Ảnh · Chậm thành",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_phap": 2
+    },
+    "desc": "Thân Pháp +2 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_7_6",
+    "name": "Vô Ảnh · Đoạt vận",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_phap": 2
+    },
+    "desc": "Thân Pháp +2 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_7_7",
+    "name": "Vô Ảnh · Nghịch thiên",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_phap": 2
+    },
+    "desc": "Thân Pháp +2 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_8_0",
+    "name": "Thông Huyền · Tụ khí",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "ngo_tinh": 2
+    },
+    "desc": "Ngộ Tính +2 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_8_1",
+    "name": "Thông Huyền · Trường xuân",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "ngo_tinh": 2
+    },
+    "desc": "Ngộ Tính +2 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_8_2",
+    "name": "Thông Huyền · Cải mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "ngo_tinh": 2
+    },
+    "desc": "Ngộ Tính +2 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_8_3",
+    "name": "Thông Huyền · Phá chướng",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "ngo_tinh": 2
+    },
+    "desc": "Ngộ Tính +2 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_8_4",
+    "name": "Thông Huyền · Thiêu mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "ngo_tinh": 2
+    },
+    "desc": "Ngộ Tính +2 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_8_5",
+    "name": "Thông Huyền · Chậm thành",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "ngo_tinh": 2
+    },
+    "desc": "Ngộ Tính +2 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_8_6",
+    "name": "Thông Huyền · Đoạt vận",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "ngo_tinh": 2
+    },
+    "desc": "Ngộ Tính +2 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_8_7",
+    "name": "Thông Huyền · Nghịch thiên",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "ngo_tinh": 2
+    },
+    "desc": "Ngộ Tính +2 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_9_0",
+    "name": "Thiên Quyến · Tụ khí",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "khi_van": 2
+    },
+    "desc": "Khí Vận +2 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_9_1",
+    "name": "Thiên Quyến · Trường xuân",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "khi_van": 2
+    },
+    "desc": "Khí Vận +2 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_9_2",
+    "name": "Thiên Quyến · Cải mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "khi_van": 2
+    },
+    "desc": "Khí Vận +2 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_9_3",
+    "name": "Thiên Quyến · Phá chướng",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "khi_van": 2
+    },
+    "desc": "Khí Vận +2 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_9_4",
+    "name": "Thiên Quyến · Thiêu mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "khi_van": 2
+    },
+    "desc": "Khí Vận +2 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_9_5",
+    "name": "Thiên Quyến · Chậm thành",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "khi_van": 2
+    },
+    "desc": "Khí Vận +2 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_9_6",
+    "name": "Thiên Quyến · Đoạt vận",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "khi_van": 2
+    },
+    "desc": "Khí Vận +2 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_9_7",
+    "name": "Thiên Quyến · Nghịch thiên",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "khi_van": 2
+    },
+    "desc": "Khí Vận +2 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_10_0",
+    "name": "Long Tủy · Tụ khí",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "can_co": 2
+    },
+    "desc": "Căn Cơ +2 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_10_1",
+    "name": "Long Tủy · Trường xuân",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "can_co": 2
+    },
+    "desc": "Căn Cơ +2 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_10_2",
+    "name": "Long Tủy · Cải mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "can_co": 2
+    },
+    "desc": "Căn Cơ +2 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_10_3",
+    "name": "Long Tủy · Phá chướng",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "can_co": 2
+    },
+    "desc": "Căn Cơ +2 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_10_4",
+    "name": "Long Tủy · Thiêu mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "can_co": 2
+    },
+    "desc": "Căn Cơ +2 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_10_5",
+    "name": "Long Tủy · Chậm thành",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "can_co": 2
+    },
+    "desc": "Căn Cơ +2 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_10_6",
+    "name": "Long Tủy · Đoạt vận",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "can_co": 2
+    },
+    "desc": "Căn Cơ +2 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_10_7",
+    "name": "Long Tủy · Nghịch thiên",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "can_co": 2
+    },
+    "desc": "Căn Cơ +2 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_11_0",
+    "name": "Trọng Đồng · Tụ khí",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_thuc": 2
+    },
+    "desc": "Thần Thức +2 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_11_1",
+    "name": "Trọng Đồng · Trường xuân",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_thuc": 2
+    },
+    "desc": "Thần Thức +2 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_11_2",
+    "name": "Trọng Đồng · Cải mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_thuc": 2
+    },
+    "desc": "Thần Thức +2 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_11_3",
+    "name": "Trọng Đồng · Phá chướng",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_thuc": 2
+    },
+    "desc": "Thần Thức +2 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_11_4",
+    "name": "Trọng Đồng · Thiêu mệnh",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_thuc": 2
+    },
+    "desc": "Thần Thức +2 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_11_5",
+    "name": "Trọng Đồng · Chậm thành",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_thuc": 2
+    },
+    "desc": "Thần Thức +2 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_11_6",
+    "name": "Trọng Đồng · Đoạt vận",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_thuc": 2
+    },
+    "desc": "Thần Thức +2 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_11_7",
+    "name": "Trọng Đồng · Nghịch thiên",
+    "quality": "blue",
+    "cost": 15,
+    "stats": {
+      "than_thuc": 2
+    },
+    "desc": "Thần Thức +2 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_12_0",
+    "name": "Bất Khuất · Tụ khí",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "nhuc_than": 3
+    },
+    "desc": "Nhục Thân +3 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_12_1",
+    "name": "Bất Khuất · Trường xuân",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "nhuc_than": 3
+    },
+    "desc": "Nhục Thân +3 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_12_2",
+    "name": "Bất Khuất · Cải mệnh",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "nhuc_than": 3
+    },
+    "desc": "Nhục Thân +3 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_12_3",
+    "name": "Bất Khuất · Phá chướng",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "nhuc_than": 3
+    },
+    "desc": "Nhục Thân +3 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_12_4",
+    "name": "Bất Khuất · Thiêu mệnh",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "nhuc_than": 3
+    },
+    "desc": "Nhục Thân +3 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_12_5",
+    "name": "Bất Khuất · Chậm thành",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "nhuc_than": 3
+    },
+    "desc": "Nhục Thân +3 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_12_6",
+    "name": "Bất Khuất · Đoạt vận",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "nhuc_than": 3
+    },
+    "desc": "Nhục Thân +3 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_12_7",
+    "name": "Bất Khuất · Nghịch thiên",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "nhuc_than": 3
+    },
+    "desc": "Nhục Thân +3 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  },
+  {
+    "id": "gift_13_0",
+    "name": "Lăng Vân · Tụ khí",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "than_phap": 3
+    },
+    "desc": "Thân Pháp +3 · Tu luyện +12%",
+    "tuViPct": 12
+  },
+  {
+    "id": "gift_13_1",
+    "name": "Lăng Vân · Trường xuân",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "than_phap": 3
+    },
+    "desc": "Thân Pháp +3 · Thọ nguyên +20 năm",
+    "lifespanBonus": 20
+  },
+  {
+    "id": "gift_13_2",
+    "name": "Lăng Vân · Cải mệnh",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "than_phap": 3
+    },
+    "desc": "Thân Pháp +3 · Thêm 2 lần gieo lại",
+    "rerollStart": 2
+  },
+  {
+    "id": "gift_13_3",
+    "name": "Lăng Vân · Phá chướng",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "than_phap": 3
+    },
+    "desc": "Thân Pháp +3 · Kiểm định +1",
+    "checkBonus": 1
+  },
+  {
+    "id": "gift_13_4",
+    "name": "Lăng Vân · Thiêu mệnh",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "than_phap": 3
+    },
+    "desc": "Thân Pháp +3 · Tu luyện +32%, mất 18 năm thọ nguyên",
+    "tuViPct": 32,
+    "lifespanBonus": -18
+  },
+  {
+    "id": "gift_13_5",
+    "name": "Lăng Vân · Chậm thành",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "than_phap": 3
+    },
+    "desc": "Thân Pháp +3 · Thọ nguyên +45 năm, tu luyện −12%",
+    "lifespanBonus": 45,
+    "tuViPct": -12
+  },
+  {
+    "id": "gift_13_6",
+    "name": "Lăng Vân · Đoạt vận",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "than_phap": 3
+    },
+    "desc": "Thân Pháp +3 · Thêm 5 lần gieo lại, mất 12 năm thọ nguyên",
+    "rerollStart": 5,
+    "lifespanBonus": -12
+  },
+  {
+    "id": "gift_13_7",
+    "name": "Lăng Vân · Nghịch thiên",
+    "quality": "purple",
+    "cost": 30,
+    "stats": {
+      "than_phap": 3
+    },
+    "desc": "Thân Pháp +3 · Kiểm định +2, tu luyện −15%",
+    "checkBonus": 2,
+    "tuViPct": -15
+  }
+]

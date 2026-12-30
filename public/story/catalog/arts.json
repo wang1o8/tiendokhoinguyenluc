@@ -1,0 +1,34 @@
+{
+  "phap_tu": [
+    "Chuyển linh",
+    "Dẫn linh mạch vào đan điền, nhận 15% tu vi tầng hiện tại."
+  ],
+  "kiem_tu": [
+    "Tàng phong",
+    "Tích kiếm ý. Đòn trúng đầu tiên trong trận kế tiếp gây gấp đôi sát thương."
+  ],
+  "the_tu": [
+    "Hoán cốt",
+    "Chữa tổn thương kinh mạch và hồi đầy khí huyết."
+  ],
+  "ma_tu": [
+    "Nhiên huyết",
+    "Đổi 25% khí huyết tối đa lấy 25% tu vi tầng này và 8 tâm ma."
+  ],
+  "co_tu": [
+    "Thoát xác",
+    "Giữ nguyên tầng tu và giảm một nửa tổn thất tu vi nếu lần xung quan tới thất bại. Không cứu được khi vẫn lạc."
+  ],
+  "quy_tu": [
+    "An hồn",
+    "Giảm 25 tâm ma, thêm một Thiên Mệnh Phù."
+  ],
+  "dan_phu_tu": [
+    "Khai lò",
+    "Nhận một Trúc Cơ Đan và 2 Hoàng Long Đan."
+  ],
+  "ngu_thu_tu": [
+    "Đồng tâm",
+    "Linh thú đang đồng hành giúp chặn thêm một điểm lôi lực ở đại kiếp tới."
+  ]
+}

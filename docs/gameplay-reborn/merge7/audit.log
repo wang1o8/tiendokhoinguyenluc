@@ -1,0 +1,29 @@
+edges 1461 additional flags 63
+methods missing IDs []
+treasures missing IDs []
+places missing IDs []
+realms missing IDs []
+{
+  counts: {
+    co_tu: 355,
+    dan_phu_tu: 338,
+    kiem_tu: 352,
+    ma_tu: 323,
+    ngu_thu_tu: 319,
+    phap_tu: 365,
+    quy_tu: 344,
+    the_tu: 402
+  },
+  ex: {
+    '/story/packs/paths/dan_phu_tu/pham_dan_phu_tu_ex1.json': 152,
+    '/story/packs/paths/kiem_tu/pham_kiem_tu_ex1.json': 82,
+    '/story/packs/paths/ma_tu/pham_ma_tu_ex1.json': 82,
+    '/story/packs/paths/ngu_thu_tu/pham_ngu_thu_tu_ex1.json': 105,
+    '/story/packs/paths/quy_tu/pham_quy_tu_ex1.json': 52
+  },
+  files: 103,
+  events: 2798,
+  targets: 445,
+  issues: 0,
+  actors: 38
+}

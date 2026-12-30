@@ -1,0 +1,13 @@
+.chron .folio{background:linear-gradient(95deg,#d5bd8b,#f5ebd2 6%,#e8d8b4);border-left:5px double #986438;padding:clamp(14px,3vw,30px);color:#2e352b;box-shadow:0 12px 36px #08161255;line-height:1.6}
+.chron .folio h2,.chron .folio small{color:#813622}
+.chron .folio h2{margin:8px 0 14px}
+.chron .folio button{margin:6px 0;padding:10px 12px;line-height:1.45}
+.chron .leaves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.chron .leaves button,.chron .slot{background:#fff6db88;border:1px solid #886e49;color:#293c33;text-align:center;margin:0;font-size:15px;padding:8px 3px}
+.chron .leaves button:is(:hover,[aria-pressed=true]),.chron .slot:hover{background:#843b28;color:#fff6dc}
+.chron .slot:hover small{color:inherit}
+.chron .folio article button:first-child{background:#e6d6ae;padding:0;overflow:hidden;cursor:zoom-in}
+.folio svg{display:block;width:100%}
+.folio .glass svg{width:180%;margin-left:-40%}
+.chron .folio button[draggable]{cursor:grab}
+.chron .folio button:disabled{opacity:.6}

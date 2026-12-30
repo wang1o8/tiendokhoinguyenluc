@@ -1,0 +1,50 @@
+
+> tien-do-khoi-nguyen-luc@1.0.0 test
+> vitest run
+
+
+ RUN  v3.2.7 D:/idle
+
+ Γ£ô tests/unit/orchestra-data.test.ts (3 tests) 300ms
+ Γ£ô tests/unit/story.test.ts (6 tests) 88ms
+ Γ£ô tests/unit/save_offline.test.ts (3 tests) 130ms
+ Γ£ô tests/unit/combat_crafting.test.ts (10 tests) 241ms
+ Γ£ô tests/unit/cultivation.test.ts (14 tests) 324ms
+ Γ£ô tests/unit/challenger_probes.test.ts (18 tests) 832ms
+   Γ£ô Probe 6: Long-Run Simulation & Bounded Buffer Stress > runs 2,000 continuous combat + cultivation ticks with bounded EventBus (<=250) and finite numbers  601ms
+ Γ£ô tests/unit/formulas.test.ts (50 tests) 1269ms
+   Γ£ô Cultivation Exp Speed & Yunqi Crit Distribution > rolls Yunqi multipliers {1, 2, 5, 10} matching weighted distribution (60/30/8/2%, EV ~1.8)  1036ms
+ Γ£ô tests/unit/kin.test.ts (5 tests) 106ms
+ Γ£ô tests/unit/tutien.test.ts (4 tests) 93ms
+ Γ£ô tests/unit/world.test.ts (4 tests) 136ms
+ Γ£ô tests/unit/workshop.test.ts (10 tests) 101ms
+ Γ£ô tests/unit/expedition.test.ts (3 tests) 263ms
+ Γ£ô tests/unit/khoi.test.ts (10 tests) 599ms
+ Γ£ô tests/unit/river.test.ts (3 tests) 886ms
+   Γ£ô ensures a path with loot and rejects replays and teleportation  344ms
+   Γ£ô both seals are distinct, require planning and cannot be farmed  522ms
+ Γ£ô tests/unit/presentation.test.ts (4 tests) 198ms
+ Γ£ô tests/unit/duel.test.ts (3 tests) 230ms
+ Γ£ô tests/unit/khoi-progress.test.ts (3 tests) 354ms
+ Γ£ô tests/unit/dao.test.ts (10 tests) 380ms
+ Γ£ô tests/unit/content-settings.test.ts (2 tests) 22ms
+stdout | tests/unit/orchestra.test.ts > ben_song_khong_ten ┬╖ eight filters, all scenes and endings
+ben_song_khong_ten 48 6 10 []
+
+ Γ£ô tests/unit/first-journey.test.ts (3 tests) 30ms
+stdout | tests/unit/orchestra.test.ts > muoi_ba_tieng_mo ┬╖ eight filters, all scenes and endings
+muoi_ba_tieng_mo 55 15 16 []
+
+stdout | tests/unit/orchestra.test.ts > viet_quoc_phong_hoa ┬╖ eight filters, all scenes and endings
+viet_quoc_phong_hoa 43 9 12 []
+
+ Γ£ô tests/unit/orchestra.test.ts (4 tests) 16160ms
+   Γ£ô ben_song_khong_ten ┬╖ eight filters, all scenes and endings  9421ms
+   Γ£ô muoi_ba_tieng_mo ┬╖ eight filters, all scenes and endings  3974ms
+   Γ£ô viet_quoc_phong_hoa ┬╖ eight filters, all scenes and endings  2733ms
+
+ Test Files  21 passed (21)
+      Tests  172 passed (172)
+   Start at  21:54:45
+   Duration  33.77s (transform 17.13s, setup 0ms, collect 80.94s, tests 22.74s, environment 217.64s, prepare 38.84s)
+

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "e_ascend",
+    "title": "Tiên môn mở lối",
+    "subtitle": "Vượt đại thiên kiếp",
+    "text": "Sấm tan. Lần đầu tiên ngươi thấy bóng quê nhà từ bên kia biển mây.",
+    "bonusLegacy": 150
+  },
+  {
+    "id": "e_thunder",
+    "title": "Thân tan trong lôi hải",
+    "subtitle": "Đại thiên kiếp",
+    "text": "Tia sét cuối xuyên qua hộ trận. Một tia thần niệm còn lưu lại với nhân gian.",
+    "bonusLegacy": 80
+  },
+  {
+    "id": "e_old_age",
+    "title": "Thọ Tận Đạo Tiêu",
+    "subtitle": "Một đời qua đi",
+    "text": "Thọ nguyên cạn dần trong tĩnh thất. Ngoài cửa, khói núi lảng bảng. Ngươi khép mắt lại, nhớ về xóm nhỏ bên núi năm nào.",
+    "bonusLegacy": 12
+  },
+  {
+    "id": "e_mo_trap",
+    "title": "Cái Bẫy Của Mặc Đại Phu",
+    "subtitle": "Đoạt xá thất bại",
+    "text": "Ngươi tin nhầm ánh mắt ôn hòa của Mặc đại phu. Khi trận pháp sáng lên, thần hồn lão ập tới nuốt chửng ý thức ngươi.",
+    "bonusLegacy": 15,
+    "unlockTalent": "thien_dao_ho_than"
+  },
+  {
+    "id": "e_killed",
+    "title": "Vẫn Lạc Giang Hồ",
+    "subtitle": "Đao kiếm vô tình",
+    "text": "Tu tiên giới chưa từng nương tay với kẻ yếu. Huyết nhuộm vạt áo, bảo vật đổi chủ, tên tuổi tan vào mây khói.",
+    "bonusLegacy": 10
+  },
+  {
+    "id": "e_retire",
+    "title": "Phàm Trần An Lạc",
+    "subtitle": "Buông bỏ đạo đồ",
+    "text": "Ngươi thu kiếm về vỏ, quay lại một thị trấn nhỏ sống đời phàm nhân bình lặng. Chẳng cần trường sinh, lòng yên là đủ.",
+    "bonusLegacy": 22,
+    "unlockBackground": "bach_thao"
+  },
+  {
+    "id": "e_stay_linh_gioi",
+    "title": "Trấn Thủ Thiên Uyên",
+    "subtitle": "Cự phách Linh Giới",
+    "text": "Ngươi không bước qua vết nứt giới diện, ở lại Thiên Uyên Thành trấn giữ một phương. Vạn năm sau, hậu thế vẫn tụng danh ngươi.",
+    "bonusLegacy": 45,
+    "unlockBackground": "tu_tien_gia_toc"
+  },
+  {
+    "id": "e_gate_nghich",
+    "title": "Phá Giới: Nghịch Thiên Chi Môn",
+    "subtitle": "Mở tuyến Tiên Nghịch",
+    "text": "Hóa Thần viên mãn, bức tường tiểu thế giới nứt toác. Phía sau là giới diện nơi tu sĩ dám nghịch chuyển thiên mệnh. Ngươi bước qua cánh cổng.",
+    "bonusLegacy": 80,
+    "gate": "nghich",
+    "unlockTalent": "dinh_ngo"
+  },
+  {
+    "id": "e_gate_bailuyen",
+    "title": "Phá Giới: Bách Luyện Chi Môn",
+    "subtitle": "Mở tuyến Bách Luyện Thành Tiên",
+    "text": "Hóa Thần viên mãn, một cánh cổng rực ánh lò lửa mở ra giữa hư không. Ngươi mang theo ký ức Phàm Giới bước vào thế giới song song.",
+    "bonusLegacy": 80,
+    "gate": "bailuyen",
+    "unlockTalent": "truong_tho"
+  },
+  {
+    "id": "e_head",
+    "title": "Trao ấn dưới hiên",
+    "subtitle": "Trưởng lão quy ẩn",
+    "text": "Đệ tử cuối cùng cúi đầu đợi ngươi truyền tâm pháp. Ngươi đặt vào tay nó chùm chìa khóa kho gạo. Năm nay tuyết xuống sớm, đệ tử ngoại môn còn thiếu áo. Nó hiểu, cất kiếm rồi đi.",
+    "bonusLegacy": 65
+  },
+  {
+    "id": "e_house",
+    "title": "Đèn bền qua gió",
+    "subtitle": "Lập nghiệp truyền gia",
+    "text": "Ngươi khép cửa đá, để lại trên bậc thềm đôi dép nhỏ con từng mang. Nhiều năm sau, khách qua núi vẫn biết lối về nhờ một ngọn đèn không tắt.",
+    "bonusLegacy": 55
+  }
+]

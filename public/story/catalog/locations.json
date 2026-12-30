@@ -1,0 +1,368 @@
+[
+  {
+    "id": "that_huyen",
+    "name": "Thất Huyền Môn",
+    "region": "Kính Châu",
+    "faction": "giang_ho",
+    "desc": "Võ lâm môn phái ẩn giữa núi rừng Kính Châu. Nơi Mặc đại phu thu nhận đệ tử tạp dịch.",
+    "x": 14,
+    "y": 57,
+    "minStage": 1,
+    "travelCost": 30,
+    "connections": [
+      "gia_nguyen",
+      "thai_nhac",
+      "van_tan",
+      "truc_hai"
+    ],
+    "worldId": "pham_gioi"
+  },
+  {
+    "id": "gia_nguyen",
+    "name": "Gia Nguyên Thành",
+    "region": "Kính Châu",
+    "faction": "giang_ho",
+    "desc": "Tòa thành lớn của phàm nhân và tán tu tầng thấp, có chợ phường và phòng đấu giá nhỏ.",
+    "x": 30,
+    "y": 76,
+    "minStage": 1,
+    "travelCost": 40,
+    "connections": [
+      "that_huyen",
+      "hoang_phong",
+      "hac_moc",
+      "van_tan"
+    ],
+    "worldId": "pham_gioi"
+  },
+  {
+    "id": "thai_nhac",
+    "name": "Thái Nhạc Sơn Mạch",
+    "region": "Việt Quốc",
+    "faction": "chinh",
+    "desc": "Dãy núi linh khí hội tụ, nơi nhiều tu tiên giả dựng động phủ và khai linh điền.",
+    "x": 29,
+    "y": 39,
+    "minStage": 1,
+    "travelCost": 60,
+    "connections": [
+      "that_huyen",
+      "hoang_phong",
+      "yen_gia",
+      "truc_hai",
+      "thach_kieu"
+    ],
+    "worldId": "pham_gioi"
+  },
+  {
+    "id": "hoang_phong",
+    "name": "Hoàng Phong Cốc",
+    "region": "Việt Quốc",
+    "faction": "chinh",
+    "desc": "Một trong Thất Đại Tông Môn Việt Quốc, nổi tiếng về đan dược và linh thảo.",
+    "x": 43,
+    "y": 54,
+    "minStage": 2,
+    "travelCost": 80,
+    "connections": [
+      "thai_nhac",
+      "gia_nguyen",
+      "hac_moc",
+      "duoc_coc"
+    ],
+    "worldId": "pham_gioi"
+  },
+  {
+    "id": "yen_gia",
+    "name": "Yến Gia Bảo",
+    "region": "Việt Quốc",
+    "faction": "chinh",
+    "desc": "Tu tiên gia tộc cổ ở Việt Quốc, bên ngoài hiền hòa nhưng ngầm cấu kết Ma Đạo.",
+    "x": 44,
+    "y": 24,
+    "minStage": 2,
+    "travelCost": 90,
+    "connections": [
+      "thai_nhac",
+      "duoc_coc",
+      "thach_kieu"
+    ],
+    "worldId": "pham_gioi"
+  },
+  {
+    "id": "hac_moc",
+    "name": "Hắc Mộc Sơn",
+    "region": "Ma Đạo Cương",
+    "faction": "ma",
+    "desc": "Địa bàn giao tranh giữa Quỷ Linh Môn và Hợp Hoan Tông, yêu khí ngút trời.",
+    "x": 50,
+    "y": 77,
+    "minStage": 2,
+    "travelCost": 110,
+    "connections": [
+      "gia_nguyen",
+      "hoang_phong",
+      "loan_tinh",
+      "bach_lo"
+    ],
+    "worldId": "pham_gioi"
+  },
+  {
+    "id": "duoc_coc",
+    "name": "Huyết Sắc Cấm Địa",
+    "region": "Thiên Nam",
+    "faction": "trung_lap",
+    "desc": "Cấm địa mở ra vài năm một lần, đầy linh dược hiếm cho Trúc Cơ nhưng tử thương vô số.",
+    "x": 60,
+    "y": 40,
+    "minStage": 2,
+    "travelCost": 120,
+    "connections": [
+      "hoang_phong",
+      "yen_gia",
+      "loan_tinh",
+      "con_ngo",
+      "hai_mon"
+    ],
+    "worldId": "pham_gioi"
+  },
+  {
+    "id": "loan_tinh",
+    "name": "Loạn Tinh Hải",
+    "region": "Ngoại Hải",
+    "faction": "trung_lap",
+    "desc": "Biển cả vô tận với vạn hòn đảo, yêu thú hung hãn và Thiên Tinh Thành của Tinh Cung.",
+    "x": 76,
+    "y": 69,
+    "minStage": 3,
+    "travelCost": 220,
+    "connections": [
+      "hac_moc",
+      "duoc_coc",
+      "thien_tinh",
+      "bach_lo",
+      "hai_mon"
+    ],
+    "worldId": "pham_gioi"
+  },
+  {
+    "id": "thien_tinh",
+    "name": "Thiên Tinh Thành",
+    "region": "Loạn Tinh Hải",
+    "faction": "giang_ho",
+    "desc": "Kỳ thành do Song Thánh xây dựng, trung tâm giao dịch cao cấp nhất ngoại hải.",
+    "x": 88,
+    "y": 48,
+    "minStage": 4,
+    "travelCost": 280,
+    "connections": [
+      "loan_tinh",
+      "con_ngo",
+      "linh_gioi",
+      "han_dam"
+    ],
+    "worldId": "pham_gioi"
+  },
+  {
+    "id": "con_ngo",
+    "name": "Côn Ngô Sơn",
+    "region": "Đại Tấn",
+    "faction": "chinh",
+    "desc": "Danh sơn phong ấn cổ ma, nơi các lão tổ Nguyên Anh tranh đoạt Thông Thiên Linh Bảo.",
+    "x": 72,
+    "y": 19,
+    "minStage": 4,
+    "travelCost": 320,
+    "connections": [
+      "duoc_coc",
+      "thien_tinh",
+      "linh_gioi",
+      "han_dam"
+    ],
+    "worldId": "pham_gioi"
+  },
+  {
+    "id": "linh_gioi",
+    "name": "Thiên Uyên Thành",
+    "region": "Linh Giới",
+    "faction": "trung_lap",
+    "desc": "Cự thành Nhân Tộc tại Linh Giới, cửa ngõ cho Hóa Thần tu sĩ chạm tới giới diện khác.",
+    "x": 14,
+    "y": 54,
+    "minStage": 5,
+    "travelCost": 500,
+    "connections": [
+      "thien_tinh",
+      "con_ngo",
+      "tinh_sa",
+      "thien_ha"
+    ],
+    "worldId": "linh_gioi"
+  },
+  {
+    "id": "van_tan",
+    "name": "Bến Vân Tân",
+    "region": "Kính Châu",
+    "minStage": 1,
+    "x": 13,
+    "y": 82,
+    "faction": "trung_lap",
+    "worldId": "pham_gioi",
+    "travelCost": 38,
+    "connections": [
+      "that_huyen",
+      "gia_nguyen"
+    ],
+    "desc": "Nước rút để lộ những bậc đá có khắc tên người góp gỗ dựng bến."
+  },
+  {
+    "id": "truc_hai",
+    "name": "Trúc Hải",
+    "region": "Việt Quốc",
+    "minStage": 1,
+    "x": 12,
+    "y": 24,
+    "faction": "trung_lap",
+    "worldId": "pham_gioi",
+    "travelCost": 38,
+    "connections": [
+      "that_huyen",
+      "thai_nhac",
+      "thach_kieu"
+    ],
+    "desc": "Dưới tầng trúc già là đường gùi muối qua núi. Tiếng sáo báo thú vang từ trạm này sang trạm khác."
+  },
+  {
+    "id": "thach_kieu",
+    "name": "Thạch Kiều",
+    "region": "Việt Quốc",
+    "minStage": 1,
+    "x": 30,
+    "y": 13,
+    "faction": "trung_lap",
+    "worldId": "pham_gioi",
+    "travelCost": 38,
+    "connections": [
+      "truc_hai",
+      "thai_nhac",
+      "yen_gia"
+    ],
+    "desc": "Mỗi mùa hội, dân làng tháo ván cầu ghép thành võ đài, dành nhịp giữa cho thuyền nhỏ."
+  },
+  {
+    "id": "bach_lo",
+    "name": "Đầm Bạch Lộ",
+    "region": "Thiên Nam",
+    "minStage": 2,
+    "x": 64,
+    "y": 88,
+    "faction": "trung_lap",
+    "worldId": "pham_gioi",
+    "travelCost": 76,
+    "connections": [
+      "hac_moc",
+      "loan_tinh"
+    ],
+    "desc": "Xác thuyền mắc trong rễ sú. Theo lối cò về có thể tránh vùng nước xoáy."
+  },
+  {
+    "id": "hai_mon",
+    "name": "Hải Môn",
+    "region": "Ngoại Hải",
+    "minStage": 3,
+    "x": 68,
+    "y": 56,
+    "faction": "trung_lap",
+    "worldId": "pham_gioi",
+    "travelCost": 114,
+    "connections": [
+      "loan_tinh",
+      "duoc_coc"
+    ],
+    "desc": "Hai vách đá khép như then cửa. Thuyền qua khe hẹp phải hạ buồm, đi theo con nước."
+  },
+  {
+    "id": "han_dam",
+    "name": "Hàn Đàm",
+    "region": "Đại Tấn",
+    "minStage": 4,
+    "x": 90,
+    "y": 21,
+    "faction": "trung_lap",
+    "worldId": "pham_gioi",
+    "travelCost": 152,
+    "connections": [
+      "con_ngo",
+      "thien_tinh"
+    ],
+    "desc": "Mặt đầm đóng băng giữa mùa hạ. Dưới làn nước có bóng một tòa tháp ngược."
+  },
+  {
+    "id": "tinh_sa",
+    "name": "Tinh Sa Quan",
+    "region": "Linh Giới",
+    "minStage": 5,
+    "x": 37,
+    "y": 32,
+    "faction": "trung_lap",
+    "worldId": "linh_gioi",
+    "travelCost": 190,
+    "connections": [
+      "linh_gioi",
+      "thien_ha",
+      "van_khuyet"
+    ],
+    "desc": "Từng đêm, quân giữ ải quét cát khỏi trận văn. Một nét sai là cả đoàn khách đi lạc."
+  },
+  {
+    "id": "thien_ha",
+    "name": "Thiên Hà Độ",
+    "region": "Linh Giới",
+    "minStage": 6,
+    "x": 48,
+    "y": 74,
+    "faction": "trung_lap",
+    "worldId": "linh_gioi",
+    "travelCost": 228,
+    "connections": [
+      "linh_gioi",
+      "tinh_sa",
+      "van_khuyet",
+      "lac_tinh"
+    ],
+    "desc": "Bến sông treo giữa hai tầng mây. Người chèo đò nhận thư gửi về hạ giới."
+  },
+  {
+    "id": "van_khuyet",
+    "name": "Vân Khuyết",
+    "region": "Linh Giới",
+    "minStage": 7,
+    "x": 69,
+    "y": 43,
+    "faction": "trung_lap",
+    "worldId": "linh_gioi",
+    "travelCost": 266,
+    "connections": [
+      "tinh_sa",
+      "thien_ha",
+      "lac_tinh"
+    ],
+    "desc": "Gió từ khe nứt thổi qua rừng chuông. Khách tìm cổ tích phải thuộc tiếng chuông lúc trở về."
+  },
+  {
+    "id": "lac_tinh",
+    "name": "Lạc Tinh Đài",
+    "region": "Linh Giới",
+    "minStage": 8,
+    "x": 86,
+    "y": 72,
+    "faction": "trung_lap",
+    "worldId": "linh_gioi",
+    "travelCost": 304,
+    "connections": [
+      "van_khuyet",
+      "thien_ha"
+    ],
+    "desc": "Đài đá trên lưng núi nổi, nơi các tộc gặp nhau để chia quyền sử dụng tinh mạch."
+  }
+]

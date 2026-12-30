@@ -1,0 +1,10 @@
+.leads .caravan select {
+  display:block;width:100%;max-width:100%;padding:9px 8px;margin:10px 0;
+  background:#f8edcf;color:#163b32;border:1px solid #9a8055;border-radius:5px;
+  font:inherit;text-overflow:ellipsis
+}
+.leads .caravan label {display:flex;align-items:center;gap:8px;cursor:pointer}
+.leads .caravan input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:#973627}
+.leads .caravan [role=status]:not(:empty){border-left:3px solid #973627;padding-left:10px}
+.leads details details{padding-left:10px;border-left:1px solid #98754288}
+.leads .caravan small{display:block;font-size:14px}

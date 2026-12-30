@@ -1,0 +1,3842 @@
+[
+  {
+    "id": "memory_0",
+    "title": "Chuyện cũ · Người giữ đèn",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_0"
+    ],
+    "text": "Đêm đắm thuyền, một bàn tay ướt sũng chìa lên khỏi mặt nước.",
+    "choices": [
+      {
+        "text": "Quăng đèn làm phao",
+        "pass": {
+          "text": "Quăng đèn làm phao. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "nhuc_than": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_0_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Giữ ánh đèn dẫn tàu",
+        "pass": {
+          "text": "Giữ ánh đèn dẫn tàu. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_0_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_1",
+    "title": "Chuyện cũ · Thợ rèn học việc",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_1"
+    ],
+    "text": "Một mảnh thiên thạch vừa rơi xuyên mái lò.",
+    "choices": [
+      {
+        "text": "Rèn lại lưỡi cày",
+        "pass": {
+          "text": "Rèn lại lưỡi cày. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "than_phap": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_1_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Bán quặng cho thương hội",
+        "pass": {
+          "text": "Bán quặng cho thương hội. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_1_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_2",
+    "title": "Chuyện cũ · Đệ tử tiêu cục",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_2"
+    ],
+    "text": "Khách gửi tiêu biến mất, chỉ còn cỗ quan tài trống.",
+    "choices": [
+      {
+        "text": "Lần theo dấu bánh xe",
+        "pass": {
+          "text": "Lần theo dấu bánh xe. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "ngo_tinh": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_2_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Đấu giá cỗ quan tài",
+        "pass": {
+          "text": "Đấu giá cỗ quan tài. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_2_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_3",
+    "title": "Chuyện cũ · Đứa trẻ chăn trâu",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_3"
+    ],
+    "text": "Trâu trắng quỳ trước gốc đa giữa đồng khô.",
+    "choices": [
+      {
+        "text": "Đào mạch nước",
+        "pass": {
+          "text": "Đào mạch nước. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "khi_van": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_3_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Đưa trâu đến phiên chợ",
+        "pass": {
+          "text": "Đưa trâu đến phiên chợ. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_3_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_4",
+    "title": "Chuyện cũ · Kẻ giữ mộ",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_4"
+    ],
+    "text": "Trong mộ vọng lên ba tiếng gõ.",
+    "choices": [
+      {
+        "text": "Mở nắp quan",
+        "pass": {
+          "text": "Mở nắp quan. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "can_co": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_4_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Báo tin cho người săn báu",
+        "pass": {
+          "text": "Báo tin cho người săn báu. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_4_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_5",
+    "title": "Chuyện cũ · Nghệ nhân múa rối",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_5"
+    ],
+    "text": "Con rối tự tay viết tên người thầy đã mất.",
+    "choices": [
+      {
+        "text": "Nối lại dây hồn",
+        "pass": {
+          "text": "Nối lại dây hồn. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "than_thuc": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_5_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Đổi rối lấy lộ phí",
+        "pass": {
+          "text": "Đổi rối lấy lộ phí. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_5_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_6",
+    "title": "Chuyện cũ · Lang y lưu lạc",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_6"
+    ],
+    "text": "Bệnh lạ khiến cả thôn cùng mơ một giấc.",
+    "choices": [
+      {
+        "text": "Thử thuốc trên mình",
+        "pass": {
+          "text": "Thử thuốc trên mình. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "nhuc_than": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_6_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Giao phương thuốc cho phú hộ",
+        "pass": {
+          "text": "Giao phương thuốc cho phú hộ. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_6_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_7",
+    "title": "Chuyện cũ · Người đưa thư",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_7"
+    ],
+    "text": "Lá thư cho một người chưa sinh bắt đầu bốc khói.",
+    "choices": [
+      {
+        "text": "Chôn thư dưới cây hòe",
+        "pass": {
+          "text": "Chôn thư dưới cây hòe. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "than_phap": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_7_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Bán dấu triện",
+        "pass": {
+          "text": "Bán dấu triện. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_7_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_8",
+    "title": "Chuyện cũ · Tàn binh biên ải",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_8"
+    ],
+    "text": "Cờ hiệu cũ xuất hiện trên sườn núi.",
+    "choices": [
+      {
+        "text": "Tìm đồng đội",
+        "pass": {
+          "text": "Tìm đồng đội. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "ngo_tinh": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_8_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Lĩnh tiền giải ngũ",
+        "pass": {
+          "text": "Lĩnh tiền giải ngũ. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_8_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_9",
+    "title": "Chuyện cũ · Con gái phường dệt",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_9"
+    ],
+    "text": "Sợi tơ cuối cùng quấn lấy cổ tay ngươi.",
+    "choices": [
+      {
+        "text": "Dệt nốt áo liệm",
+        "pass": {
+          "text": "Dệt nốt áo liệm. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "khi_van": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_9_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Cắt tơ bán cho đạo sĩ",
+        "pass": {
+          "text": "Cắt tơ bán cho đạo sĩ. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_9_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_10",
+    "title": "Chuyện cũ · Tiểu nhị trà lâu",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_10"
+    ],
+    "text": "Vị khách vô hình để quên một chén trà nóng.",
+    "choices": [
+      {
+        "text": "Nếm thử trà",
+        "pass": {
+          "text": "Nếm thử trà. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "can_co": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_10_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Thu tiền giữ chỗ",
+        "pass": {
+          "text": "Thu tiền giữ chỗ. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_10_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_11",
+    "title": "Chuyện cũ · Tạp dịch đạo quán",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_11"
+    ],
+    "text": "Trong lúc quét sân ngươi thấy vết kiếm dưới rêu.",
+    "choices": [
+      {
+        "text": "Chép lại kiếm ý",
+        "pass": {
+          "text": "Chép lại kiếm ý. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "than_thuc": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_11_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Báo cho chủ quán",
+        "pass": {
+          "text": "Báo cho chủ quán. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_11_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_12",
+    "title": "Chuyện cũ · Thợ lặn tìm châu",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_12"
+    ],
+    "text": "Một tiếng hát cất lên từ đáy giếng mặn.",
+    "choices": [
+      {
+        "text": "Lặn xuống tìm người",
+        "pass": {
+          "text": "Lặn xuống tìm người. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "nhuc_than": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_12_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Nhặt ngọc ven bờ",
+        "pass": {
+          "text": "Nhặt ngọc ven bờ. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_12_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_13",
+    "title": "Chuyện cũ · Người vẽ địa đồ",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_13"
+    ],
+    "text": "Trên bản đồ vừa hiện ra ngọn núi thứ chín.",
+    "choices": [
+      {
+        "text": "Vẽ lại đường mòn",
+        "pass": {
+          "text": "Vẽ lại đường mòn. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "than_phap": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_13_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Bán tọa độ",
+        "pass": {
+          "text": "Bán tọa độ. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_13_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_14",
+    "title": "Chuyện cũ · Tù nhân vượt ngục",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_14"
+    ],
+    "text": "Người cùng buồng đưa ngươi chiếc chìa khóa cuối.",
+    "choices": [
+      {
+        "text": "Mở cửa cho mọi người",
+        "pass": {
+          "text": "Mở cửa cho mọi người. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "ngo_tinh": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_14_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Đổi chìa lấy bạc",
+        "pass": {
+          "text": "Đổi chìa lấy bạc. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_14_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_15",
+    "title": "Chuyện cũ · Hậu duệ vương triều",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_15"
+    ],
+    "text": "Ấn ngọc vỡ làm đôi vào ngày đăng cơ.",
+    "choices": [
+      {
+        "text": "Thề phục quốc",
+        "pass": {
+          "text": "Thề phục quốc. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "khi_van": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_15_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Cầm nửa ngọc ấn",
+        "pass": {
+          "text": "Cầm nửa ngọc ấn. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_15_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_16",
+    "title": "Chuyện cũ · Kẻ hái nấm",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_16"
+    ],
+    "text": "Đám nấm xanh mọc thành hàng chữ cổ.",
+    "choices": [
+      {
+        "text": "Giải nghĩa lời cảnh báo",
+        "pass": {
+          "text": "Giải nghĩa lời cảnh báo. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "can_co": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_16_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Hái nấm đem bán",
+        "pass": {
+          "text": "Hái nấm đem bán. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_16_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_17",
+    "title": "Chuyện cũ · Người bắt rắn",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_17"
+    ],
+    "text": "Con rắn bạc mang vết sẹo giống hệt ngươi.",
+    "choices": [
+      {
+        "text": "Thả rắn về rừng",
+        "pass": {
+          "text": "Thả rắn về rừng. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "than_thuc": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_17_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Lấy xác lột đổi tiền",
+        "pass": {
+          "text": "Lấy xác lột đổi tiền. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_17_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_18",
+    "title": "Chuyện cũ · Gánh hát rong",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_18"
+    ],
+    "text": "Đêm diễn cuối, hàng ghế trống bỗng vang tiếng vỗ tay.",
+    "choices": [
+      {
+        "text": "Hát thêm một khúc",
+        "pass": {
+          "text": "Hát thêm một khúc. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "nhuc_than": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_18_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Nhận tiền thưởng",
+        "pass": {
+          "text": "Nhận tiền thưởng. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_18_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_19",
+    "title": "Chuyện cũ · Thợ khắc bia",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_19"
+    ],
+    "text": "Tên ngươi xuất hiện trên tấm bia không chữ.",
+    "choices": [
+      {
+        "text": "Khắc thêm lời nguyện",
+        "pass": {
+          "text": "Khắc thêm lời nguyện. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "than_phap": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_19_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Bán bia cho cổ thương",
+        "pass": {
+          "text": "Bán bia cho cổ thương. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_19_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_20",
+    "title": "Chuyện cũ · Con nhà làm muối",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_20"
+    ],
+    "text": "Ruộng muối kết tinh thành một tấm gương.",
+    "choices": [
+      {
+        "text": "Soi kiếp trước",
+        "pass": {
+          "text": "Soi kiếp trước. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "ngo_tinh": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_20_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Nghiền gương bán muối",
+        "pass": {
+          "text": "Nghiền gương bán muối. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_20_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_21",
+    "title": "Chuyện cũ · Học đồ trận pháp",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_21"
+    ],
+    "text": "Trận hộ thành lệch mất một mắt trận.",
+    "choices": [
+      {
+        "text": "Lấy thân giữ trận",
+        "pass": {
+          "text": "Lấy thân giữ trận. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "khi_van": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_21_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Bán bản đồ lỗi trận",
+        "pass": {
+          "text": "Bán bản đồ lỗi trận. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_21_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_22",
+    "title": "Chuyện cũ · Người ngủ trong băng",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_22"
+    ],
+    "text": "Tỉnh dậy sau trăm năm, ngươi thấy một hạt giống còn ấm.",
+    "choices": [
+      {
+        "text": "Gieo xuống tuyết",
+        "pass": {
+          "text": "Gieo xuống tuyết. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "can_co": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_22_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Đổi hạt lấy áo ấm",
+        "pass": {
+          "text": "Đổi hạt lấy áo ấm. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_22_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_23",
+    "title": "Chuyện cũ · Kẻ mang huyết yêu",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "life_23"
+    ],
+    "text": "Trăng tròn soi bóng một đôi sừng trên vách.",
+    "choices": [
+      {
+        "text": "Đối diện chân thân",
+        "pass": {
+          "text": "Đối diện chân thân. Chuyện này đã khắc sâu vào đạo tâm.",
+          "stats": {
+            "than_thuc": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_23_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Nhận tiền thử dược",
+        "pass": {
+          "text": "Nhận tiền thử dược. Có lộ phí rồi, nhưng món nợ ấy vẫn chưa trả.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_23_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_duoc_dong",
+    "title": "Bát thuốc cuối",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "origin_duoc_dong"
+    ],
+    "text": "Hai người bệnh cùng chờ một thang thuốc cuối cùng.",
+    "choices": [
+      {
+        "text": "Chia thuốc rồi lên núi tìm thêm",
+        "pass": {
+          "text": "Lòng nhẹ đi khi rời quê.",
+          "stats": {
+            "nhuc_than": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_duoc_dong_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Bán thuốc cho người trả giá cao",
+        "pass": {
+          "text": "Có bạc trong tay, ngươi lên đường mà không dám ngoảnh lại.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_duoc_dong_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_tho_san",
+    "title": "Vết chân bên suối",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "origin_tho_san"
+    ],
+    "text": "Bên bẫy thú là sói mẹ bị thương và một ổ con non.",
+    "choices": [
+      {
+        "text": "Tháo bẫy",
+        "pass": {
+          "text": "Lòng nhẹ đi khi rời quê.",
+          "stats": {
+            "than_phap": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_tho_san_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Thu tiền thưởng của thôn",
+        "pass": {
+          "text": "Có bạc trong tay, ngươi lên đường mà không dám ngoảnh lại.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_tho_san_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_thu_sinh",
+    "title": "Trang sách thất lạc",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "origin_thu_sinh"
+    ],
+    "text": "Một trang cổ thư lọt vào bài thi bị đánh trượt.",
+    "choices": [
+      {
+        "text": "Sao chép tặng trường làng",
+        "pass": {
+          "text": "Lòng nhẹ đi khi rời quê.",
+          "stats": {
+            "ngo_tinh": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_thu_sinh_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Bán cho nhà sưu tầm",
+        "pass": {
+          "text": "Có bạc trong tay, ngươi lên đường mà không dám ngoảnh lại.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_thu_sinh_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_son_thon",
+    "title": "Hạn trên nương",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "origin_son_thon"
+    ],
+    "text": "Mương tưới cạn nước. Nhà hàng xóm vừa mất vụ lúa đầu tiên.",
+    "choices": [
+      {
+        "text": "Dẫn nước sang ruộng bên",
+        "pass": {
+          "text": "Lòng nhẹ đi khi rời quê.",
+          "stats": {
+            "khi_van": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_son_thon_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Bán lượt lấy nước",
+        "pass": {
+          "text": "Có bạc trong tay, ngươi lên đường mà không dám ngoảnh lại.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_son_thon_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_gia_nguyen_thuong",
+    "title": "Cuốn sổ nợ",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "origin_gia_nguyen_thuong"
+    ],
+    "text": "Cha giao ngươi thu khoản nợ của người chèo đò.",
+    "choices": [
+      {
+        "text": "Xin cha cho khất nợ",
+        "pass": {
+          "text": "Lòng nhẹ đi khi rời quê.",
+          "stats": {
+            "can_co": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_gia_nguyen_thuong_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Thu cả tiền lãi",
+        "pass": {
+          "text": "Có bạc trong tay, ngươi lên đường mà không dám ngoảnh lại.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_gia_nguyen_thuong_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_co_nhi",
+    "title": "Đêm ngoài miếu",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "origin_co_nhi"
+    ],
+    "text": "Ngươi và một đứa trẻ khác cùng nhìn thấy túi bạc rơi.",
+    "choices": [
+      {
+        "text": "Tìm chủ túi bạc",
+        "pass": {
+          "text": "Lòng nhẹ đi khi rời quê.",
+          "stats": {
+            "than_thuc": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_co_nhi_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Lặng lẽ cất đi",
+        "pass": {
+          "text": "Có bạc trong tay, ngươi lên đường mà không dám ngoảnh lại.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_co_nhi_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_bach_thao",
+    "title": "Dược điển khuyết trang",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "origin_bach_thao"
+    ],
+    "text": "Trang giải độc bị kẹp trong áo một người lạ.",
+    "choices": [
+      {
+        "text": "Đổi công hái thuốc để chuộc về",
+        "pass": {
+          "text": "Lòng nhẹ đi khi rời quê.",
+          "stats": {
+            "nhuc_than": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_bach_thao_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Bán tin cho đối thủ của sư phụ",
+        "pass": {
+          "text": "Có bạc trong tay, ngươi lên đường mà không dám ngoảnh lại.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_bach_thao_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "memory_tu_tien_gia_toc",
+    "title": "Lệnh bài gia tộc",
+    "arc": "main",
+    "once": true,
+    "needFlags": [
+      "origin_tu_tien_gia_toc"
+    ],
+    "text": "Người em họ bị gạch tên khỏi lễ thử linh căn.",
+    "choices": [
+      {
+        "text": "Nhường lượt kiểm tra",
+        "pass": {
+          "text": "Lòng nhẹ đi khi rời quê.",
+          "stats": {
+            "than_phap": 1
+          },
+          "flags": [
+            "giu_loi",
+            "echo_memory_tu_tien_gia_toc_vow"
+          ],
+          "rep": {
+            "chinh": 2
+          }
+        }
+      },
+      {
+        "text": "Bán lượt cho chi trưởng",
+        "pass": {
+          "text": "Có bạc trong tay, ngươi lên đường mà không dám ngoảnh lại.",
+          "linhThach": 75,
+          "flags": [
+            "no_cu",
+            "echo_memory_tu_tien_gia_toc_debt"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_0_vow",
+    "title": "Hồi âm · Chuyện cũ · Người giữ đèn",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_0_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Quăng đèn làm phao”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_0_debt",
+    "title": "Hồi âm · Chuyện cũ · Người giữ đèn",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_0_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Giữ ánh đèn dẫn tàu”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_1_vow",
+    "title": "Hồi âm · Chuyện cũ · Thợ rèn học việc",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_1_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Rèn lại lưỡi cày”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_1_debt",
+    "title": "Hồi âm · Chuyện cũ · Thợ rèn học việc",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_1_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Bán quặng cho thương hội”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_2_vow",
+    "title": "Hồi âm · Chuyện cũ · Đệ tử tiêu cục",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_2_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Lần theo dấu bánh xe”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_2_debt",
+    "title": "Hồi âm · Chuyện cũ · Đệ tử tiêu cục",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_2_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Đấu giá cỗ quan tài”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_3_vow",
+    "title": "Hồi âm · Chuyện cũ · Đứa trẻ chăn trâu",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_3_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Đào mạch nước”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_3_debt",
+    "title": "Hồi âm · Chuyện cũ · Đứa trẻ chăn trâu",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_3_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Đưa trâu đến phiên chợ”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_4_vow",
+    "title": "Hồi âm · Chuyện cũ · Kẻ giữ mộ",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_4_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Mở nắp quan”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_4_debt",
+    "title": "Hồi âm · Chuyện cũ · Kẻ giữ mộ",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_4_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Báo tin cho người săn báu”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_5_vow",
+    "title": "Hồi âm · Chuyện cũ · Nghệ nhân múa rối",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_5_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Nối lại dây hồn”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_5_debt",
+    "title": "Hồi âm · Chuyện cũ · Nghệ nhân múa rối",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_5_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Đổi rối lấy lộ phí”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_6_vow",
+    "title": "Hồi âm · Chuyện cũ · Lang y lưu lạc",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_6_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Thử thuốc trên mình”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_6_debt",
+    "title": "Hồi âm · Chuyện cũ · Lang y lưu lạc",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_6_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Giao phương thuốc cho phú hộ”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_7_vow",
+    "title": "Hồi âm · Chuyện cũ · Người đưa thư",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_7_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Chôn thư dưới cây hòe”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_7_debt",
+    "title": "Hồi âm · Chuyện cũ · Người đưa thư",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_7_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Bán dấu triện”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_8_vow",
+    "title": "Hồi âm · Chuyện cũ · Tàn binh biên ải",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_8_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Tìm đồng đội”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_8_debt",
+    "title": "Hồi âm · Chuyện cũ · Tàn binh biên ải",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_8_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Lĩnh tiền giải ngũ”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_9_vow",
+    "title": "Hồi âm · Chuyện cũ · Con gái phường dệt",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_9_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Dệt nốt áo liệm”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_9_debt",
+    "title": "Hồi âm · Chuyện cũ · Con gái phường dệt",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_9_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Cắt tơ bán cho đạo sĩ”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_10_vow",
+    "title": "Hồi âm · Chuyện cũ · Tiểu nhị trà lâu",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_10_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Nếm thử trà”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_10_debt",
+    "title": "Hồi âm · Chuyện cũ · Tiểu nhị trà lâu",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_10_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Thu tiền giữ chỗ”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_11_vow",
+    "title": "Hồi âm · Chuyện cũ · Tạp dịch đạo quán",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_11_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Chép lại kiếm ý”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_11_debt",
+    "title": "Hồi âm · Chuyện cũ · Tạp dịch đạo quán",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_11_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Báo cho chủ quán”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_12_vow",
+    "title": "Hồi âm · Chuyện cũ · Thợ lặn tìm châu",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_12_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Lặn xuống tìm người”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_12_debt",
+    "title": "Hồi âm · Chuyện cũ · Thợ lặn tìm châu",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_12_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Nhặt ngọc ven bờ”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_13_vow",
+    "title": "Hồi âm · Chuyện cũ · Người vẽ địa đồ",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_13_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Vẽ lại đường mòn”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_13_debt",
+    "title": "Hồi âm · Chuyện cũ · Người vẽ địa đồ",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_13_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Bán tọa độ”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_14_vow",
+    "title": "Hồi âm · Chuyện cũ · Tù nhân vượt ngục",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_14_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Mở cửa cho mọi người”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_14_debt",
+    "title": "Hồi âm · Chuyện cũ · Tù nhân vượt ngục",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_14_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Đổi chìa lấy bạc”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_15_vow",
+    "title": "Hồi âm · Chuyện cũ · Hậu duệ vương triều",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_15_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Thề phục quốc”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_15_debt",
+    "title": "Hồi âm · Chuyện cũ · Hậu duệ vương triều",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_15_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Cầm nửa ngọc ấn”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_16_vow",
+    "title": "Hồi âm · Chuyện cũ · Kẻ hái nấm",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_16_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Giải nghĩa lời cảnh báo”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_16_debt",
+    "title": "Hồi âm · Chuyện cũ · Kẻ hái nấm",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_16_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Hái nấm đem bán”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_17_vow",
+    "title": "Hồi âm · Chuyện cũ · Người bắt rắn",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_17_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Thả rắn về rừng”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_17_debt",
+    "title": "Hồi âm · Chuyện cũ · Người bắt rắn",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_17_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Lấy xác lột đổi tiền”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_18_vow",
+    "title": "Hồi âm · Chuyện cũ · Gánh hát rong",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_18_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Hát thêm một khúc”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_18_debt",
+    "title": "Hồi âm · Chuyện cũ · Gánh hát rong",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_18_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Nhận tiền thưởng”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_19_vow",
+    "title": "Hồi âm · Chuyện cũ · Thợ khắc bia",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_19_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Khắc thêm lời nguyện”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_19_debt",
+    "title": "Hồi âm · Chuyện cũ · Thợ khắc bia",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_19_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Bán bia cho cổ thương”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_20_vow",
+    "title": "Hồi âm · Chuyện cũ · Con nhà làm muối",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_20_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Soi kiếp trước”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_20_debt",
+    "title": "Hồi âm · Chuyện cũ · Con nhà làm muối",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_20_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Nghiền gương bán muối”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_21_vow",
+    "title": "Hồi âm · Chuyện cũ · Học đồ trận pháp",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_21_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Lấy thân giữ trận”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_21_debt",
+    "title": "Hồi âm · Chuyện cũ · Học đồ trận pháp",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_21_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Bán bản đồ lỗi trận”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_22_vow",
+    "title": "Hồi âm · Chuyện cũ · Người ngủ trong băng",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_22_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Gieo xuống tuyết”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_22_debt",
+    "title": "Hồi âm · Chuyện cũ · Người ngủ trong băng",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_22_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Đổi hạt lấy áo ấm”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_23_vow",
+    "title": "Hồi âm · Chuyện cũ · Kẻ mang huyết yêu",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_23_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Đối diện chân thân”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_23_debt",
+    "title": "Hồi âm · Chuyện cũ · Kẻ mang huyết yêu",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_23_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Nhận tiền thử dược”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_duoc_dong_vow",
+    "title": "Hồi âm · Bát thuốc cuối",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_duoc_dong_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Chia thuốc rồi lên núi tìm thêm”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_duoc_dong_debt",
+    "title": "Hồi âm · Bát thuốc cuối",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_duoc_dong_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Bán thuốc cho người trả giá cao”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_tho_san_vow",
+    "title": "Hồi âm · Vết chân bên suối",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_tho_san_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Tháo bẫy”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_tho_san_debt",
+    "title": "Hồi âm · Vết chân bên suối",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_tho_san_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Thu tiền thưởng của thôn”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_thu_sinh_vow",
+    "title": "Hồi âm · Trang sách thất lạc",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_thu_sinh_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Sao chép tặng trường làng”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_thu_sinh_debt",
+    "title": "Hồi âm · Trang sách thất lạc",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_thu_sinh_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Bán cho nhà sưu tầm”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_son_thon_vow",
+    "title": "Hồi âm · Hạn trên nương",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_son_thon_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Dẫn nước sang ruộng bên”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_son_thon_debt",
+    "title": "Hồi âm · Hạn trên nương",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_son_thon_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Bán lượt lấy nước”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_gia_nguyen_thuong_vow",
+    "title": "Hồi âm · Cuốn sổ nợ",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_gia_nguyen_thuong_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Xin cha cho khất nợ”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_gia_nguyen_thuong_debt",
+    "title": "Hồi âm · Cuốn sổ nợ",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_gia_nguyen_thuong_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Thu cả tiền lãi”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_co_nhi_vow",
+    "title": "Hồi âm · Đêm ngoài miếu",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_co_nhi_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Tìm chủ túi bạc”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_co_nhi_debt",
+    "title": "Hồi âm · Đêm ngoài miếu",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_co_nhi_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Lặng lẽ cất đi”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_bach_thao_vow",
+    "title": "Hồi âm · Dược điển khuyết trang",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_bach_thao_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Đổi công hái thuốc để chuộc về”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_bach_thao_debt",
+    "title": "Hồi âm · Dược điển khuyết trang",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_bach_thao_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Bán tin cho đối thủ của sư phụ”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_tu_tien_gia_toc_vow",
+    "title": "Hồi âm · Lệnh bài gia tộc",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_tu_tien_gia_toc_vow"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Nhường lượt kiểm tra”. Người từng nhận ân tình tìm đến bến đò. Họ mang theo món quà tiễn ngươi đi xa.",
+    "choices": [
+      {
+        "text": "Nhận linh đan",
+        "pass": {
+          "text": "Một viên Hoàng Long Đan nằm trong hộp gỗ.",
+          "items": [
+            "hoang_long_dan"
+          ]
+        }
+      },
+      {
+        "text": "Nhờ họ giúp một người khác",
+        "pass": {
+          "text": "Thiện duyên được nối tiếp.",
+          "stats": {
+            "khi_van": 1
+          },
+          "rep": {
+            "chinh": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "echo_memory_tu_tien_gia_toc_debt",
+    "title": "Hồi âm · Lệnh bài gia tộc",
+    "arc": "main",
+    "once": true,
+    "minStage": 2,
+    "needFlags": [
+      "echo_memory_tu_tien_gia_toc_debt"
+    ],
+    "text": "Trong thư từ quê nhà có một dòng: “Bán lượt cho chi trưởng”. Người chịu thiệt năm xưa đã nhận ra ngươi. Họ xin một khoản bồi thường.",
+    "choices": [
+      {
+        "text": "Bồi thường 50 linh thạch",
+        "req": [
+          {
+            "minLinhThach": 50,
+            "label": "50 linh thạch"
+          }
+        ],
+        "pass": {
+          "text": "Món nợ đã trả, tâm ma lắng xuống.",
+          "linhThach": -50,
+          "removeFlags": [
+            "no_cu"
+          ],
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": -8,
+          "rep": {
+            "chinh": 4
+          }
+        }
+      },
+      {
+        "text": "Đốt lá thư",
+        "pass": {
+          "text": "Tro giấy bay đi, ký ức vẫn còn.",
+          "gaugeKey": "tam_ma",
+          "gaugeDelta": 6,
+          "rep": {
+            "ma": 3
+          }
+        }
+      }
+    ]
+  }
+]

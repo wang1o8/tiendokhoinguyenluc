@@ -1,0 +1,42 @@
+
+> tien-do-khoi-nguyen-luc@1.0.0 build
+> tsc --noEmit && vite build --outDir .backup/audit67-build
+
+vite v6.4.6 building for production...
+transforming...
+Γ£ô 151 modules transformed.
+rendering chunks...
+computing gzip size...
+.backup/audit67-build/index.html                                                    0.61 kB Γöé gzip:   0.39 kB
+.backup/audit67-build/assets/be-vietnam-pro-extra-400-normal-BZdcjX5G.woff2         5.73 kB
+.backup/audit67-build/assets/be-vietnam-pro-extra-500-normal-CtuQiq0x.woff2         5.85 kB
+.backup/audit67-build/assets/be-vietnam-pro-extra-600-normal-l00ehDUv.woff2         5.90 kB
+.backup/audit67-build/assets/be-vietnam-pro-extra-700-normal-BoKP5WKz.woff2         5.94 kB
+.backup/audit67-build/assets/lora-vietnamese-wght-normal-ineKy9SB.woff2             8.66 kB
+.backup/audit67-build/assets/be-vietnam-pro-vietnamese-400-normal-DWgKsoyz.woff2   11.42 kB
+.backup/audit67-build/assets/be-vietnam-pro-vietnamese-500-normal-OvNia1WD.woff2   12.14 kB
+.backup/audit67-build/assets/be-vietnam-pro-vietnamese-600-normal-B3OVNhyf.woff2   12.16 kB
+.backup/audit67-build/assets/be-vietnam-pro-latin-ext-400-normal-D9tec7IF.woff2    12.44 kB
+.backup/audit67-build/assets/be-vietnam-pro-vietnamese-700-normal-C1BG9BsE.woff2   12.48 kB
+.backup/audit67-build/assets/be-vietnam-pro-latin-ext-500-normal-CX8GRyty.woff2    12.91 kB
+.backup/audit67-build/assets/be-vietnam-pro-latin-ext-600-normal-DO8iRZIy.woff2    13.01 kB
+.backup/audit67-build/assets/be-vietnam-pro-latin-ext-700-normal--lFok7e8.woff2    13.24 kB
+.backup/audit67-build/assets/lora-symbols-wght-normal-IreRqnbK.woff2               16.73 kB
+.backup/audit67-build/assets/lora-latin-ext-wght-normal-C6TyLuf4.woff2             19.07 kB
+.backup/audit67-build/assets/lora-cyrillic-wght-normal-DRKzfQ0F.woff2              20.44 kB
+.backup/audit67-build/assets/lora-cyrillic-ext-wght-normal-CZ8wXWH3.woff2          22.72 kB
+.backup/audit67-build/assets/be-vietnam-pro-latin-400-normal-C4cwcUh7.woff2        23.07 kB
+.backup/audit67-build/assets/be-vietnam-pro-latin-500-normal-Dw5FC5br.woff2        24.06 kB
+.backup/audit67-build/assets/be-vietnam-pro-latin-600-normal-DNK2RG-3.woff2        24.28 kB
+.backup/audit67-build/assets/be-vietnam-pro-latin-700-normal-D_gegr5N.woff2        24.51 kB
+.backup/audit67-build/assets/lora-math-wght-normal-CDrZkDfa.woff2                  28.20 kB
+.backup/audit67-build/assets/lora-latin-wght-normal-DT495e1J.woff2                 38.45 kB
+.backup/audit67-build/assets/index-BGYoogVK.css                                    78.50 kB Γöé gzip:  22.50 kB
+.backup/audit67-build/assets/story-catalog-Bxdj6bgb.js                            189.74 kB Γöé gzip:  47.11 kB
+.backup/audit67-build/assets/index-C5QtTjVB.js                                    518.17 kB Γöé gzip: 160.00 kB
+Γ£ô built in 5.48s
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.

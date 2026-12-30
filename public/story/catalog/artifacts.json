@@ -1,0 +1,54 @@
+[
+  {
+    "id": "thanh_giao_ky",
+    "name": "Thanh Giao Kỳ",
+    "quality": "green",
+    "desc": "Lá cờ pháp khí phóng ra thủy tiễn, phòng ngự tốt.",
+    "atk": 14,
+    "def": 12,
+    "hp": 60,
+    "critPct": 4,
+    "recipeCost": 140,
+    "recipeName": "Đồ phổ Thanh Giao Kỳ",
+    "reqStage": 2
+  },
+  {
+    "id": "kim_quang_chuyen",
+    "name": "Kim Quang Chuyên",
+    "quality": "blue",
+    "desc": "Pháp khí tấn công mạnh, đập nát khiên linh lực đối thủ.",
+    "atk": 28,
+    "def": 8,
+    "hp": 80,
+    "critPct": 7,
+    "recipeCost": 280,
+    "recipeName": "Đồ phổ Kim Quang Chuyên",
+    "reqStage": 2
+  },
+  {
+    "id": "phong_loi_si",
+    "name": "Phong Lôi Sí",
+    "quality": "purple",
+    "desc": "Đôi cánh phong lôi cổ bảo, tốc độ kinh người khi giao chiến.",
+    "atk": 42,
+    "def": 24,
+    "hp": 160,
+    "critPct": 12,
+    "recipeCost": 560,
+    "recipeName": "Đồ phổ Phong Lôi Sí",
+    "reqStage": 3
+  },
+  {
+    "id": "hu_thien_dinh",
+    "name": "Hư Thiên Đỉnh",
+    "quality": "orange",
+    "desc": "Thông Thiên Linh Bảo đệ nhất Loạn Tinh Hải, trấn áp vạn ma.",
+    "atk": 78,
+    "def": 52,
+    "hp": 320,
+    "critPct": 18,
+    "recipeCost": 1200,
+    "recipeName": "Đồ phổ Hư Thiên Đỉnh",
+    "reqStage": 4
+  }
+]

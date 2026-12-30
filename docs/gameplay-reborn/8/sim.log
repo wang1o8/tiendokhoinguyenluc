@@ -1,0 +1,23 @@
+
+ RUN  v3.2.7 D:/idle
+
+stdout | tests/unit/martial.test.ts > đỡ muộn phản kích một lần, giả thế bắt né sớm, tải lại không đổi kết quả
+Khắc chế Lượt 1 · Thủ muộn / Quét ngang · Đỡ đúng nhịp, trả kiếm! Ta −0 · Địch −32
+
+stdout | tests/unit/martial.test.ts > AI theo seed, 120 trận mỗi loại, tính cả hai phe
+Sơn tặc { win: 73, escape: 14, mean: 7.53, idle: 0, stuck: 0, hit: 515 }
+Kiếm tu { win: 96, escape: 0, mean: 7.74, idle: 0, stuck: 0, hit: 483 }
+Thể tu { win: 78, escape: 0, mean: 7.18, idle: 0, stuck: 0, hit: 442 }
+Độc tu { win: 79, escape: 0, mean: 10.28, idle: 0, stuck: 0, hit: 767 }
+Ma tu { win: 67, escape: 0, mean: 6.16, idle: 0, stuck: 0, hit: 517 }
+Yêu thú { win: 91, escape: 0, mean: 9.85, idle: 0, stuck: 0, hit: 528 }
+Thiên kiêu { win: 77, escape: 0, mean: 7.63, idle: 0, stuck: 0, hit: 527 }
+Tâm ma { win: 86, escape: 0, mean: 7.86, idle: 0, stuck: 0, hit: 462 }
+
+ ✓ tests/unit/martial.test.ts (4 tests) 57ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  10:24:21
+   Duration  1.87s (transform 298ms, setup 0ms, collect 689ms, tests 57ms, environment 687ms, prepare 139ms)
+

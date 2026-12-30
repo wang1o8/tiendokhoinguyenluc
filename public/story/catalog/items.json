@@ -1,0 +1,179 @@
+{
+  "thanh_phong_kiem": {
+    "id": "thanh_phong_kiem",
+    "name": "Thanh Phong Kiếm",
+    "kind": "weapon",
+    "quality": "white",
+    "desc": "Kiếm thép sắc bén của đệ tử ngoại môn Thất Huyền Môn.",
+    "price": 40,
+    "atk": 8,
+    "critPct": 3
+  },
+  "thanh_truc_kiem": {
+    "id": "thanh_truc_kiem",
+    "name": "Thanh Trúc Phong Vân Kiếm",
+    "kind": "weapon",
+    "quality": "orange",
+    "desc": "Luyện từ vạn năm Thiên Lôi Trúc, khắc tinh của tà ma.",
+    "price": 900,
+    "atk": 62,
+    "critPct": 12,
+    "statBonus": {
+      "than_thuc": 2
+    }
+  },
+  "huyen_thiet_dao": {
+    "id": "huyen_thiet_dao",
+    "name": "Huyền Thiết Trảm Yêu Đao",
+    "kind": "weapon",
+    "quality": "blue",
+    "desc": "Đao nặng luyện từ huyền thiết lạnh, chuyên phá giáp yêu thú.",
+    "price": 220,
+    "atk": 26,
+    "critPct": 5
+  },
+  "bo_y": {
+    "id": "bo_y",
+    "name": "Thanh Bố Trường Sam",
+    "kind": "armor",
+    "quality": "white",
+    "desc": "Áo vải thô may gọn, giúp chắn gió sương.",
+    "price": 30,
+    "def": 5,
+    "hp": 25
+  },
+  "noi_giap_ngan": {
+    "id": "noi_giap_ngan",
+    "name": "Nội Giáp Bạc Tuyết",
+    "kind": "armor",
+    "quality": "blue",
+    "desc": "May từ tơ yêu thú cấp thấp, nhẹ mà bền.",
+    "price": 200,
+    "def": 18,
+    "hp": 95,
+    "dodgePct": 4
+  },
+  "kim_ti_giap": {
+    "id": "kim_ti_giap",
+    "name": "Thiên Tàm Bảo Giáp",
+    "kind": "armor",
+    "quality": "purple",
+    "desc": "Giáp hộ thân trứ danh Thiên Nam, kháng lôi chống hỏa.",
+    "price": 520,
+    "def": 38,
+    "hp": 190,
+    "dodgePct": 6
+  },
+  "ngoc_boi_an_than": {
+    "id": "ngoc_boi_an_than",
+    "name": "Ngọc Bội Dưỡng Hồn",
+    "kind": "accessory",
+    "quality": "green",
+    "desc": "Miếng ngọc ấm giúp tâm thần yên tĩnh, dễ ngộ đạo.",
+    "price": 120,
+    "spirit": 25,
+    "statBonus": {
+      "than_thuc": 1
+    }
+  },
+  "chuong_thien_binh": {
+    "id": "chuong_thien_binh",
+    "name": "Tiểu Lục Bình (Bí Ẩn)",
+    "kind": "accessory",
+    "quality": "orange",
+    "desc": "Chiếc bình xanh cũ kỹ nhặt trên sườn núi. Có thể ngưng tụ giọt dịch lục kỳ lạ.",
+    "price": 0,
+    "spirit": 40,
+    "statBonus": {
+      "khi_van": 2,
+      "can_co": 1
+    }
+  },
+  "dai_na_di_lenh": {
+    "id": "dai_na_di_lenh",
+    "name": "Đại Na Di Lệnh",
+    "kind": "accessory",
+    "quality": "purple",
+    "desc": "Lệnh bài mở ra cổ truyền tống trận tới Loạn Tinh Hải.",
+    "price": 450,
+    "dodgePct": 8,
+    "statBonus": {
+      "than_phap": 2
+    }
+  },
+  "hoang_long_dan": {
+    "id": "hoang_long_dan",
+    "name": "Hoàng Long Đan",
+    "kind": "pill",
+    "quality": "green",
+    "desc": "Đan dược nhập môn của tu sĩ Luyện Khí, bồi bổ tu vi.",
+    "price": 45,
+    "tuVi": 55,
+    "healHp": 40
+  },
+  "kim_tuy_dan": {
+    "id": "kim_tuy_dan",
+    "name": "Kim Tủy Hoàn",
+    "kind": "pill",
+    "quality": "green",
+    "desc": "Phục hồi khí huyết nhanh chóng khi bị thương.",
+    "price": 35,
+    "healHp": 110,
+    "healSpirit": 25
+  },
+  "truc_co_dan": {
+    "id": "truc_co_dan",
+    "name": "Trúc Cơ Đan",
+    "kind": "pill",
+    "quality": "blue",
+    "desc": "Thánh dược cho Luyện Khí viên mãn xung kích Trúc Cơ.",
+    "price": 180,
+    "tuVi": 210,
+    "lifespan": 5
+  },
+  "giang_van_dan": {
+    "id": "giang_van_dan",
+    "name": "Giáng Vân Đan",
+    "kind": "pill",
+    "quality": "purple",
+    "desc": "Đan dược tăng mạnh tỷ lệ Kết Đan.",
+    "price": 420,
+    "tuVi": 520,
+    "healSpirit": 60
+  },
+  "dinh_nhan_dan": {
+    "id": "dinh_nhan_dan",
+    "name": "Định Nhan Đan",
+    "kind": "pill",
+    "quality": "blue",
+    "desc": "Giữ dung nhan bất lão, kéo dài 25 năm thọ nguyên.",
+    "price": 260,
+    "lifespan": 25,
+    "healSpirit": 40
+  },
+  "thien_menh_phu": {
+    "id": "thien_menh_phu",
+    "name": "Thiên Mệnh Phù",
+    "kind": "material",
+    "quality": "purple",
+    "desc": "Lá bùa cải biến nhân quả, dùng để gieo lại xúc xắc d20 thêm 1 lần.",
+    "price": 90,
+    "rerollToken": 1
+  },
+  "linh_thao": {
+    "id": "linh_thao",
+    "name": "Bách Niên Linh Thảo",
+    "kind": "material",
+    "quality": "green",
+    "desc": "Dược liệu quý dùng trong luyện đan hoặc bán lấy linh thạch.",
+    "price": 60
+  },
+  "yeu_dan": {
+    "id": "yeu_dan",
+    "name": "Yêu Đan Nhị Giai",
+    "kind": "material",
+    "quality": "blue",
+    "desc": "Nội đan của yêu thú ngoại hải, giá trị cao.",
+    "price": 140
+  }
+}

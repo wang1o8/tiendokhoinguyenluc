@@ -1,0 +1,1214 @@
+{
+  "sub_early_death_witness": {
+    "i": 0,
+    "args": [
+      0,
+      2,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "vqph_p1_tan_tu_entry",
+        "Nhận việc trông lò Địa Hỏa Ốc tại Nhạc Lộc Điện, dò la tin luyện đan của ngoại môn Hoàng Phong Cốc",
+        15
+      ],
+      [
+        "vqph_p1_nhac_loc_tu_la",
+        "Xin đi theo đoàn hộ tống của sư huynh đệ Hoàng Phong Cốc sang Yến Linh Bảo hòng kiếm cơ hội tại Đoạt Bảo Đại Hội",
+        7
+      ],
+      [
+        "vqph_p3_doat_bao_hoi",
+        "Tiếp cận lối chợ phàm nhân để báo tin khẩn cho thương hộ và mẹ con Nghiêm thị – Mặc Thải Hoàn",
+        16
+      ],
+      [
+        "vqph_p2_yen_bao_thuong_ho",
+        "Bỏ lại hàng cồng kềnh, dẫn đường bộ men theo đường tắt sang phía Việt Kinh",
+        14
+      ],
+      [
+        "vqph_viet_kinh_tan_trach",
+        "Ở lại Tần trạch giữ sổ sách thương điếm, dò đường dây cung ứng dược vật của Vương phủ trong chợ đen",
+        17
+      ],
+      [
+        "vqph_viet_kinh_mat_tin",
+        "Rời Việt Kinh xuôi đường thủy về Gia Nguyên Thành kiểm tra kho hàng và mạng lưới Tứ Bình Bang",
+        8
+      ],
+      [
+        "vqph_gia_nguyen_tu_binh",
+        "Tới đồn tiền trạm Kim Cổ Nguyên nhận chân vận chuyển linh thảo cho liên quân Thất Phái",
+        14
+      ],
+      [
+        "vqph_kim_co_nguyen_tin_du",
+        "Đối chiếu dấu ấn Ngự Linh Tông trên ngọc giản cũ để kiểm chứng nghi vấn phản bội từ Linh Thú Sơn",
+        14
+      ],
+      [
+        "vqph_khoang_mach_bi_ham",
+        "Bò qua khe nứt dưới nền hầm xuống phòng đá cổ tìm dấu vết trận pháp thoát thân",
+        19
+      ],
+      [
+        "vqph_co_truyen_tong_khao_co",
+        "Dùng giấy than và ngọc giản rỗng sao chép chính xác từng đường nứt rồi mang tới Kim Mã Thành hỏi Tân Như Âm",
+        3
+      ],
+      [
+        "vqph_kim_ma_thanh_tan_tinh",
+        "Nhờ mạng lưới thương nhân Kim Mã Thành che giấu dấu vết trúc ốc khỏi tai mắt Phó gia rồi tiến sang phường thị Tinh Trần Các",
+        19
+      ],
+      [
+        "vqph_tinh_tran_cac_doi_do",
+        "Khéo léo chào bán hàng dược liệu – hàng phàm nhân phục vụ đoàn tị nạn cho thương hội Thiên Tinh Tông",
+        13
+      ],
+      [
+        "vqph_bach_tri_son_tin_don",
+        "Từ bỏ ý định vượt biển, chọn ẩn cư ngoài vòng tranh chấp giữa Ma Đạo – Chính Đạo Minh hay bám trụ quê cũ",
+        19
+      ],
+      [
+        "vqph_viet_quoc_ma_tri_ngam",
+        "Ẩn mình trong thạch thất sơn cốc hẻo lánh rèn luyện dị thuật và giữ khoảng cách với cả Ma Đạo lẫn Chính Đạo Minh",
+        8
+      ],
+      [
+        "vqph_tu_nan_thoi_loan",
+        "Giao phó chặt chẽ mật hiệu, sổ nợ và bản đồ tàn khuyết cho hậu duệ hay người thân tín giữ gìn",
+        17
+      ],
+      [
+        "vqph_hau_truyen_entry",
+        "Theo dấu di sản Việt Quốc dưới thân phận hậu duệ hay đệ tử nhận mật hiệu cũ",
+        4
+      ],
+      [
+        "vqph_hau_truyen_viet_quoc_hau_due",
+        "Dựa vào chứng từ thật trả sòng phẳng món nợ cũ và giữ trọn mạch di sản truyền lại",
+        9
+      ],
+      [
+        "vqph_ket_cuc_hau_the",
+        "Tiếp nhận đầy đủ sổ sách, mật hiệu và bản đồ tàn khuyết để viết tiếp đoạn đường còn dang dở",
+        19
+      ]
+    ],
+    "end": "vqph_end_08_di_san_hau_due",
+    "clues": [
+      "vqph_p1_tan_tu_entry",
+      "vqph_p1_nhac_loc_tu_la",
+      "vqph_p3_doat_bao_hoi",
+      "vqph_p2_yen_bao_thuong_ho",
+      "vqph_viet_kinh_tan_trach",
+      "vqph_viet_kinh_mat_tin",
+      "vqph_gia_nguyen_tu_binh",
+      "vqph_kim_co_nguyen_tin_du",
+      "vqph_khoang_mach_bi_ham",
+      "vqph_co_truyen_tong_khao_co",
+      "vqph_kim_ma_thanh_tan_tinh",
+      "vqph_tinh_tran_cac_doi_do",
+      "vqph_bach_tri_son_tin_don",
+      "vqph_viet_quoc_ma_tri_ngam",
+      "vqph_tu_nan_thoi_loan",
+      "vqph_hau_truyen_entry",
+      "vqph_hau_truyen_viet_quoc_hau_due",
+      "vqph_ket_cuc_hau_the"
+    ]
+  },
+  "sub_kim_co_secret_truth": {
+    "i": 0,
+    "args": [
+      0,
+      2,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "vqph_p1_tan_tu_entry",
+        "Nhận việc trông lò Địa Hỏa Ốc tại Nhạc Lộc Điện, dò la tin luyện đan của ngoại môn Hoàng Phong Cốc",
+        15
+      ],
+      [
+        "vqph_p1_nhac_loc_tu_la",
+        "Xin đi theo đoàn hộ tống của sư huynh đệ Hoàng Phong Cốc sang Yến Linh Bảo hòng kiếm cơ hội tại Đoạt Bảo Đại Hội",
+        7
+      ],
+      [
+        "vqph_p3_doat_bao_hoi",
+        "Tiếp cận lối chợ phàm nhân để báo tin khẩn cho thương hộ và mẹ con Nghiêm thị – Mặc Thải Hoàn",
+        16
+      ],
+      [
+        "vqph_p2_yen_bao_thuong_ho",
+        "Bỏ lại hàng cồng kềnh, dẫn đường bộ men theo đường tắt sang phía Việt Kinh",
+        14
+      ],
+      [
+        "vqph_viet_kinh_tan_trach",
+        "Ở lại Tần trạch giữ sổ sách thương điếm, dò đường dây cung ứng dược vật của Vương phủ trong chợ đen",
+        17
+      ],
+      [
+        "vqph_viet_kinh_mat_tin",
+        "Rời Việt Kinh xuôi đường thủy về Gia Nguyên Thành kiểm tra kho hàng và mạng lưới Tứ Bình Bang",
+        8
+      ],
+      [
+        "vqph_gia_nguyen_tu_binh",
+        "Tới đồn tiền trạm Kim Cổ Nguyên nhận chân vận chuyển linh thảo cho liên quân Thất Phái",
+        14
+      ],
+      [
+        "vqph_kim_co_nguyen_tin_du",
+        "Đối chiếu dấu ấn Ngự Linh Tông trên ngọc giản cũ để kiểm chứng nghi vấn phản bội từ Linh Thú Sơn",
+        14
+      ],
+      [
+        "vqph_khoang_mach_bi_ham",
+        "Bò qua khe nứt dưới nền hầm xuống phòng đá cổ tìm dấu vết trận pháp thoát thân",
+        19
+      ],
+      [
+        "vqph_co_truyen_tong_khao_co",
+        "Dùng giấy than và ngọc giản rỗng sao chép chính xác từng đường nứt rồi mang tới Kim Mã Thành hỏi Tân Như Âm",
+        3
+      ],
+      [
+        "vqph_kim_ma_thanh_tan_tinh",
+        "Nhờ mạng lưới thương nhân Kim Mã Thành che giấu dấu vết trúc ốc khỏi tai mắt Phó gia rồi tiến sang phường thị Tinh Trần Các",
+        19
+      ],
+      [
+        "vqph_tinh_tran_cac_doi_do",
+        "Khéo léo chào bán hàng dược liệu – hàng phàm nhân phục vụ đoàn tị nạn cho thương hội Thiên Tinh Tông",
+        13
+      ],
+      [
+        "vqph_bach_tri_son_tin_don",
+        "Từ bỏ ý định vượt biển, chọn ẩn cư ngoài vòng tranh chấp giữa Ma Đạo – Chính Đạo Minh hay bám trụ quê cũ",
+        19
+      ],
+      [
+        "vqph_viet_quoc_ma_tri_ngam",
+        "Ẩn mình trong thạch thất sơn cốc hẻo lánh rèn luyện dị thuật và giữ khoảng cách với cả Ma Đạo lẫn Chính Đạo Minh",
+        8
+      ],
+      [
+        "vqph_tu_nan_thoi_loan",
+        "Giao phó chặt chẽ mật hiệu, sổ nợ và bản đồ tàn khuyết cho hậu duệ hay người thân tín giữ gìn",
+        17
+      ],
+      [
+        "vqph_hau_truyen_entry",
+        "Theo dấu di sản Việt Quốc dưới thân phận hậu duệ hay đệ tử nhận mật hiệu cũ",
+        4
+      ],
+      [
+        "vqph_hau_truyen_viet_quoc_hau_due",
+        "Dựa vào chứng từ thật trả sòng phẳng món nợ cũ và giữ trọn mạch di sản truyền lại",
+        9
+      ],
+      [
+        "vqph_ket_cuc_hau_the",
+        "Tiếp nhận đầy đủ sổ sách, mật hiệu và bản đồ tàn khuyết để viết tiếp đoạn đường còn dang dở",
+        19
+      ]
+    ],
+    "end": "vqph_end_08_di_san_hau_due",
+    "clues": [
+      "vqph_p1_tan_tu_entry",
+      "vqph_p1_nhac_loc_tu_la",
+      "vqph_p3_doat_bao_hoi",
+      "vqph_p2_yen_bao_thuong_ho",
+      "vqph_viet_kinh_tan_trach",
+      "vqph_viet_kinh_mat_tin",
+      "vqph_gia_nguyen_tu_binh",
+      "vqph_kim_co_nguyen_tin_du",
+      "vqph_khoang_mach_bi_ham",
+      "vqph_co_truyen_tong_khao_co",
+      "vqph_kim_ma_thanh_tan_tinh",
+      "vqph_tinh_tran_cac_doi_do",
+      "vqph_bach_tri_son_tin_don",
+      "vqph_viet_quoc_ma_tri_ngam",
+      "vqph_tu_nan_thoi_loan",
+      "vqph_hau_truyen_entry",
+      "vqph_hau_truyen_viet_quoc_hau_due",
+      "vqph_ket_cuc_hau_the"
+    ]
+  },
+  "sub_tan_nhu_am_vow": {
+    "i": 0,
+    "args": [
+      0,
+      2,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "vqph_p1_tan_tu_entry",
+        "Nhận việc trông lò Địa Hỏa Ốc tại Nhạc Lộc Điện, dò la tin luyện đan của ngoại môn Hoàng Phong Cốc",
+        15
+      ],
+      [
+        "vqph_p1_nhac_loc_tu_la",
+        "Xin đi theo đoàn hộ tống của sư huynh đệ Hoàng Phong Cốc sang Yến Linh Bảo hòng kiếm cơ hội tại Đoạt Bảo Đại Hội",
+        7
+      ],
+      [
+        "vqph_p3_doat_bao_hoi",
+        "Tiếp cận lối chợ phàm nhân để báo tin khẩn cho thương hộ và mẹ con Nghiêm thị – Mặc Thải Hoàn",
+        16
+      ],
+      [
+        "vqph_p2_yen_bao_thuong_ho",
+        "Bỏ lại hàng cồng kềnh, dẫn đường bộ men theo đường tắt sang phía Việt Kinh",
+        14
+      ],
+      [
+        "vqph_viet_kinh_tan_trach",
+        "Ở lại Tần trạch giữ sổ sách thương điếm, dò đường dây cung ứng dược vật của Vương phủ trong chợ đen",
+        17
+      ],
+      [
+        "vqph_viet_kinh_mat_tin",
+        "Rời Việt Kinh xuôi đường thủy về Gia Nguyên Thành kiểm tra kho hàng và mạng lưới Tứ Bình Bang",
+        8
+      ],
+      [
+        "vqph_gia_nguyen_tu_binh",
+        "Tới đồn tiền trạm Kim Cổ Nguyên nhận chân vận chuyển linh thảo cho liên quân Thất Phái",
+        14
+      ],
+      [
+        "vqph_kim_co_nguyen_tin_du",
+        "Đối chiếu dấu ấn Ngự Linh Tông trên ngọc giản cũ để kiểm chứng nghi vấn phản bội từ Linh Thú Sơn",
+        14
+      ],
+      [
+        "vqph_khoang_mach_bi_ham",
+        "Bò qua khe nứt dưới nền hầm xuống phòng đá cổ tìm dấu vết trận pháp thoát thân",
+        19
+      ],
+      [
+        "vqph_co_truyen_tong_khao_co",
+        "Dùng giấy than và ngọc giản rỗng sao chép chính xác từng đường nứt rồi mang tới Kim Mã Thành hỏi Tân Như Âm",
+        3
+      ],
+      [
+        "vqph_kim_ma_thanh_tan_tinh",
+        "Nhờ mạng lưới thương nhân Kim Mã Thành che giấu dấu vết trúc ốc khỏi tai mắt Phó gia rồi tiến sang phường thị Tinh Trần Các",
+        19
+      ],
+      [
+        "vqph_tinh_tran_cac_doi_do",
+        "Khéo léo chào bán hàng dược liệu – hàng phàm nhân phục vụ đoàn tị nạn cho thương hội Thiên Tinh Tông",
+        13
+      ],
+      [
+        "vqph_bach_tri_son_tin_don",
+        "Từ bỏ ý định vượt biển, chọn ẩn cư ngoài vòng tranh chấp giữa Ma Đạo – Chính Đạo Minh hay bám trụ quê cũ",
+        19
+      ],
+      [
+        "vqph_viet_quoc_ma_tri_ngam",
+        "Ẩn mình trong thạch thất sơn cốc hẻo lánh rèn luyện dị thuật và giữ khoảng cách với cả Ma Đạo lẫn Chính Đạo Minh",
+        8
+      ],
+      [
+        "vqph_tu_nan_thoi_loan",
+        "Giao phó chặt chẽ mật hiệu, sổ nợ và bản đồ tàn khuyết cho hậu duệ hay người thân tín giữ gìn",
+        17
+      ],
+      [
+        "vqph_hau_truyen_entry",
+        "Theo dấu di sản Việt Quốc dưới thân phận hậu duệ hay đệ tử nhận mật hiệu cũ",
+        4
+      ],
+      [
+        "vqph_hau_truyen_viet_quoc_hau_due",
+        "Dựa vào chứng từ thật trả sòng phẳng món nợ cũ và giữ trọn mạch di sản truyền lại",
+        9
+      ],
+      [
+        "vqph_ket_cuc_hau_the",
+        "Tiếp nhận đầy đủ sổ sách, mật hiệu và bản đồ tàn khuyết để viết tiếp đoạn đường còn dang dở",
+        19
+      ]
+    ],
+    "end": "vqph_end_08_di_san_hau_due",
+    "clues": [
+      "vqph_p1_tan_tu_entry",
+      "vqph_p1_nhac_loc_tu_la",
+      "vqph_p3_doat_bao_hoi",
+      "vqph_p2_yen_bao_thuong_ho",
+      "vqph_viet_kinh_tan_trach",
+      "vqph_viet_kinh_mat_tin",
+      "vqph_gia_nguyen_tu_binh",
+      "vqph_kim_co_nguyen_tin_du",
+      "vqph_khoang_mach_bi_ham",
+      "vqph_co_truyen_tong_khao_co",
+      "vqph_kim_ma_thanh_tan_tinh",
+      "vqph_tinh_tran_cac_doi_do",
+      "vqph_bach_tri_son_tin_don",
+      "vqph_viet_quoc_ma_tri_ngam",
+      "vqph_tu_nan_thoi_loan",
+      "vqph_hau_truyen_entry",
+      "vqph_hau_truyen_viet_quoc_hau_due",
+      "vqph_ket_cuc_hau_the"
+    ]
+  },
+  "sub_tu_binh_half_talisman": {
+    "i": 2,
+    "args": [
+      2,
+      0,
+      1
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": true,
+      "gore": false
+    },
+    "steps": [
+      [
+        "vqph_p2_the_gia_entry",
+        "Ở lại Việt Kinh giữ chân thư lại sổ sách và tiếp tế lương dược gần cổng Tần trạch",
+        7
+      ],
+      [
+        "vqph_viet_kinh_tan_trach",
+        "Ở lại Tần trạch giữ sổ sách thương điếm, dò đường dây cung ứng dược vật của Vương phủ trong chợ đen",
+        13
+      ],
+      [
+        "vqph_viet_kinh_mat_tin",
+        "Rời Việt Kinh xuôi đường thủy về Gia Nguyên Thành kiểm tra kho hàng và mạng lưới Tứ Bình Bang",
+        19
+      ],
+      [
+        "vqph_gia_nguyen_tu_binh",
+        "Trao đổi tình báo tuyến sông với người của Tôn Nhị Cẩu để mở đường hàng sang Nguyên Vũ Quốc",
+        18
+      ],
+      [
+        "vqph_kim_ma_thanh_tan_tinh",
+        "Nhờ mạng lưới thương nhân Kim Mã Thành che giấu dấu vết trúc ốc khỏi tai mắt Phó gia rồi tiến sang phường thị Tinh Trần Các",
+        13
+      ],
+      [
+        "vqph_tinh_tran_cac_doi_do",
+        "Khéo léo chào bán hàng dược liệu – hàng phàm nhân phục vụ đoàn tị nạn cho thương hội Thiên Tinh Tông",
+        11
+      ],
+      [
+        "vqph_bach_tri_son_tin_don",
+        "Từ bỏ ý định vượt biển, chọn ẩn cư ngoài vòng tranh chấp giữa Ma Đạo – Chính Đạo Minh hay bám trụ quê cũ",
+        19
+      ],
+      [
+        "vqph_viet_quoc_ma_tri_ngam",
+        "Nương vào sổ sách thương hộ và các bến sông cũ để che chở dân thường suốt thời Ma Đạo cai trị",
+        15
+      ],
+      [
+        "vqph_ket_cuc_thien_nam",
+        "Ở lại tuyến biên thùy Cửu Quốc Minh, dốc sức tái lập hương hỏa tông môn cùng các đồng môn cũ",
+        12
+      ]
+    ],
+    "end": "vqph_end_03_cuu_quoc_ton_mon",
+    "clues": [
+      "vqph_p2_the_gia_entry",
+      "vqph_viet_kinh_tan_trach",
+      "vqph_viet_kinh_mat_tin",
+      "vqph_gia_nguyen_tu_binh",
+      "vqph_kim_ma_thanh_tan_tinh",
+      "vqph_tinh_tran_cac_doi_do",
+      "vqph_bach_tri_son_tin_don",
+      "vqph_viet_quoc_ma_tri_ngam",
+      "vqph_ket_cuc_thien_nam"
+    ]
+  },
+  "sub_nghe_thuong_secret": {
+    "i": 3,
+    "args": [
+      1,
+      0,
+      1
+    ],
+    "t": {
+      "catastrophe": true,
+      "mature": true,
+      "gore": false
+    },
+    "steps": [
+      [
+        "vqph_p2_the_gia_entry",
+        "Gom vốn nhập đoàn thương thuyền viễn dương vượt eo biển hướng thẳng ra bến cảng Khôi Tinh Đảo",
+        18
+      ],
+      [
+        "vqph_co_dao_hai_trinh",
+        "Nhận lời giúp Cố đông chủ hay đứng ra điều phối hậu cần cho cuộc đấu pháp trên Khôi Tinh Đảo đổi lấy giấy bảo lãnh định cư",
+        17
+      ],
+      [
+        "vqph_khoi_tinh_hai_thuong",
+        "Bước vào bình đài trận pháp trực tiếp vận dụng thân pháp, phù lục và khôi lỗi đấu với người đội hộ vệ",
+        9
+      ],
+      [
+        "vqph_dang_tien_cac_tieu_hoan",
+        "Chọn mảnh đất định cư yên ổn tại Tiểu Hoàn Đảo hay vùng rìa đảo chính để khổ tu và nghiên cứu cổ thuật",
+        2
+      ],
+      [
+        "vqph_thien_do_nhai_luc_lien",
+        "Từ chối khéo lời mời ra khơi của Lục Liên Điện, mua bản sao Đan Đạo Bình Giám rồi rút sang Hải Viên Đảo",
+        5
+      ],
+      [
+        "vqph_hai_vien_dao_lanh_nan",
+        "Bám trụ Hải Viên Đảo lập xưởng bắt Hải Viên và trao đổi dược liệu với các thuyền buôn vãng lai",
+        3
+      ],
+      [
+        "vqph_thien_tinh_thanh_tram_tinh",
+        "Ghé Bạch Môn Các sao chép tư liệu yêu thú Ngoại Tinh Hải rồi nộp phí truyền tống qua Tinh Không Điện sang Ngưng Thúy Đảo",
+        12
+      ],
+      [
+        "vqph_ngung_thuy_ngoai_hai",
+        "Nghiên cứu chu kỳ Nghê Thường Thảo và tập tính yêu thú trên đảo san hô Hồng Hồ Đảo, tránh xa Kê Quan Giao cấp sáu",
+        19
+      ],
+      [
+        "vqph_dieu_am_mon_tra_quan",
+        "Từ chối khéo lời mời của Diệu Âm Môn ngay ngoài cửa quán trà, rút về chuyên tâm bảo tồn cổ học trận pháp và kỳ trùng",
+        18
+      ],
+      [
+        "vqph_ket_cuc_hai_ngoai",
+        "Mang trùng thất khảm ngọc cùng bí quyết Nghê Thường Thảo quay lại Ngoại Tinh Hải theo đuổi dị đạo ngự trùng",
+        19
+      ]
+    ],
+    "end": "vqph_end_07_di_dao_ngu_thu",
+    "clues": [
+      "vqph_p2_the_gia_entry",
+      "vqph_co_dao_hai_trinh",
+      "vqph_khoi_tinh_hai_thuong",
+      "vqph_dang_tien_cac_tieu_hoan",
+      "vqph_thien_do_nhai_luc_lien",
+      "vqph_hai_vien_dao_lanh_nan",
+      "vqph_thien_tinh_thanh_tram_tinh",
+      "vqph_ngung_thuy_ngoai_hai",
+      "vqph_dieu_am_mon_tra_quan",
+      "vqph_ket_cuc_hai_ngoai"
+    ]
+  },
+  "sub_yen_bao_survivors": {
+    "i": 4,
+    "args": [
+      3,
+      0,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": true
+    },
+    "steps": [
+      [
+        "vqph_p1_tan_tu_entry",
+        "Nhận việc trông lò Địa Hỏa Ốc tại Nhạc Lộc Điện, dò la tin luyện đan của ngoại môn Hoàng Phong Cốc",
+        2
+      ],
+      [
+        "vqph_p1_phuong_thi_mat_diem",
+        "Mua lại vài mảnh trận kỳ sứt mẻ của Tề Vân Tiêu và dò hỏi nguồn gốc Khôi Lỗi Chân Giải",
+        13
+      ],
+      [
+        "vqph_p3_doat_bao_hoi",
+        "Tiếp cận lối chợ phàm nhân để báo tin khẩn cho thương hộ và mẹ con Nghiêm thị – Mặc Thải Hoàn",
+        15
+      ],
+      [
+        "vqph_p2_yen_bao_thuong_ho",
+        "Giúp mẹ con Nghiêm thị và đám tiểu thương chất hàng lên thuyền hàng xuôi Gia Nguyên Thành trong đêm",
+        14
+      ],
+      [
+        "vqph_gia_nguyen_tu_binh",
+        "Trao đổi tình báo tuyến sông với người của Tôn Nhị Cẩu để mở đường hàng sang Nguyên Vũ Quốc",
+        18
+      ],
+      [
+        "vqph_kim_ma_thanh_tan_tinh",
+        "Giúp Tân Như Âm chép lưu một bản phụ đồ bản Cổ Truyền Tống Trận và đưa tiễn nàng qua cơn ho kiệt sức",
+        8
+      ],
+      [
+        "vqph_tinh_tran_cac_doi_do",
+        "Khéo léo chào bán hàng dược liệu – hàng phàm nhân phục vụ đoàn tị nạn cho thương hội Thiên Tinh Tông",
+        3
+      ],
+      [
+        "vqph_bach_tri_son_tin_don",
+        "Chọn con đường mạo hiểm quay lại Việt Quốc kích hoạt Cổ Truyền Tống Trận vượt ra biển lớn",
+        1
+      ],
+      [
+        "vqph_cuu_quoc_minh_luu_vong",
+        "Nhân một lần luân chuyển hậu cần, giả chết hay xin giải ngũ để rút về sống ẩn dật giữa vùng núi hẻo lánh Thiên Nam",
+        13
+      ],
+      [
+        "vqph_ket_cuc_thien_nam",
+        "Thu liễm hơi thở rút vào thạch thất sơn cốc hẻo lánh, đứng ngoài mọi cuộc tranh phong của Tam Chân Vạc",
+        1
+      ]
+    ],
+    "end": "vqph_end_02_thien_nam_tan_tu",
+    "clues": [
+      "vqph_p1_tan_tu_entry",
+      "vqph_p1_phuong_thi_mat_diem",
+      "vqph_p3_doat_bao_hoi",
+      "vqph_p2_yen_bao_thuong_ho",
+      "vqph_gia_nguyen_tu_binh",
+      "vqph_kim_ma_thanh_tan_tinh",
+      "vqph_tinh_tran_cac_doi_do",
+      "vqph_bach_tri_son_tin_don",
+      "vqph_cuu_quoc_minh_luu_vong",
+      "vqph_ket_cuc_thien_nam"
+    ]
+  },
+  "sub_luc_lien_witness": {
+    "i": 12,
+    "args": [
+      2,
+      1,
+      1
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": true
+    },
+    "steps": [
+      [
+        "vqph_p2_the_gia_entry",
+        "Gom vốn nhập đoàn thương thuyền viễn dương vượt eo biển hướng thẳng ra bến cảng Khôi Tinh Đảo",
+        14
+      ],
+      [
+        "vqph_co_dao_hai_trinh",
+        "Từ chối ràng buộc với thương hội họ Cố, trả linh thạch xin đi nhờ tới bến cảng rồi tự tìm chỗ ẩn tu ngoài rìa",
+        15
+      ],
+      [
+        "vqph_dang_tien_cac_tieu_hoan",
+        "Chọn mảnh đất định cư yên ổn tại Tiểu Hoàn Đảo hay vùng rìa đảo chính để khổ tu và nghiên cứu cổ thuật",
+        17
+      ],
+      [
+        "vqph_thien_do_nhai_luc_lien",
+        "Nhận lời phụ tá Lục Độn Thủy Ba Đại Trận trên hải thuyền Lục Liên Điện để tận mắt theo dõi vụ săn yêu thú cấp sáu",
+        9
+      ],
+      [
+        "vqph_anh_ly_thu_hai_chien",
+        "Nhặt vội một mảnh ngọc giản rơi trên boong tàu vỡ rồi mượn màn sương hỗn loạn lẩn sang tuyến tàu buôn gần Hải Viên Đảo",
+        20
+      ],
+      [
+        "vqph_hai_vien_dao_lanh_nan",
+        "Bám trụ Hải Viên Đảo lập xưởng bắt Hải Viên và trao đổi dược liệu với các thuyền buôn vãng lai",
+        8
+      ],
+      [
+        "vqph_thien_tinh_thanh_tram_tinh",
+        "Ghé Bạch Môn Các sao chép tư liệu yêu thú Ngoại Tinh Hải rồi nộp phí truyền tống qua Tinh Không Điện sang Ngưng Thúy Đảo",
+        7
+      ],
+      [
+        "vqph_ngung_thuy_ngoai_hai",
+        "Phối hợp với đội săn nhỏ gần Ngưng Thúy Đảo thu gom vật liệu yêu thú ngũ cấp rồi rút sớm về Thiên Tinh Thành",
+        15
+      ],
+      [
+        "vqph_dieu_am_mon_tra_quan",
+        "Từ chối khéo lời mời của Diệu Âm Môn ngay ngoài cửa quán trà, rút về chuyên tâm bảo tồn cổ học trận pháp và kỳ trùng",
+        20
+      ],
+      [
+        "vqph_ket_cuc_hai_ngoai",
+        "Mang trùng thất khảm ngọc cùng bí quyết Nghê Thường Thảo quay lại Ngoại Tinh Hải theo đuổi dị đạo ngự trùng",
+        5
+      ]
+    ],
+    "end": "vqph_end_07_di_dao_ngu_thu",
+    "clues": [
+      "vqph_p2_the_gia_entry",
+      "vqph_co_dao_hai_trinh",
+      "vqph_dang_tien_cac_tieu_hoan",
+      "vqph_thien_do_nhai_luc_lien",
+      "vqph_anh_ly_thu_hai_chien",
+      "vqph_hai_vien_dao_lanh_nan",
+      "vqph_thien_tinh_thanh_tram_tinh",
+      "vqph_ngung_thuy_ngoai_hai",
+      "vqph_dieu_am_mon_tra_quan",
+      "vqph_ket_cuc_hai_ngoai"
+    ]
+  },
+  "sub_viet_kinh_xiao_scroll": {
+    "i": 17,
+    "args": [
+      1,
+      0,
+      0
+    ],
+    "t": {
+      "catastrophe": true,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "vqph_p1_tan_tu_entry",
+        "Nhận việc trông lò Địa Hỏa Ốc tại Nhạc Lộc Điện, dò la tin luyện đan của ngoại môn Hoàng Phong Cốc",
+        12
+      ],
+      [
+        "vqph_p1_nhac_loc_tu_la",
+        "Giúp Mã sư huynh chăm bẵm vài luống linh thảo thừa để đổi lấy chỉ điểm về động phủ ẩn trên sườn Tây Bắc",
+        7
+      ],
+      [
+        "vqph_p3_doat_bao_hoi",
+        "Tiếp cận lối chợ phàm nhân để báo tin khẩn cho thương hộ và mẹ con Nghiêm thị – Mặc Thải Hoàn",
+        5
+      ],
+      [
+        "vqph_p2_yen_bao_thuong_ho",
+        "Giúp mẹ con Nghiêm thị và đám tiểu thương chất hàng lên thuyền hàng xuôi Gia Nguyên Thành trong đêm",
+        1
+      ],
+      [
+        "vqph_viet_kinh_tan_trach",
+        "Tìm đến Tiêu gia bái kiến lão nhân Tiêu Chấn, xin chỉ điểm công phu dưỡng khí và giúp người phàm tránh lệnh bắt lính",
+        13
+      ],
+      [
+        "vqph_viet_kinh_tieu_gia",
+        "Gom tin từ sổ sách Hộ Bộ và giúp dân khu phố chuyển kho gạo phòng biến cố hoàng cung",
+        17
+      ],
+      [
+        "vqph_viet_kinh_mat_tin",
+        "Bám trụ Việt Kinh giữ cửa hàng thuốc và lập lối trú ẩn cho dân thường trước cơn bão Ma Đạo",
+        11
+      ],
+      [
+        "vqph_viet_quoc_ma_tri_ngam",
+        "Ẩn mình trong thạch thất sơn cốc hẻo lánh rèn luyện dị thuật và giữ khoảng cách với cả Ma Đạo lẫn Chính Đạo Minh",
+        8
+      ],
+      [
+        "vqph_tu_nan_thoi_loan",
+        "Khóa kín rương đá giữa di tích không kịp trăng trối, phó mặc cho người ngoài có duyên tìm thấy",
+        20
+      ],
+      [
+        "vqph_hau_truyen_entry",
+        "Lần theo di vật dạt bờ biển Loạn Tinh Hải nơi Khôi Tinh Đảo và Thiên Tinh Thành",
+        20
+      ],
+      [
+        "vqph_hau_truyen_loan_tinh_hai",
+        "Đem mảnh hải đồ dâng lên Tinh Cung đổi lấy cuộc sống bình dị trên hòn đảo nhỏ thanh bình",
+        13
+      ],
+      [
+        "vqph_ket_cuc_hau_the",
+        "Khép lại chiếc rương cũ, để tên tuổi người đi trước yên nghỉ ngoài trang sử đẫm máu của các đại phái",
+        4
+      ]
+    ],
+    "end": "vqph_end_09_tro_bui_lich_su",
+    "clues": [
+      "vqph_p1_tan_tu_entry",
+      "vqph_p1_nhac_loc_tu_la",
+      "vqph_p3_doat_bao_hoi",
+      "vqph_p2_yen_bao_thuong_ho",
+      "vqph_viet_kinh_tan_trach",
+      "vqph_viet_kinh_tieu_gia",
+      "vqph_viet_kinh_mat_tin",
+      "vqph_viet_quoc_ma_tri_ngam",
+      "vqph_tu_nan_thoi_loan",
+      "vqph_hau_truyen_entry",
+      "vqph_hau_truyen_loan_tinh_hai",
+      "vqph_ket_cuc_hau_the"
+    ]
+  },
+  "sub_khoi_tinh_charter": {
+    "i": 22,
+    "args": [
+      2,
+      1,
+      1
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": true,
+      "gore": true
+    },
+    "steps": [
+      [
+        "vqph_p2_the_gia_entry",
+        "Gom vốn nhập đoàn thương thuyền viễn dương vượt eo biển hướng thẳng ra bến cảng Khôi Tinh Đảo",
+        11
+      ],
+      [
+        "vqph_co_dao_hai_trinh",
+        "Nhận lời giúp Cố đông chủ hay đứng ra điều phối hậu cần cho cuộc đấu pháp trên Khôi Tinh Đảo đổi lấy giấy bảo lãnh định cư",
+        10
+      ],
+      [
+        "vqph_khoi_tinh_hai_thuong",
+        "Bước vào bình đài trận pháp trực tiếp vận dụng thân pháp, phù lục và khôi lỗi đấu với người đội hộ vệ",
+        15
+      ],
+      [
+        "vqph_dang_tien_cac_tieu_hoan",
+        "Giữ chân thương nhân hay quản sự bến cảng Khôi Tinh Đảo, lấy Cố Gia Trang làm đại bản doanh qua hai thập kỷ",
+        6
+      ],
+      [
+        "vqph_phong_tran_tam_su",
+        "Từ chối sự ràng buộc tình cảm lẫn mị thuật, giữ tâm tĩnh lặng để đi tiếp tới Thiên Đô Nhai",
+        13
+      ],
+      [
+        "vqph_thien_do_nhai_luc_lien",
+        "Nhận lời phụ tá Lục Độn Thủy Ba Đại Trận trên hải thuyền Lục Liên Điện để tận mắt theo dõi vụ săn yêu thú cấp sáu",
+        19
+      ],
+      [
+        "vqph_anh_ly_thu_hai_chien",
+        "Nhặt vội một mảnh ngọc giản rơi trên boong tàu vỡ rồi mượn màn sương hỗn loạn lẩn sang tuyến tàu buôn gần Hải Viên Đảo",
+        7
+      ],
+      [
+        "vqph_hai_vien_dao_lanh_nan",
+        "Bám trụ Hải Viên Đảo lập xưởng bắt Hải Viên và trao đổi dược liệu với các thuyền buôn vãng lai",
+        12
+      ],
+      [
+        "vqph_thien_tinh_thanh_tram_tinh",
+        "Ở lại tầng dưới Thánh Sơn làm thương nhân trung gian hay thợ chế phù – khôi lỗi phục vụ tu sĩ săn yêu",
+        12
+      ],
+      [
+        "vqph_dieu_am_mon_tra_quan",
+        "Nhận ra sự tính toán sau nụ cười của Phạm Tĩnh Mai, bán phần thừa đúng giá rồi dứt áo giữ chốn bình yên ở Thánh Sơn",
+        5
+      ],
+      [
+        "vqph_ket_cuc_hai_ngoai",
+        "Giữ động phủ thanh tĩnh trên tầng giữa Thánh Sơn, tọa sơn quan hải giữa cục diện Tinh Cung và Diệu Âm Môn",
+        7
+      ]
+    ],
+    "end": "vqph_end_01_kim_dan_hai_ngoai",
+    "clues": [
+      "vqph_p2_the_gia_entry",
+      "vqph_co_dao_hai_trinh",
+      "vqph_khoi_tinh_hai_thuong",
+      "vqph_dang_tien_cac_tieu_hoan",
+      "vqph_phong_tran_tam_su",
+      "vqph_thien_do_nhai_luc_lien",
+      "vqph_anh_ly_thu_hai_chien",
+      "vqph_hai_vien_dao_lanh_nan",
+      "vqph_thien_tinh_thanh_tram_tinh",
+      "vqph_dieu_am_mon_tra_quan",
+      "vqph_ket_cuc_hai_ngoai"
+    ]
+  },
+  "sub_late_archive_witness": {
+    "i": 44,
+    "args": [
+      0,
+      1,
+      1
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": true
+    },
+    "steps": [
+      [
+        "vqph_p2_the_gia_entry",
+        "Gom vốn nhập đoàn thương thuyền viễn dương vượt eo biển hướng thẳng ra bến cảng Khôi Tinh Đảo",
+        10
+      ],
+      [
+        "vqph_co_dao_hai_trinh",
+        "Nhận lời giúp Cố đông chủ hay đứng ra điều phối hậu cần cho cuộc đấu pháp trên Khôi Tinh Đảo đổi lấy giấy bảo lãnh định cư",
+        20
+      ],
+      [
+        "vqph_khoi_tinh_hai_thuong",
+        "Đứng sau bàn tính Cố Gia Trang, hợp vốn với các chủ tàu phụ giành cổ phần đường dài cho Cố Khải",
+        16
+      ],
+      [
+        "vqph_dang_tien_cac_tieu_hoan",
+        "Chọn mảnh đất định cư yên ổn tại Tiểu Hoàn Đảo hay vùng rìa đảo chính để khổ tu và nghiên cứu cổ thuật",
+        12
+      ],
+      [
+        "vqph_thien_do_nhai_luc_lien",
+        "Nhận lời phụ tá Lục Độn Thủy Ba Đại Trận trên hải thuyền Lục Liên Điện để tận mắt theo dõi vụ săn yêu thú cấp sáu",
+        14
+      ],
+      [
+        "vqph_anh_ly_thu_hai_chien",
+        "Ở lại hộ tống đoàn thuyền cuối đến năm 41 rồi phá vây · Chạy theo hướng Thanh Toán Tử và lợi dụng hỗn chiến giữa Cổ trưởng lão với Bích Thủy Thanh Giáp Trận để trốn xuống biển",
+        7
+      ],
+      [
+        "vqph_tu_nan_thoi_loan",
+        "Khóa kín rương đá giữa di tích không kịp trăng trối, phó mặc cho người ngoài có duyên tìm thấy",
+        19
+      ],
+      [
+        "vqph_hau_truyen_entry",
+        "Lần theo di vật dạt bờ biển Loạn Tinh Hải nơi Khôi Tinh Đảo và Thiên Tinh Thành",
+        15
+      ],
+      [
+        "vqph_hau_truyen_loan_tinh_hai",
+        "Đem mảnh hải đồ dâng lên Tinh Cung đổi lấy cuộc sống bình dị trên hòn đảo nhỏ thanh bình",
+        15
+      ],
+      [
+        "vqph_ket_cuc_hau_the",
+        "Khép lại chiếc rương cũ, để tên tuổi người đi trước yên nghỉ ngoài trang sử đẫm máu của các đại phái",
+        2
+      ]
+    ],
+    "end": "vqph_end_09_tro_bui_lich_su",
+    "clues": [
+      "vqph_p2_the_gia_entry",
+      "vqph_co_dao_hai_trinh",
+      "vqph_khoi_tinh_hai_thuong",
+      "vqph_dang_tien_cac_tieu_hoan",
+      "vqph_thien_do_nhai_luc_lien",
+      "vqph_anh_ly_thu_hai_chien",
+      "vqph_tu_nan_thoi_loan",
+      "vqph_hau_truyen_entry",
+      "vqph_hau_truyen_loan_tinh_hai",
+      "vqph_ket_cuc_hau_the"
+    ]
+  },
+  "sub_hoang_phong_tail": {
+    "i": 115,
+    "args": [
+      0,
+      0,
+      1
+    ],
+    "t": {
+      "catastrophe": true,
+      "mature": true,
+      "gore": false
+    },
+    "steps": [
+      [
+        "vqph_p2_the_gia_entry",
+        "Theo thương đội đường sông Lận Châu mở sạp thuốc trong khu chợ phàm nhân dưới chân Yến Linh Bảo",
+        8
+      ],
+      [
+        "vqph_viet_kinh_tan_trach",
+        "Ở lại Tần trạch giữ sổ sách thương điếm, dò đường dây cung ứng dược vật của Vương phủ trong chợ đen",
+        16
+      ],
+      [
+        "vqph_viet_kinh_mat_tin",
+        "Rời Việt Kinh xuôi đường thủy về Gia Nguyên Thành kiểm tra kho hàng và mạng lưới Tứ Bình Bang",
+        20
+      ],
+      [
+        "vqph_gia_nguyen_tu_binh",
+        "Tới đồn tiền trạm Kim Cổ Nguyên nhận chân vận chuyển linh thảo cho liên quân Thất Phái",
+        8
+      ],
+      [
+        "vqph_kim_co_nguyen_tin_du",
+        "Đối chiếu dấu ấn Ngự Linh Tông trên ngọc giản cũ để kiểm chứng nghi vấn phản bội từ Linh Thú Sơn",
+        13
+      ],
+      [
+        "vqph_khoang_mach_bi_ham",
+        "Bò qua khe nứt dưới nền hầm xuống phòng đá cổ tìm dấu vết trận pháp thoát thân",
+        15
+      ],
+      [
+        "vqph_co_truyen_tong_khao_co",
+        "Thử đào thêm quanh chân bệ đá xem còn sót linh thạch hay mảnh giáp trùng nào trước khi quay về Hoàng Phong Cốc",
+        11
+      ],
+      [
+        "vqph_kinh_long_chung_81",
+        "Nhận ra màn kịch thạch sùng đứt đuôi, lặng lẽ thu dọn động phủ nhỏ và tránh bị đẩy vào đội cản hậu",
+        12
+      ],
+      [
+        "vqph_can_hau_pha_vay",
+        "Bám theo vết nứt vòng vây bay sang hướng Nguyên Vũ Quốc tìm đường tới Cổ Truyền Tống Trận",
+        12
+      ],
+      [
+        "vqph_bach_tri_son_tin_don",
+        "Chọn con đường mạo hiểm quay lại Việt Quốc kích hoạt Cổ Truyền Tống Trận vượt ra biển lớn",
+        13
+      ],
+      [
+        "vqph_phap_tran_khoi_dong",
+        "Từ bỏ cửa truyền tống cổ đang bị vây, chạy xuống bến thuyền lậu ven vịnh để vượt sóng ra hải đảo tây nam",
+        2
+      ],
+      [
+        "vqph_co_dao_hai_trinh",
+        "Nhận lời giúp Cố đông chủ hay đứng ra điều phối hậu cần cho cuộc đấu pháp trên Khôi Tinh Đảo đổi lấy giấy bảo lãnh định cư",
+        1
+      ],
+      [
+        "vqph_khoi_tinh_hai_thuong",
+        "Bước vào bình đài trận pháp trực tiếp vận dụng thân pháp, phù lục và khôi lỗi đấu với người đội hộ vệ",
+        17
+      ],
+      [
+        "vqph_dang_tien_cac_tieu_hoan",
+        "Chọn mảnh đất định cư yên ổn tại Tiểu Hoàn Đảo hay vùng rìa đảo chính để khổ tu và nghiên cứu cổ thuật",
+        17
+      ],
+      [
+        "vqph_thien_do_nhai_luc_lien",
+        "Từ chối khéo lời mời ra khơi của Lục Liên Điện, mua bản sao Đan Đạo Bình Giám rồi rút sang Hải Viên Đảo",
+        13
+      ],
+      [
+        "vqph_hai_vien_dao_lanh_nan",
+        "Bám trụ Hải Viên Đảo lập xưởng bắt Hải Viên và trao đổi dược liệu với các thuyền buôn vãng lai",
+        20
+      ],
+      [
+        "vqph_thien_tinh_thanh_tram_tinh",
+        "Ở lại tầng dưới Thánh Sơn làm thương nhân trung gian hay thợ chế phù – khôi lỗi phục vụ tu sĩ săn yêu",
+        8
+      ],
+      [
+        "vqph_dieu_am_mon_tra_quan",
+        "Từ chối khéo lời mời của Diệu Âm Môn ngay ngoài cửa quán trà, rút về chuyên tâm bảo tồn cổ học trận pháp và kỳ trùng",
+        7
+      ],
+      [
+        "vqph_ket_cuc_hai_ngoai",
+        "Mang trùng thất khảm ngọc cùng bí quyết Nghê Thường Thảo quay lại Ngoại Tinh Hải theo đuổi dị đạo ngự trùng",
+        6
+      ]
+    ],
+    "end": "vqph_end_07_di_dao_ngu_thu",
+    "clues": [
+      "vqph_p2_the_gia_entry",
+      "vqph_viet_kinh_tan_trach",
+      "vqph_viet_kinh_mat_tin",
+      "vqph_gia_nguyen_tu_binh",
+      "vqph_kim_co_nguyen_tin_du",
+      "vqph_khoang_mach_bi_ham",
+      "vqph_co_truyen_tong_khao_co",
+      "vqph_kinh_long_chung_81",
+      "vqph_can_hau_pha_vay",
+      "vqph_bach_tri_son_tin_don",
+      "vqph_phap_tran_khoi_dong",
+      "vqph_co_dao_hai_trinh",
+      "vqph_khoi_tinh_hai_thuong",
+      "vqph_dang_tien_cac_tieu_hoan",
+      "vqph_thien_do_nhai_luc_lien",
+      "vqph_hai_vien_dao_lanh_nan",
+      "vqph_thien_tinh_thanh_tram_tinh",
+      "vqph_dieu_am_mon_tra_quan",
+      "vqph_ket_cuc_hai_ngoai"
+    ]
+  },
+  "sub_dieu_am_ledger": {
+    "i": 279,
+    "args": [
+      1,
+      0,
+      0
+    ],
+    "t": {
+      "catastrophe": true,
+      "mature": true,
+      "gore": true
+    },
+    "steps": [
+      [
+        "vqph_p1_tan_tu_entry",
+        "Rời rìa núi Thái Nhạc sang phường thị Thiên Tinh Tông tìm mối giao dịch tự do của giới tán tu",
+        20
+      ],
+      [
+        "vqph_p1_phuong_thi_mat_diem",
+        "Mua lại vài mảnh trận kỳ sứt mẻ của Tề Vân Tiêu và dò hỏi nguồn gốc Khôi Lỗi Chân Giải",
+        5
+      ],
+      [
+        "vqph_p2_yen_bao_thuong_ho",
+        "Bỏ lại hàng cồng kềnh, dẫn đường bộ men theo đường tắt sang phía Việt Kinh",
+        7
+      ],
+      [
+        "vqph_viet_kinh_tan_trach",
+        "Tìm đến Tiêu gia bái kiến lão nhân Tiêu Chấn, xin chỉ điểm công phu dưỡng khí và giúp người phàm tránh lệnh bắt lính",
+        9
+      ],
+      [
+        "vqph_viet_kinh_mat_tin",
+        "Rời Việt Kinh xuôi đường thủy về Gia Nguyên Thành kiểm tra kho hàng và mạng lưới Tứ Bình Bang",
+        16
+      ],
+      [
+        "vqph_gia_nguyen_tu_binh",
+        "Trao đổi tình báo tuyến sông với người của Tôn Nhị Cẩu để mở đường hàng sang Nguyên Vũ Quốc",
+        3
+      ],
+      [
+        "vqph_kim_co_nguyen_tin_du",
+        "Đối chiếu dấu ấn Ngự Linh Tông trên ngọc giản cũ để kiểm chứng nghi vấn phản bội từ Linh Thú Sơn",
+        20
+      ],
+      [
+        "vqph_khoang_mach_bi_ham",
+        "Bò qua khe nứt dưới nền hầm xuống phòng đá cổ tìm dấu vết trận pháp thoát thân",
+        19
+      ],
+      [
+        "vqph_co_truyen_tong_khao_co",
+        "Dùng giấy than và ngọc giản rỗng sao chép chính xác từng đường nứt rồi mang tới Kim Mã Thành hỏi Tân Như Âm",
+        14
+      ],
+      [
+        "vqph_kim_ma_thanh_tan_tinh",
+        "Giúp Tân Như Âm chép lưu một bản phụ đồ bản Cổ Truyền Tống Trận và đưa tiễn nàng qua cơn ho kiệt sức",
+        13
+      ],
+      [
+        "vqph_tinh_tran_cac_doi_do",
+        "Chi linh thạch tích trữ mua vật liệu Thiết Mẫu, Tinh Ngọc và Hòa Nguyên Ngọc sửa trận",
+        15
+      ],
+      [
+        "vqph_bach_tri_son_tin_don",
+        "Chọn con đường mạo hiểm quay lại Việt Quốc kích hoạt Cổ Truyền Tống Trận vượt ra biển lớn",
+        9
+      ],
+      [
+        "vqph_phap_tran_khoi_dong",
+        "Từ bỏ cửa truyền tống cổ đang bị vây, chạy xuống bến thuyền lậu ven vịnh để vượt sóng ra hải đảo tây nam",
+        12
+      ],
+      [
+        "vqph_co_dao_hai_trinh",
+        "Nhận lời giúp Cố đông chủ hay đứng ra điều phối hậu cần cho cuộc đấu pháp trên Khôi Tinh Đảo đổi lấy giấy bảo lãnh định cư",
+        5
+      ],
+      [
+        "vqph_khoi_tinh_hai_thuong",
+        "Đứng sau bàn tính Cố Gia Trang, hợp vốn với các chủ tàu phụ giành cổ phần đường dài cho Cố Khải",
+        11
+      ],
+      [
+        "vqph_dang_tien_cac_tieu_hoan",
+        "Chọn mảnh đất định cư yên ổn tại Tiểu Hoàn Đảo hay vùng rìa đảo chính để khổ tu và nghiên cứu cổ thuật",
+        7
+      ],
+      [
+        "vqph_thien_do_nhai_luc_lien",
+        "Từ chối khéo lời mời ra khơi của Lục Liên Điện, mua bản sao Đan Đạo Bình Giám rồi rút sang Hải Viên Đảo",
+        12
+      ],
+      [
+        "vqph_hai_vien_dao_lanh_nan",
+        "Bám trụ Hải Viên Đảo lập xưởng bắt Hải Viên và trao đổi dược liệu với các thuyền buôn vãng lai",
+        9
+      ],
+      [
+        "vqph_thien_tinh_thanh_tram_tinh",
+        "Ở lại tầng dưới Thánh Sơn làm thương nhân trung gian hay thợ chế phù – khôi lỗi phục vụ tu sĩ săn yêu",
+        6
+      ],
+      [
+        "vqph_dieu_am_mon_tra_quan",
+        "Nhận ra sự tính toán sau nụ cười của Phạm Tĩnh Mai, bán phần thừa đúng giá rồi dứt áo giữ chốn bình yên ở Thánh Sơn",
+        10
+      ],
+      [
+        "vqph_ket_cuc_hai_ngoai",
+        "Trở về bến cảng Khôi Tinh Đảo cầm trịch đội cự thuyền không buồm và nắm quyền bảo lãnh cho thế hệ mới",
+        1
+      ]
+    ],
+    "end": "vqph_end_04_hai_thuong_cu_phu",
+    "clues": [
+      "vqph_p1_tan_tu_entry",
+      "vqph_p1_phuong_thi_mat_diem",
+      "vqph_p2_yen_bao_thuong_ho",
+      "vqph_viet_kinh_tan_trach",
+      "vqph_viet_kinh_mat_tin",
+      "vqph_gia_nguyen_tu_binh",
+      "vqph_kim_co_nguyen_tin_du",
+      "vqph_khoang_mach_bi_ham",
+      "vqph_co_truyen_tong_khao_co",
+      "vqph_kim_ma_thanh_tan_tinh",
+      "vqph_tinh_tran_cac_doi_do",
+      "vqph_bach_tri_son_tin_don",
+      "vqph_phap_tran_khoi_dong",
+      "vqph_co_dao_hai_trinh",
+      "vqph_khoi_tinh_hai_thuong",
+      "vqph_dang_tien_cac_tieu_hoan",
+      "vqph_thien_do_nhai_luc_lien",
+      "vqph_hai_vien_dao_lanh_nan",
+      "vqph_thien_tinh_thanh_tram_tinh",
+      "vqph_dieu_am_mon_tra_quan",
+      "vqph_ket_cuc_hai_ngoai"
+    ]
+  }
+}

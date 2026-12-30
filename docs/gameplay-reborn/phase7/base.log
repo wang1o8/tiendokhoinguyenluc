@@ -1,0 +1,76 @@
+
+> tien-do-khoi-nguyen-luc@1.0.0 test
+> vitest run tests/unit/orchestra.test.ts
+
+
+ RUN  v3.2.7 D:/idle
+
+stdout | tests/unit/orchestra.test.ts > ben_song_khong_ten · eight filters, all scenes and endings
+ben_song_khong_ten 48 5 10 []
+
+stdout | tests/unit/orchestra.test.ts > muoi_ba_tieng_mo · eight filters, all scenes and endings
+muoi_ba_tieng_mo 55 15 14 [ 'sub_mbtm_tieu_ho_quiet', 'sub_mbtm_ba_bay_unsolved' ]
+
+stdout | tests/unit/orchestra.test.ts > viet_quoc_phong_hoa · eight filters, all scenes and endings
+viet_quoc_phong_hoa 43 9 12 []
+
+ ❯ tests/unit/orchestra.test.ts (4 tests | 2 failed) 14967ms
+   × ben_song_khong_ten · eight filters, all scenes and endings 7509ms
+     → expected [ 'end_bskt_early_cut_short', …(4) ] to deeply equal [ 'end_bskt_early_cut_short', …(5) ]
+   × muoi_ba_tieng_mo · eight filters, all scenes and endings 4767ms
+     → expected 14 to be 16 // Object.is equality
+   ✓ viet_quoc_phong_hoa · eight filters, all scenes and endings  2658ms
+   ✓ detect broken references 27ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/orchestra.test.ts > ben_song_khong_ten · eight filters, all scenes and endings
+AssertionError: expected [ 'end_bskt_early_cut_short', …(4) ] to deeply equal [ 'end_bskt_early_cut_short', …(5) ]
+
+- Expected
++ Received
+
+  [
+    "end_bskt_early_cut_short",
+    "end_bskt_mythologized_immortal",
+    "end_bskt_quiet_ferry",
+    "end_bskt_rogue_outpost",
+-   "end_bskt_slandered_silence",
+    "end_bskt_surname_restored_burden",
+  ]
+
+ ❯ tests/unit/orchestra.test.ts:54:27
+     52|  expect(subs.size).toBe(r.subendings.length)
+     53|  expect([...seen].sort()).toEqual(r.nodes.map(n=>n.id).sort())
+     54|  expect([...ends].sort()).toEqual(r.endings.map(n=>n.ending_id).sort())
+       |                           ^
+     55|  },120000)
+     56| }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/unit/orchestra.test.ts > muoi_ba_tieng_mo · eight filters, all scenes and endings
+AssertionError: expected 14 to be 16 // Object.is equality
+
+- Expected
++ Received
+
+- 16
++ 14
+
+ ❯ tests/unit/orchestra.test.ts:52:20
+     50|  console.log(file,seen.size,ends.size,subs.size,r.subendings.filter(x=…
+     51|  if(process.env.TRACE7)writeFileSync('docs/gameplay-reborn/phase7/'+fi…
+     52|  expect(subs.size).toBe(r.subendings.length)
+       |                    ^
+     53|  expect([...seen].sort()).toEqual(r.nodes.map(n=>n.id).sort())
+     54|  expect([...ends].sort()).toEqual(r.endings.map(n=>n.ending_id).sort())
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 2 passed (4)
+   Start at  00:25:12
+   Duration  21.58s (transform 283ms, setup 0ms, collect 360ms, tests 14.97s, environment 3.37s, prepare 589ms)
+

@@ -1,0 +1,1182 @@
+{
+  "sub_mbtm_chu_tu_lan_saved": {
+    "i": 0,
+    "args": [
+      0,
+      4,
+      1
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "mbtm_tn_01_m1",
+        "Kiểm lại kho gỗ tùng, thời tiết chuyển mùa và thời gian xà lan qua cống trước khi chốt lịch chuyến hàng đầu mùa",
+        15
+      ],
+      [
+        "mbtm_tn_02_m1",
+        "Đòi đúng hạn nợ của ông lão thợ rèn để bù tiền mặt trước chuyến chạy cống, bỏ qua người phụ nữ áo xám bên bến",
+        7
+      ],
+      [
+        "mbtm_tn_03_m2",
+        "Nhượng lại phần lớn cổ phần thuyền cho người bảo lãnh để lấy tiền mặt phát ngay lương thợ và dừng tời cứu người",
+        16
+      ],
+      [
+        "mbtm_tn_04_m3",
+        "Thuận theo hợp đồng giấy tờ của Bà Hai Khâu để giữ lại quyền sở hữu thuyền, để mặc tòa đóng án đổ lỗi cho thú dữ",
+        14
+      ],
+      [
+        "mbtm_tn_06_m4",
+        "Minh bạch toàn bộ sổ kép với Mỹ Nương để giữ vốn chung và đề nghị lập phường hội thương lái độc lập cùng các hiệu nhỏ",
+        17
+      ],
+      [
+        "mbtm_tn_11_m4_rebuild",
+        "Ổn định tuyến cung ứng hậu cần minh bạch và trả nốt toàn bộ công nợ thợ thuyền qua mười bốn năm làm ăn chân chính",
+        8
+      ],
+      [
+        "mbtm_tn_12_m5",
+        "Khóa sổ cái theo đúng phần chia trên giấy tờ phủ nha, giữ danh nghĩa sở hữu cho dòng họ dù con cháu không còn bám bến",
+        14
+      ],
+      [
+        "mbtm_tn_13_m6",
+        "Công khai xấp biên nhận góp vốn tời và bản đối chiếu sổ kép để sửa lại lịch sử bến Hạ Ngạn",
+        14
+      ],
+      [
+        "mbtm_tn_14_end_gate",
+        "Khép sổ với Hợp Tác Xã Thợ Tời – Thuyền Viên làm chủ chiếc tời và chữ tín đặt trên lợi nhuận",
+        19
+      ]
+    ],
+    "end": "end_tn_crew_coop",
+    "clues": [
+      "mbtm_tn_02_m1",
+      "mbtm_tn_03_m2",
+      "mbtm_tn_04_m3",
+      "mbtm_tn_06_m4",
+      "mbtm_tn_11_m4_rebuild",
+      "mbtm_tn_12_m5",
+      "mbtm_tn_13_m6"
+    ]
+  },
+  "sub_mbtm_winch_coop": {
+    "i": 0,
+    "args": [
+      0,
+      4,
+      1
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "mbtm_tn_01_m1",
+        "Kiểm lại kho gỗ tùng, thời tiết chuyển mùa và thời gian xà lan qua cống trước khi chốt lịch chuyến hàng đầu mùa",
+        15
+      ],
+      [
+        "mbtm_tn_02_m1",
+        "Đòi đúng hạn nợ của ông lão thợ rèn để bù tiền mặt trước chuyến chạy cống, bỏ qua người phụ nữ áo xám bên bến",
+        7
+      ],
+      [
+        "mbtm_tn_03_m2",
+        "Nhượng lại phần lớn cổ phần thuyền cho người bảo lãnh để lấy tiền mặt phát ngay lương thợ và dừng tời cứu người",
+        16
+      ],
+      [
+        "mbtm_tn_04_m3",
+        "Thuận theo hợp đồng giấy tờ của Bà Hai Khâu để giữ lại quyền sở hữu thuyền, để mặc tòa đóng án đổ lỗi cho thú dữ",
+        14
+      ],
+      [
+        "mbtm_tn_06_m4",
+        "Minh bạch toàn bộ sổ kép với Mỹ Nương để giữ vốn chung và đề nghị lập phường hội thương lái độc lập cùng các hiệu nhỏ",
+        17
+      ],
+      [
+        "mbtm_tn_11_m4_rebuild",
+        "Ổn định tuyến cung ứng hậu cần minh bạch và trả nốt toàn bộ công nợ thợ thuyền qua mười bốn năm làm ăn chân chính",
+        8
+      ],
+      [
+        "mbtm_tn_12_m5",
+        "Khóa sổ cái theo đúng phần chia trên giấy tờ phủ nha, giữ danh nghĩa sở hữu cho dòng họ dù con cháu không còn bám bến",
+        14
+      ],
+      [
+        "mbtm_tn_13_m6",
+        "Công khai xấp biên nhận góp vốn tời và bản đối chiếu sổ kép để sửa lại lịch sử bến Hạ Ngạn",
+        14
+      ],
+      [
+        "mbtm_tn_14_end_gate",
+        "Khép sổ với Hợp Tác Xã Thợ Tời – Thuyền Viên làm chủ chiếc tời và chữ tín đặt trên lợi nhuận",
+        19
+      ]
+    ],
+    "end": "end_tn_crew_coop",
+    "clues": [
+      "mbtm_tn_02_m1",
+      "mbtm_tn_03_m2",
+      "mbtm_tn_04_m3",
+      "mbtm_tn_06_m4",
+      "mbtm_tn_11_m4_rebuild",
+      "mbtm_tn_12_m5",
+      "mbtm_tn_13_m6"
+    ]
+  },
+  "sub_mbtm_false_verdict_exposed": {
+    "i": 0,
+    "args": [
+      0,
+      4,
+      1
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "mbtm_tn_01_m1",
+        "Kiểm lại kho gỗ tùng, thời tiết chuyển mùa và thời gian xà lan qua cống trước khi chốt lịch chuyến hàng đầu mùa",
+        15
+      ],
+      [
+        "mbtm_tn_02_m1",
+        "Đòi đúng hạn nợ của ông lão thợ rèn để bù tiền mặt trước chuyến chạy cống, bỏ qua người phụ nữ áo xám bên bến",
+        7
+      ],
+      [
+        "mbtm_tn_03_m2",
+        "Nhượng lại phần lớn cổ phần thuyền cho người bảo lãnh để lấy tiền mặt phát ngay lương thợ và dừng tời cứu người",
+        16
+      ],
+      [
+        "mbtm_tn_04_m3",
+        "Thuận theo hợp đồng giấy tờ của Bà Hai Khâu để giữ lại quyền sở hữu thuyền, để mặc tòa đóng án đổ lỗi cho thú dữ",
+        14
+      ],
+      [
+        "mbtm_tn_06_m4",
+        "Minh bạch toàn bộ sổ kép với Mỹ Nương để giữ vốn chung và đề nghị lập phường hội thương lái độc lập cùng các hiệu nhỏ",
+        17
+      ],
+      [
+        "mbtm_tn_11_m4_rebuild",
+        "Ổn định tuyến cung ứng hậu cần minh bạch và trả nốt toàn bộ công nợ thợ thuyền qua mười bốn năm làm ăn chân chính",
+        8
+      ],
+      [
+        "mbtm_tn_12_m5",
+        "Khóa sổ cái theo đúng phần chia trên giấy tờ phủ nha, giữ danh nghĩa sở hữu cho dòng họ dù con cháu không còn bám bến",
+        14
+      ],
+      [
+        "mbtm_tn_13_m6",
+        "Công khai xấp biên nhận góp vốn tời và bản đối chiếu sổ kép để sửa lại lịch sử bến Hạ Ngạn",
+        14
+      ],
+      [
+        "mbtm_tn_14_end_gate",
+        "Khép sổ với Hợp Tác Xã Thợ Tời – Thuyền Viên làm chủ chiếc tời và chữ tín đặt trên lợi nhuận",
+        19
+      ]
+    ],
+    "end": "end_tn_crew_coop",
+    "clues": [
+      "mbtm_tn_02_m1",
+      "mbtm_tn_03_m2",
+      "mbtm_tn_04_m3",
+      "mbtm_tn_06_m4",
+      "mbtm_tn_11_m4_rebuild",
+      "mbtm_tn_12_m5",
+      "mbtm_tn_13_m6"
+    ]
+  },
+  "sub_mbtm_tieu_ho_quiet": {
+    "i": 0,
+    "args": [
+      0,
+      4,
+      1
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "mbtm_tn_01_m1",
+        "Kiểm lại kho gỗ tùng, thời tiết chuyển mùa và thời gian xà lan qua cống trước khi chốt lịch chuyến hàng đầu mùa",
+        15
+      ],
+      [
+        "mbtm_tn_02_m1",
+        "Đòi đúng hạn nợ của ông lão thợ rèn để bù tiền mặt trước chuyến chạy cống, bỏ qua người phụ nữ áo xám bên bến",
+        7
+      ],
+      [
+        "mbtm_tn_03_m2",
+        "Nhượng lại phần lớn cổ phần thuyền cho người bảo lãnh để lấy tiền mặt phát ngay lương thợ và dừng tời cứu người",
+        16
+      ],
+      [
+        "mbtm_tn_04_m3",
+        "Thuận theo hợp đồng giấy tờ của Bà Hai Khâu để giữ lại quyền sở hữu thuyền, để mặc tòa đóng án đổ lỗi cho thú dữ",
+        14
+      ],
+      [
+        "mbtm_tn_06_m4",
+        "Minh bạch toàn bộ sổ kép với Mỹ Nương để giữ vốn chung và đề nghị lập phường hội thương lái độc lập cùng các hiệu nhỏ",
+        17
+      ],
+      [
+        "mbtm_tn_11_m4_rebuild",
+        "Ổn định tuyến cung ứng hậu cần minh bạch và trả nốt toàn bộ công nợ thợ thuyền qua mười bốn năm làm ăn chân chính",
+        8
+      ],
+      [
+        "mbtm_tn_12_m5",
+        "Khóa sổ cái theo đúng phần chia trên giấy tờ phủ nha, giữ danh nghĩa sở hữu cho dòng họ dù con cháu không còn bám bến",
+        14
+      ],
+      [
+        "mbtm_tn_13_m6",
+        "Công khai xấp biên nhận góp vốn tời và bản đối chiếu sổ kép để sửa lại lịch sử bến Hạ Ngạn",
+        14
+      ],
+      [
+        "mbtm_tn_14_end_gate",
+        "Khép sổ với Hợp Tác Xã Thợ Tời – Thuyền Viên làm chủ chiếc tời và chữ tín đặt trên lợi nhuận",
+        19
+      ]
+    ],
+    "end": "end_tn_crew_coop",
+    "clues": [
+      "mbtm_tn_02_m1",
+      "mbtm_tn_03_m2",
+      "mbtm_tn_04_m3",
+      "mbtm_tn_06_m4",
+      "mbtm_tn_11_m4_rebuild",
+      "mbtm_tn_12_m5",
+      "mbtm_tn_13_m6"
+    ]
+  },
+  "sub_mbtm_my_nuong_stayed": {
+    "i": 0,
+    "args": [
+      0,
+      4,
+      1
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "mbtm_tn_01_m1",
+        "Kiểm lại kho gỗ tùng, thời tiết chuyển mùa và thời gian xà lan qua cống trước khi chốt lịch chuyến hàng đầu mùa",
+        15
+      ],
+      [
+        "mbtm_tn_02_m1",
+        "Đòi đúng hạn nợ của ông lão thợ rèn để bù tiền mặt trước chuyến chạy cống, bỏ qua người phụ nữ áo xám bên bến",
+        7
+      ],
+      [
+        "mbtm_tn_03_m2",
+        "Nhượng lại phần lớn cổ phần thuyền cho người bảo lãnh để lấy tiền mặt phát ngay lương thợ và dừng tời cứu người",
+        16
+      ],
+      [
+        "mbtm_tn_04_m3",
+        "Thuận theo hợp đồng giấy tờ của Bà Hai Khâu để giữ lại quyền sở hữu thuyền, để mặc tòa đóng án đổ lỗi cho thú dữ",
+        14
+      ],
+      [
+        "mbtm_tn_06_m4",
+        "Minh bạch toàn bộ sổ kép với Mỹ Nương để giữ vốn chung và đề nghị lập phường hội thương lái độc lập cùng các hiệu nhỏ",
+        17
+      ],
+      [
+        "mbtm_tn_11_m4_rebuild",
+        "Ổn định tuyến cung ứng hậu cần minh bạch và trả nốt toàn bộ công nợ thợ thuyền qua mười bốn năm làm ăn chân chính",
+        8
+      ],
+      [
+        "mbtm_tn_12_m5",
+        "Khóa sổ cái theo đúng phần chia trên giấy tờ phủ nha, giữ danh nghĩa sở hữu cho dòng họ dù con cháu không còn bám bến",
+        14
+      ],
+      [
+        "mbtm_tn_13_m6",
+        "Công khai xấp biên nhận góp vốn tời và bản đối chiếu sổ kép để sửa lại lịch sử bến Hạ Ngạn",
+        14
+      ],
+      [
+        "mbtm_tn_14_end_gate",
+        "Khép sổ với Hợp Tác Xã Thợ Tời – Thuyền Viên làm chủ chiếc tời và chữ tín đặt trên lợi nhuận",
+        19
+      ]
+    ],
+    "end": "end_tn_crew_coop",
+    "clues": [
+      "mbtm_tn_02_m1",
+      "mbtm_tn_03_m2",
+      "mbtm_tn_04_m3",
+      "mbtm_tn_06_m4",
+      "mbtm_tn_11_m4_rebuild",
+      "mbtm_tn_12_m5",
+      "mbtm_tn_13_m6"
+    ]
+  },
+  "sub_mbtm_ba_bay_unsolved": {
+    "i": 0,
+    "args": [
+      0,
+      4,
+      1
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "mbtm_tn_01_m1",
+        "Kiểm lại kho gỗ tùng, thời tiết chuyển mùa và thời gian xà lan qua cống trước khi chốt lịch chuyến hàng đầu mùa",
+        15
+      ],
+      [
+        "mbtm_tn_02_m1",
+        "Đòi đúng hạn nợ của ông lão thợ rèn để bù tiền mặt trước chuyến chạy cống, bỏ qua người phụ nữ áo xám bên bến",
+        7
+      ],
+      [
+        "mbtm_tn_03_m2",
+        "Nhượng lại phần lớn cổ phần thuyền cho người bảo lãnh để lấy tiền mặt phát ngay lương thợ và dừng tời cứu người",
+        16
+      ],
+      [
+        "mbtm_tn_04_m3",
+        "Thuận theo hợp đồng giấy tờ của Bà Hai Khâu để giữ lại quyền sở hữu thuyền, để mặc tòa đóng án đổ lỗi cho thú dữ",
+        14
+      ],
+      [
+        "mbtm_tn_06_m4",
+        "Minh bạch toàn bộ sổ kép với Mỹ Nương để giữ vốn chung và đề nghị lập phường hội thương lái độc lập cùng các hiệu nhỏ",
+        17
+      ],
+      [
+        "mbtm_tn_11_m4_rebuild",
+        "Ổn định tuyến cung ứng hậu cần minh bạch và trả nốt toàn bộ công nợ thợ thuyền qua mười bốn năm làm ăn chân chính",
+        8
+      ],
+      [
+        "mbtm_tn_12_m5",
+        "Khóa sổ cái theo đúng phần chia trên giấy tờ phủ nha, giữ danh nghĩa sở hữu cho dòng họ dù con cháu không còn bám bến",
+        14
+      ],
+      [
+        "mbtm_tn_13_m6",
+        "Công khai xấp biên nhận góp vốn tời và bản đối chiếu sổ kép để sửa lại lịch sử bến Hạ Ngạn",
+        14
+      ],
+      [
+        "mbtm_tn_14_end_gate",
+        "Khép sổ với Hợp Tác Xã Thợ Tời – Thuyền Viên làm chủ chiếc tời và chữ tín đặt trên lợi nhuận",
+        19
+      ]
+    ],
+    "end": "end_tn_crew_coop",
+    "clues": [
+      "mbtm_tn_02_m1",
+      "mbtm_tn_03_m2",
+      "mbtm_tn_04_m3",
+      "mbtm_tn_06_m4",
+      "mbtm_tn_11_m4_rebuild",
+      "mbtm_tn_12_m5",
+      "mbtm_tn_13_m6"
+    ]
+  },
+  "sub_mbtm_beast_migration_kept": {
+    "i": 1,
+    "args": [
+      4,
+      0,
+      2
+    ],
+    "t": {
+      "catastrophe": true,
+      "mature": false,
+      "gore": false
+    },
+    "steps": [
+      [
+        "mbtm_yt_01_m1",
+        "Vươn cổ khỏi tổ lau, xòe bộ lông cánh còn măng đón luồng gió sông và gắp viên sỏi nhỏ đánh dấu đường bay",
+        14
+      ],
+      [
+        "mbtm_yt_02_m1",
+        "Giữ trọn mồi ăn để mau khỏe thân xương và đánh dấu mùi lãnh địa quanh chân trụ cống gỗ",
+        12
+      ],
+      [
+        "mbtm_yt_03_m2",
+        "Phá bỏ thanh cọc mục bên rìa kè để mở gấp một lối thông cho cả đàn vượt qua Bãi Đẻ Đá Mềm",
+        19
+      ],
+      [
+        "mbtm_yt_05_m3",
+        "Rút lui về vùng đầm lạch lạnh phía tây sau đợt truy quét để giữ đường sống cho cả bầy",
+        7
+      ],
+      [
+        "mbtm_yt_06_m4",
+        "Từ chối biến đổi hình thái cực đoan, giữ nguyên cân bằng tự nhiên của tổ tiên loài mình để nghỉ ngơi bên ghềnh nắng",
+        7
+      ],
+      [
+        "mbtm_yt_08_warm",
+        "Đẩy cọng sậy rỗng trở lại cho lũ con non đuổi bắt rồi nhắm mắt nghỉ ngơi dưới nắng ấm",
+        6
+      ],
+      [
+        "mbtm_yt_07_m4_pact",
+        "Từ chối khế ước chủ tớ, chỉ ra hiệu ba nhịp thiết lập thỏa thuận đình chiến bình đẳng với người gác kè Lý Cò",
+        6
+      ],
+      [
+        "mbtm_yt_10_m5_wild",
+        "Chấp nhận đánh đổi giác quan nguyên thủy để hóa hình một quãng ngắn cuối đời lên bờ đối chứng",
+        12
+      ],
+      [
+        "mbtm_yt_11_m5_shift",
+        "Đặt dấu chứng từ bên cạnh bức tường đá bến cũ rồi quay về mép nước khép lại đời sống không ràng buộc",
+        18
+      ],
+      [
+        "mbtm_yt_12_m6",
+        "Đàn con non tiếp nối tuyến di cư về Bãi Đẻ Đá Mềm, tách biệt khỏi hang báu vật đáy sâu",
+        6
+      ],
+      [
+        "mbtm_yt_13_end_gate",
+        "Bước lên bờ một quãng ngắn cuối đời khắc dấu xóa tiếng oan cho đàn thú Sông Tầm",
+        11
+      ]
+    ],
+    "end": "end_yt_transformed_witness",
+    "clues": [
+      "mbtm_yt_03_m2",
+      "mbtm_yt_05_m3",
+      "mbtm_yt_12_m6"
+    ]
+  },
+  "sub_mbtm_ly_co_known": {
+    "i": 2,
+    "args": [
+      2,
+      0,
+      3
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": true,
+      "gore": false
+    },
+    "steps": [
+      [
+        "mbtm_kd_01_m1",
+        "Giữ nguyên khoảng trống trên băng ván đò và đưa bà một chiếc khăn khô lau sương, không hỏi dồn",
+        8
+      ],
+      [
+        "mbtm_kd_02_m1",
+        "Nhận giữ giúp bản sao cuống thẻ tre năm trừ bảy và chia nửa gói bánh khoai cho Lý Cò đang ngồi co ro ngoài bậc đá",
+        14
+      ],
+      [
+        "mbtm_kd_03_m2",
+        "Giữ vững mũi đò trên dòng chính bảo vệ Bà Bảy và chiếc giỏ đựng hài cói giữa sóng gió, ghi nhớ hướng dấu chân nhỏ chạy lên đê",
+        11
+      ],
+      [
+        "mbtm_kd_04_m3",
+        "Chặn hỏi trực tiếp gã thư lại sắp chuyển huyện trước khi ông ta lên xe ngựa rời cổng phủ nha",
+        9
+      ],
+      [
+        "mbtm_kd_05_m3_alt",
+        "Ghép hai mảnh thẻ tre lại trước mặt nhân chứng xưởng mộc và lập đơn xóa nợ thuế vô lý cho tên Hồ Thanh",
+        8
+      ],
+      [
+        "mbtm_kd_06_m4",
+        "Lắng nghe tâm sự tuổi xế chiều của những người trưởng thành từng đi qua mất mát và tự chọn lối sống bình yên",
+        7
+      ],
+      [
+        "mbtm_kd_08_mature",
+        "Giữ trọn tình bạn trong sáng và bước tiếp con đường độc thân tự tại đến cuối đời",
+        13
+      ],
+      [
+        "mbtm_kd_11_m5",
+        "Đóng gói cuống thẻ tre năm trừ bảy cùng lời ghi chú về đêm mười ba tiếng mõ để lại cho đứa cháu giữ bến",
+        19
+      ],
+      [
+        "mbtm_kd_12_m6",
+        "Lưu giữ cả bản án cũ lẫn chứng vật chiếc hài rơm và lời ru để nhắc nhở hậu thế về sự thật phía sau giấy tờ",
+        18
+      ],
+      [
+        "mbtm_kd_13_end_gate",
+        "Giữ mãi tục chừa một khoảng trống đầu mũi đò đêm Giao Thời cho tình bằng hữu lặng lẽ",
+        13
+      ]
+    ],
+    "end": "end_kd_quiet_ferry_friend",
+    "clues": [
+      "mbtm_kd_01_m1",
+      "mbtm_kd_03_m2",
+      "mbtm_kd_04_m3",
+      "mbtm_kd_12_m6"
+    ]
+  },
+  "sub_mbtm_ba_bay_cleared": {
+    "i": 2,
+    "args": [
+      2,
+      0,
+      3
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": true,
+      "gore": false
+    },
+    "steps": [
+      [
+        "mbtm_kd_01_m1",
+        "Giữ nguyên khoảng trống trên băng ván đò và đưa bà một chiếc khăn khô lau sương, không hỏi dồn",
+        8
+      ],
+      [
+        "mbtm_kd_02_m1",
+        "Nhận giữ giúp bản sao cuống thẻ tre năm trừ bảy và chia nửa gói bánh khoai cho Lý Cò đang ngồi co ro ngoài bậc đá",
+        14
+      ],
+      [
+        "mbtm_kd_03_m2",
+        "Giữ vững mũi đò trên dòng chính bảo vệ Bà Bảy và chiếc giỏ đựng hài cói giữa sóng gió, ghi nhớ hướng dấu chân nhỏ chạy lên đê",
+        11
+      ],
+      [
+        "mbtm_kd_04_m3",
+        "Chặn hỏi trực tiếp gã thư lại sắp chuyển huyện trước khi ông ta lên xe ngựa rời cổng phủ nha",
+        9
+      ],
+      [
+        "mbtm_kd_05_m3_alt",
+        "Ghép hai mảnh thẻ tre lại trước mặt nhân chứng xưởng mộc và lập đơn xóa nợ thuế vô lý cho tên Hồ Thanh",
+        8
+      ],
+      [
+        "mbtm_kd_06_m4",
+        "Lắng nghe tâm sự tuổi xế chiều của những người trưởng thành từng đi qua mất mát và tự chọn lối sống bình yên",
+        7
+      ],
+      [
+        "mbtm_kd_08_mature",
+        "Giữ trọn tình bạn trong sáng và bước tiếp con đường độc thân tự tại đến cuối đời",
+        13
+      ],
+      [
+        "mbtm_kd_11_m5",
+        "Đóng gói cuống thẻ tre năm trừ bảy cùng lời ghi chú về đêm mười ba tiếng mõ để lại cho đứa cháu giữ bến",
+        19
+      ],
+      [
+        "mbtm_kd_12_m6",
+        "Lưu giữ cả bản án cũ lẫn chứng vật chiếc hài rơm và lời ru để nhắc nhở hậu thế về sự thật phía sau giấy tờ",
+        18
+      ],
+      [
+        "mbtm_kd_13_end_gate",
+        "Giữ mãi tục chừa một khoảng trống đầu mũi đò đêm Giao Thời cho tình bằng hữu lặng lẽ",
+        13
+      ]
+    ],
+    "end": "end_kd_quiet_ferry_friend",
+    "clues": [
+      "mbtm_kd_01_m1",
+      "mbtm_kd_03_m2",
+      "mbtm_kd_04_m3",
+      "mbtm_kd_12_m6"
+    ]
+  },
+  "sub_mbtm_tieu_ho_estranged": {
+    "i": 4,
+    "args": [
+      2,
+      2,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": true
+    },
+    "steps": [
+      [
+        "mbtm_vs_01_m1",
+        "Gặp riêng Tạ Hành dưới gốc xoan, thẳng thắn từ chối tấm thẻ dẫn vào tiên môn để sống trọn nghiệp võ sư phàm tục",
+        18
+      ],
+      [
+        "mbtm_vs_02_m1",
+        "Bước lại đầu cầu đò lặng lẽ che bớt gió cho người phụ nữ áo xám, hỏi khẽ về chiếc hài cói bên mạn thuyền",
+        18
+      ],
+      [
+        "mbtm_vs_03_m2",
+        "Sai Tiểu Hổ thắp đèn rà đáy khoang ngập nước tìm rương hàng trượt, còn ngươi lần theo dấu bùn dưới gầm sàn xem ai vừa gõ mõ",
+        16
+      ],
+      [
+        "mbtm_vs_05_m3",
+        "Trình ra bình đồng dầu đèn, đầu dùi mõ gãy của Lý Cò và rương hàng nguyên niêm phong để bảo vệ Tiểu Hổ",
+        1
+      ],
+      [
+        "mbtm_vs_06_m3_fail",
+        "Mở lớp dạy giữ thăng bằng trên sàn lắc cho con em phu thuyền và nhận thù lao kiểm dây neo trước mỗi chuyến ra cống",
+        2
+      ],
+      [
+        "mbtm_vs_07_m4",
+        "Bước vào sân sau nghỉ một buổi chiều mưa, nấu nồi nước gừng ấm cho cả lớp trẻ đang tập giữ thăng bằng trên thùng gỗ úp",
+        13
+      ],
+      [
+        "mbtm_vs_08_warm",
+        "Múc từng bát nước gừng chia cho bọn trẻ rồi lặng lẽ ngồi xem chúng tập lại trò giữ thăng bằng",
+        15
+      ],
+      [
+        "mbtm_vs_10_m4_branch",
+        "Tụ nghĩa cùng nhóm thợ tời lập Hội Tiêu Sông Tầm bảo hộ dân ghe nhỏ trước nạn ép giá",
+        14
+      ],
+      [
+        "mbtm_vs_12_m5",
+        "Trao lại rương tài liệu cùng biển gỗ võ quán cho người học trò kế cận, căn dặn giữ sự thật hơn giữ hư danh",
+        18
+      ],
+      [
+        "mbtm_vs_14_m6",
+        "Công bố sự đối chiếu giữa bản án đúng luật sai sự thật với chứng vật cũ cho toàn thể dân bến Hạ Ngạn",
+        8
+      ],
+      [
+        "mbtm_vs_15_end_gate",
+        "Giữ tinh thần Hội Tiêu Sông Tầm, rút về hộ tống dân ghe nhỏ và truyền miệng sự thật bên bếp lửa",
+        3
+      ]
+    ],
+    "end": "end_vs_exile_truth",
+    "clues": [
+      "mbtm_vs_03_m2",
+      "mbtm_vs_05_m3",
+      "mbtm_vs_07_m4",
+      "mbtm_vs_12_m5",
+      "mbtm_vs_14_m6"
+    ]
+  },
+  "sub_mbtm_ly_co_hidden": {
+    "i": 4,
+    "args": [
+      2,
+      2,
+      0
+    ],
+    "t": {
+      "catastrophe": false,
+      "mature": false,
+      "gore": true
+    },
+    "steps": [
+      [
+        "mbtm_vs_01_m1",
+        "Gặp riêng Tạ Hành dưới gốc xoan, thẳng thắn từ chối tấm thẻ dẫn vào tiên môn để sống trọn nghiệp võ sư phàm tục",
+        18
+      ],
+      [
+        "mbtm_vs_02_m1",
+        "Bước lại đầu cầu đò lặng lẽ che bớt gió cho người phụ nữ áo xám, hỏi khẽ về chiếc hài cói bên mạn thuyền",
+        18
+      ],
+      [
+        "mbtm_vs_03_m2",
+        "Sai Tiểu Hổ thắp đèn rà đáy khoang ngập nước tìm rương hàng trượt, còn ngươi lần theo dấu bùn dưới gầm sàn xem ai vừa gõ mõ",
+        16
+      ],
+      [
+        "mbtm_vs_05_m3",
+        "Trình ra bình đồng dầu đèn, đầu dùi mõ gãy của Lý Cò và rương hàng nguyên niêm phong để bảo vệ Tiểu Hổ",
+        1
+      ],
+      [
+        "mbtm_vs_06_m3_fail",
+        "Mở lớp dạy giữ thăng bằng trên sàn lắc cho con em phu thuyền và nhận thù lao kiểm dây neo trước mỗi chuyến ra cống",
+        2
+      ],
+      [
+        "mbtm_vs_07_m4",
+        "Bước vào sân sau nghỉ một buổi chiều mưa, nấu nồi nước gừng ấm cho cả lớp trẻ đang tập giữ thăng bằng trên thùng gỗ úp",
+        13
+      ],
+      [
+        "mbtm_vs_08_warm",
+        "Múc từng bát nước gừng chia cho bọn trẻ rồi lặng lẽ ngồi xem chúng tập lại trò giữ thăng bằng",
+        15
+      ],
+      [
+        "mbtm_vs_10_m4_branch",
+        "Tụ nghĩa cùng nhóm thợ tời lập Hội Tiêu Sông Tầm bảo hộ dân ghe nhỏ trước nạn ép giá",
+        14
+      ],
+      [
+        "mbtm_vs_12_m5",
+        "Trao lại rương tài liệu cùng biển gỗ võ quán cho người học trò kế cận, căn dặn giữ sự thật hơn giữ hư danh",
+        18
+      ],
+      [
+        "mbtm_vs_14_m6",
+        "Công bố sự đối chiếu giữa bản án đúng luật sai sự thật với chứng vật cũ cho toàn thể dân bến Hạ Ngạn",
+        8
+      ],
+      [
+        "mbtm_vs_15_end_gate",
+        "Giữ tinh thần Hội Tiêu Sông Tầm, rút về hộ tống dân ghe nhỏ và truyền miệng sự thật bên bếp lửa",
+        3
+      ]
+    ],
+    "end": "end_vs_exile_truth",
+    "clues": [
+      "mbtm_vs_03_m2",
+      "mbtm_vs_05_m3",
+      "mbtm_vs_07_m4",
+      "mbtm_vs_12_m5",
+      "mbtm_vs_14_m6"
+    ]
+  },
+  "sub_mbtm_winch_seized": {
+    "i": 7,
+    "args": [
+      2,
+      0,
+      1
+    ],
+    "t": {
+      "catastrophe": true,
+      "mature": true,
+      "gore": true
+    },
+    "steps": [
+      [
+        "mbtm_tn_01_m1",
+        "Giữ nguyên tiền mặt trong két để quay vòng lô hàng lớn với Bà Hai Khâu, hẹn thợ thuyền xong chuyến cống Tam Nhịp sẽ thanh toán đủ",
+        20
+      ],
+      [
+        "mbtm_tn_02_m1",
+        "Đòi đúng hạn nợ của ông lão thợ rèn để bù tiền mặt trước chuyến chạy cống, bỏ qua người phụ nữ áo xám bên bến",
+        18
+      ],
+      [
+        "mbtm_tn_03_m2",
+        "Nhượng lại phần lớn cổ phần thuyền cho người bảo lãnh để lấy tiền mặt phát ngay lương thợ và dừng tời cứu người",
+        4
+      ],
+      [
+        "mbtm_tn_04_m3",
+        "Thuận theo hợp đồng giấy tờ của Bà Hai Khâu để giữ lại quyền sở hữu thuyền, để mặc tòa đóng án đổ lỗi cho thú dữ",
+        3
+      ],
+      [
+        "mbtm_tn_06_m4",
+        "Minh bạch toàn bộ sổ kép với Mỹ Nương để giữ vốn chung và đề nghị lập phường hội thương lái độc lập cùng các hiệu nhỏ",
+        12
+      ],
+      [
+        "mbtm_tn_11_m4_rebuild",
+        "Gặp ngay trận bão lớn nhất ba mươi năm ập vào cửa Cống Tam Nhịp",
+        19
+      ],
+      [
+        "mbtm_tn_10_cat",
+        "Tháo dây thả kho gỗ nổi làm bè cứu dân và giữ lại sổ nợ công minh bạch",
+        4
+      ],
+      [
+        "mbtm_tn_12_m5",
+        "Chuyển giao chìa khóa hiệu buôn và quyền quản lý thuyền cho người học việc cũ hay Hợp Tác Xã Thợ Tời khi con cháu từ chối nghề",
+        4
+      ],
+      [
+        "mbtm_tn_13_m6",
+        "Giữ bản đối chiếu cạnh khế ước chuyển giao hiệu buôn làm bài học nghề cho lớp người buôn mới",
+        11
+      ],
+      [
+        "mbtm_tn_14_end_gate",
+        "Trao chìa khóa hiệu buôn cho người học việc ngoài họ khi con cháu chọn lối sống khác",
+        11
+      ]
+    ],
+    "end": "end_tn_nonheir_guild",
+    "clues": [
+      "mbtm_tn_02_m1",
+      "mbtm_tn_03_m2",
+      "mbtm_tn_04_m3",
+      "mbtm_tn_06_m4",
+      "mbtm_tn_11_m4_rebuild",
+      "mbtm_tn_12_m5",
+      "mbtm_tn_13_m6"
+    ]
+  },
+  "sub_mbtm_chu_tu_lan_lost": {
+    "i": 13,
+    "args": [
+      2,
+      4,
+      1
+    ],
+    "t": {
+      "catastrophe": true,
+      "mature": false,
+      "gore": true
+    },
+    "steps": [
+      [
+        "mbtm_tn_01_m1",
+        "Giữ nguyên tiền mặt trong két để quay vòng lô hàng lớn với Bà Hai Khâu, hẹn thợ thuyền xong chuyến cống Tam Nhịp sẽ thanh toán đủ",
+        9
+      ],
+      [
+        "mbtm_tn_02_m1",
+        "Đòi đúng hạn nợ của ông lão thợ rèn để bù tiền mặt trước chuyến chạy cống, bỏ qua người phụ nữ áo xám bên bến",
+        4
+      ],
+      [
+        "mbtm_tn_03_m2",
+        "Ép thuyền kéo tời vượt qua nhịp cống kịp giờ giao hàng nhằm bảo toàn khoản lãi trên sổ cái",
+        5
+      ],
+      [
+        "mbtm_tn_04_m3",
+        "Vay vốn nóng từ phường hội mở lại tuyến chuyển hàng vòng qua bến phụ để tự gánh phần lỗ hợp đồng",
+        17
+      ],
+      [
+        "mbtm_tn_06_m4",
+        "Minh bạch toàn bộ sổ kép với Mỹ Nương để giữ vốn chung và đề nghị lập phường hội thương lái độc lập cùng các hiệu nhỏ",
+        14
+      ],
+      [
+        "mbtm_tn_11_m4_rebuild",
+        "Gặp ngay trận bão lớn nhất ba mươi năm ập vào cửa Cống Tam Nhịp",
+        3
+      ],
+      [
+        "mbtm_tn_10_cat",
+        "Tháo dây thả kho gỗ nổi làm bè cứu dân và giữ lại sổ nợ công minh bạch",
+        19
+      ],
+      [
+        "mbtm_tn_12_m5",
+        "Chuyển giao chìa khóa hiệu buôn và quyền quản lý thuyền cho người học việc cũ hay Hợp Tác Xã Thợ Tời khi con cháu từ chối nghề",
+        3
+      ],
+      [
+        "mbtm_tn_13_m6",
+        "Công khai xấp biên nhận góp vốn tời và bản đối chiếu sổ kép để sửa lại lịch sử bến Hạ Ngạn",
+        1
+      ],
+      [
+        "mbtm_tn_14_end_gate",
+        "Trao chìa khóa hiệu buôn cho người học việc ngoài họ khi con cháu chọn lối sống khác",
+        18
+      ]
+    ],
+    "end": "end_tn_nonheir_guild",
+    "clues": [
+      "mbtm_tn_02_m1",
+      "mbtm_tn_03_m2",
+      "mbtm_tn_04_m3",
+      "mbtm_tn_06_m4",
+      "mbtm_tn_11_m4_rebuild",
+      "mbtm_tn_12_m5",
+      "mbtm_tn_13_m6"
+    ]
+  },
+  "sub_mbtm_tieu_ho_cleared": {
+    "i": 23,
+    "args": [
+      1,
+      0,
+      0
+    ],
+    "t": {
+      "catastrophe": true,
+      "mature": true,
+      "gore": true
+    },
+    "steps": [
+      [
+        "mbtm_vs_01_m1",
+        "Ra cầu tàu nhận việc đo thế chân, dạy lũ trẻ thợ thuyền giữ thăng bằng và làm người phân xử tranh chấp bến bãi thay cho giao đấu",
+        4
+      ],
+      [
+        "mbtm_vs_02_m1",
+        "Bước lại đầu cầu đò lặng lẽ che bớt gió cho người phụ nữ áo xám, hỏi khẽ về chiếc hài cói bên mạn thuyền",
+        12
+      ],
+      [
+        "mbtm_vs_03_m2",
+        "Sai Tiểu Hổ thắp đèn rà đáy khoang ngập nước tìm rương hàng trượt, còn ngươi lần theo dấu bùn dưới gầm sàn xem ai vừa gõ mõ",
+        16
+      ],
+      [
+        "mbtm_vs_05_m3",
+        "Ký nhận biên bản sơ suất kỹ thuật thay toàn bộ học trò, đóng tiền bảo lãnh rồi chuyển hẳn sang nghề phân xử và dạy thăng bằng",
+        18
+      ],
+      [
+        "mbtm_vs_06_m3_fail",
+        "Nhận chân kéo cáng và bó nắn gân cốt cho thợ khuân vác bến cảng để giữ chữ tín sống qua ngày khó",
+        3
+      ],
+      [
+        "mbtm_vs_07_m4",
+        "Ngồi thẳng đối diện với Tiểu Hổ và xấp giấy của phủ nha, quyết định lối đi lâu dài cho võ đường",
+        15
+      ],
+      [
+        "mbtm_vs_10_m4_branch",
+        "Lao ra giữ con đê đá cũ khi trận lũ lớn chưa từng thấy ập xuống phá kè Sông Tầm",
+        12
+      ],
+      [
+        "mbtm_vs_11_cat",
+        "Cố giữ khoang ghe cứu sổ sách giấy tờ trước khi lội nước thoát thân lên triền đê",
+        6
+      ],
+      [
+        "mbtm_vs_13_m5_alt",
+        "Im lặng gói ghém hộp cao dán gân và sợi dây đo thăng bằng trao cho đám thợ trẻ rồi buông tay thanh thản",
+        1
+      ],
+      [
+        "mbtm_vs_14_m6",
+        "Công bố sự đối chiếu giữa bản án đúng luật sai sự thật với chứng vật cũ cho toàn thể dân bến Hạ Ngạn",
+        7
+      ],
+      [
+        "mbtm_vs_15_end_gate",
+        "Khép sổ theo trật tự Trụ Sở Tuần Bến cùng hồ sơ bản án đúng luật nhưng sai sự thật nằm trong kho phủ",
+        18
+      ]
+    ],
+    "end": "end_vs_patrol_compromise",
+    "clues": [
+      "mbtm_vs_03_m2",
+      "mbtm_vs_05_m3",
+      "mbtm_vs_07_m4",
+      "mbtm_vs_13_m5_alt",
+      "mbtm_vs_14_m6"
+    ]
+  },
+  "sub_mbtm_my_nuong_left": {
+    "i": 29,
+    "args": [
+      4,
+      0,
+      1
+    ],
+    "t": {
+      "catastrophe": true,
+      "mature": false,
+      "gore": true
+    },
+    "steps": [
+      [
+        "mbtm_tn_01_m1",
+        "Giữ nguyên tiền mặt trong két để quay vòng lô hàng lớn với Bà Hai Khâu, hẹn thợ thuyền xong chuyến cống Tam Nhịp sẽ thanh toán đủ",
+        9
+      ],
+      [
+        "mbtm_tn_02_m1",
+        "Đòi đúng hạn nợ của ông lão thợ rèn để bù tiền mặt trước chuyến chạy cống, bỏ qua người phụ nữ áo xám bên bến",
+        20
+      ],
+      [
+        "mbtm_tn_03_m2",
+        "Ép thuyền kéo tời vượt qua nhịp cống kịp giờ giao hàng nhằm bảo toàn khoản lãi trên sổ cái",
+        12
+      ],
+      [
+        "mbtm_tn_04_m3",
+        "Thuận theo hợp đồng giấy tờ của Bà Hai Khâu để giữ lại quyền sở hữu thuyền, để mặc tòa đóng án đổ lỗi cho thú dữ",
+        3
+      ],
+      [
+        "mbtm_tn_06_m4",
+        "Tôn trọng quyền rút vốn tự do của Mỹ Nương nếu bà muốn lập xưởng riêng, đồng thời chia một phần khách quen cho người học việc ra nghề",
+        4
+      ],
+      [
+        "mbtm_tn_11_m4_rebuild",
+        "Gặp ngay trận bão lớn nhất ba mươi năm ập vào cửa Cống Tam Nhịp",
+        7
+      ],
+      [
+        "mbtm_tn_10_cat",
+        "Dồn toàn bộ thợ đóng chặt cửa kho chính bảo vệ hàng tích trữ chờ nước rút",
+        11
+      ],
+      [
+        "mbtm_tn_12_m5",
+        "Chuyển giao chìa khóa hiệu buôn và quyền quản lý thuyền cho người học việc cũ hay Hợp Tác Xã Thợ Tời khi con cháu từ chối nghề",
+        10
+      ],
+      [
+        "mbtm_tn_13_m6",
+        "Giữ bản đối chiếu cạnh khế ước chuyển giao hiệu buôn làm bài học nghề cho lớp người buôn mới",
+        1
+      ],
+      [
+        "mbtm_tn_14_end_gate",
+        "Trao chìa khóa hiệu buôn cho người học việc ngoài họ khi con cháu chọn lối sống khác",
+        17
+      ]
+    ],
+    "end": "end_tn_nonheir_guild",
+    "clues": [
+      "mbtm_tn_02_m1",
+      "mbtm_tn_03_m2",
+      "mbtm_tn_04_m3",
+      "mbtm_tn_06_m4",
+      "mbtm_tn_11_m4_rebuild",
+      "mbtm_tn_12_m5",
+      "mbtm_tn_13_m6"
+    ]
+  },
+  "sub_mbtm_beast_detour": {
+    "i": 107,
+    "args": [
+      1,
+      3,
+      2
+    ],
+    "t": {
+      "catastrophe": true,
+      "mature": true,
+      "gore": false
+    },
+    "steps": [
+      [
+        "mbtm_yt_01_m1",
+        "Quẫy đuôi nương theo luồng nước lạnh dọc đáy phù sa, cảm nhận mùi bùn và độ xoáy trước song sắt thủy tộc",
+        2
+      ],
+      [
+        "mbtm_yt_02_m1",
+        "Giữ trọn mồi ăn để mau khỏe thân xương và đánh dấu mùi lãnh địa quanh chân trụ cống gỗ",
+        9
+      ],
+      [
+        "mbtm_yt_03_m2",
+        "Xông tới tháo lỏng nút dây gai vướng song sắt để đưa con non cùng người thợ lặn thoát khỏi kẽ hút",
+        2
+      ],
+      [
+        "mbtm_yt_05_m3",
+        "Lặng lẽ đưa chiếc hài cói dạt cạn trở lại gần bậc đá của người phụ nữ áo xám rồi rút về nơi ẩn náu",
+        19
+      ],
+      [
+        "mbtm_yt_06_m4",
+        "Từ chối biến đổi hình thái cực đoan, giữ nguyên cân bằng tự nhiên của tổ tiên loài mình để nghỉ ngơi bên ghềnh nắng",
+        12
+      ],
+      [
+        "mbtm_yt_08_warm",
+        "Nhẹ nhàng gạt sạch bùn dính sau tai hay cổ một con non nuôi mồ côi vừa nhập đàn rồi nghỉ yên trên đá mát",
+        8
+      ],
+      [
+        "mbtm_yt_07_m4_pact",
+        "Lên tảng đá phẳng giữa lạch nghỉ ngơi bên bầy con non lúc nắng chiều vừa ráo nước",
+        7
+      ],
+      [
+        "mbtm_yt_08_warm",
+        "Nhẹ nhàng gạt sạch bùn dính sau tai hay cổ một con non nuôi mồ côi vừa nhập đàn rồi nghỉ yên trên đá mát",
+        8
+      ],
+      [
+        "mbtm_yt_07_m4_pact",
+        "Từ chối khế ước chủ tớ, chỉ ra hiệu ba nhịp thiết lập thỏa thuận đình chiến bình đẳng với người gác kè Lý Cò",
+        17
+      ],
+      [
+        "mbtm_yt_10_m5_wild",
+        "Giấu kỹ chiếc bình đồng dưới đáy hang tây rồi thu mình ngủ giấc dài cuối đời tách biệt hẳn bến tàu",
+        13
+      ],
+      [
+        "mbtm_yt_12_m6",
+        "Đàn con non tiếp nối tuyến di cư về Bãi Đẻ Đá Mềm, tách biệt khỏi hang báu vật đáy sâu",
+        20
+      ],
+      [
+        "mbtm_yt_13_end_gate",
+        "Duy trì hiệp ước không khế ước với người coi cống giữ khe thông thoáng cho cả hai loài",
+        3
+      ]
+    ],
+    "end": "end_yt_conditional_truce",
+    "clues": [
+      "mbtm_yt_03_m2",
+      "mbtm_yt_05_m3",
+      "mbtm_yt_12_m6"
+    ]
+  }
+}

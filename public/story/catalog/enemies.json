@@ -1,0 +1,117 @@
+{
+  "son_tac": {
+    "id": "son_tac",
+    "name": "Hắc Phong Sơn Tặc",
+    "realmLabel": "Phàm Võ Cao Thủ",
+    "hp": 65,
+    "atk": 12,
+    "def": 4,
+    "dodgePct": 6,
+    "rewardLinhThach": 55,
+    "rewardTuVi": 25,
+    "rewardItem": "kim_tuy_dan",
+    "rewardRep": {
+      "chinh": 3,
+      "giang_ho": 4
+    },
+    "avatar": "/assets/npcs/2005001.webp",
+    "onWinText": "Ngươi hạ gục đầu lĩnh sơn tặc, thu được túi bạc và đan dược.",
+    "onLoseDie": "e_killed"
+  },
+  "le_phi_vu": {
+    "id": "le_phi_vu",
+    "name": "Lệ Phi Vũ",
+    "realmLabel": "Võ Lâm Nội Gia",
+    "hp": 95,
+    "atk": 16,
+    "def": 7,
+    "dodgePct": 10,
+    "rewardLinhThach": 75,
+    "rewardTuVi": 40,
+    "rewardRep": {
+      "giang_ho": 8
+    },
+    "avatar": "/assets/npcs/2002001.webp",
+    "onWinText": "Lệ Phi Vũ chịu thua tâm phục khẩu phục, chắp tay kết giao với ngươi.",
+    "onWinFlags": [
+      "lephi_friend"
+    ]
+  },
+  "moc_dai_phu": {
+    "id": "moc_dai_phu",
+    "name": "Mặc Đại Phu",
+    "realmLabel": "Luyện Khí Tầng 4",
+    "hp": 165,
+    "atk": 24,
+    "def": 12,
+    "dodgePct": 12,
+    "rewardLinhThach": 190,
+    "rewardTuVi": 110,
+    "rewardItem": "hoang_long_dan",
+    "rewardRep": {
+      "giang_ho": 10
+    },
+    "avatar": "/assets/npcs/2001001.webp",
+    "onWinText": "Mặc đại phu trọng thương tháo chạy, để lại Trường Xuân Công và đan dược.",
+    "onWinFlags": [
+      "mo_defeated"
+    ],
+    "onLoseDie": "e_mo_trap"
+  },
+  "ma_tu_tan": {
+    "id": "ma_tu_tan",
+    "name": "Ma Tu Quỷ Linh Môn",
+    "realmLabel": "Luyện Khí Hậu Kỳ",
+    "hp": 210,
+    "atk": 30,
+    "def": 14,
+    "dodgePct": 10,
+    "rewardLinhThach": 210,
+    "rewardTuVi": 130,
+    "rewardItem": "thien_menh_phu",
+    "rewardRep": {
+      "chinh": 10,
+      "ma": -6
+    },
+    "avatar": "/assets/npcs/2006001.webp",
+    "onWinText": "Ma tu tan thành tro bụi, để lại một lá Thiên Mệnh Phù hiếm có.",
+    "onLoseDie": "e_killed"
+  },
+  "yeu_thu_cam_dia": {
+    "id": "yeu_thu_cam_dia",
+    "name": "Mặc Giao Thú",
+    "realmLabel": "Yêu Thú Cấp Hai",
+    "hp": 320,
+    "atk": 42,
+    "def": 22,
+    "dodgePct": 14,
+    "rewardLinhThach": 340,
+    "rewardTuVi": 240,
+    "rewardItem": "yeu_dan",
+    "rewardRep": {
+      "chinh": 6,
+      "giang_ho": 8
+    },
+    "avatar": "/assets/npcs/2003001.webp",
+    "onWinText": "Ngươi trảm sát Mặc Giao Thú, lấy được Yêu Đan và linh thảo quý.",
+    "onLoseDie": "e_killed"
+  },
+  "thien_kiep_ao_anh": {
+    "id": "thien_kiep_ao_anh",
+    "name": "Tâm Ma Hóa Thân",
+    "realmLabel": "Hóa Thần Thiên Kiếp",
+    "hp": 680,
+    "atk": 72,
+    "def": 36,
+    "dodgePct": 16,
+    "rewardLinhThach": 800,
+    "rewardTuVi": 600,
+    "rewardItem": "thanh_truc_kiem",
+    "avatar": "/assets/npcs/2008001.webp",
+    "onWinText": "Tâm ma tan biến, lôi vân tách đôi, ngươi chính thức Hóa Thần viên mãn!",
+    "onWinFlags": [
+      "hoa_than_ok"
+    ],
+    "onLoseDie": "e_killed"
+  }
+}

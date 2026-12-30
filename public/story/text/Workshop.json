@@ -1,0 +1,117 @@
+{
+  "title": "Bách Nghệ Đường",
+  "jobs": [
+    "Luyện khí",
+    "Dưỡng thú",
+    "Đan sư"
+  ],
+  "ranks": [
+    "Học việc",
+    "Thợ chính",
+    "Sư phụ",
+    "Tông sư"
+  ],
+  "orders": [
+    [
+      "Thuyền chở muối vừa cập bến. Chủ thuyền cần một mỏ neo không gỉ trước mùa nước lớn.",
+      "Mỏ neo vừa chạm đáy, dưới lòng sông vang lên ba tiếng gõ. Khi kéo lên, trên ngạnh sắt có một vòng đồng khắc tên người.",
+      "Người thợ cả nhận ra nét khắc của con trai mình. Hắn mất tích năm vỡ đê. Ông nhờ ngươi đúc một chiếc móc dò đáy sông.",
+      "Móc kéo lên cả một đoạn xích. Mỗi mắt đều bị cưa từ bên trong. Ngươi đem nung một mắt để tìm vết hàn cũ.",
+      "Trong lõi sắt lộ ra phù hiệu của ty vận muối. Chủ thuyền xin mua lại đoạn xích. Thợ cả lặng lẽ đặt khuôn đúc lên bàn.",
+      "Dập dấu phù hiệu lên sáu lá đồng, mỗi nhà mất người năm ấy giữ một lá. Trước lúc giao, thợ cả nhờ ngươi tự tay khắc tên con ông.",
+      "Đêm ấy sáu nhà cùng thắp đèn ở bến. Sáng ra, trên cửa lò đã treo chiếc búa của thợ cả. Ông để lại cho ngươi."
+    ],
+    [
+      "Đàn hạc đưa thư không chịu qua khe núi. Hãy tìm con đầu đàn và tập cho nó quen tiếng gió.",
+      "Hạc đầu đàn chỉ sợ gió đông. Trong cánh nó còn một sợi chỉ diều. Ngươi theo đường chỉ lên vách núi.",
+      "Trên vách có một tổ trống. Mỗi lần ngươi huýt sáo gọi về, con hạc lại ngậm cá bay sang bờ đối diện.",
+      "Một hạc non mắc chân trong lưới cũ. Muốn tháo lưới, ngươi phải khiến hạc mẹ chịu rời nó một khắc.",
+      "Hạc non đi được, cánh trái vẫn rũ xuống. Ngươi bện nẹp bằng cọng lau, ngày ngày dắt nó chạy ngược chiều gió.",
+      "Trạm dịch đòi cả đàn lên đường. Ngươi xin giữ lại một chuyến thư ngắn nhất, buộc vào chân con hạc non.",
+      "Lá thư trở về cùng một cọng lau. Từ ấy, mỗi lần ngươi giơ tay, cả đàn đều đợi con nhỏ nhất cất cánh trước."
+    ],
+    [
+      "Y quán hết thuốc cầm máu. Cần có người trông lửa suốt đêm để kịp chuyến đò mai.",
+      "Thuyền về, thuốc còn nguyên. Người lái đò bảo dân xóm dưới chẳng ai có tiền. Ngươi theo ông đến tận cửa y quán bên kia sông.",
+      "Dưới mái hiên, một bà lão đang lấy tro bếp đắp vết thương. Ngươi xin mượn bếp, chia mẻ thuốc đầu thành từng gói nhỏ.",
+      "Túi thuốc vơi quá nhanh. Dọc con đường đến mỏ đá, ngươi nhặt được bảy mảnh vải thấm máu cùng màu áo phu.",
+      "Chủ mỏ muốn mua trọn mẻ sau để trừ vào tiền công. Thầy thuốc gạch tên ông khỏi sổ, sai ngươi khắc liều dùng lên từng ống trúc.",
+      "Quản sự đóng cửa lò. Ngươi mang chiếc cân cuối cùng xuống thuyền, chỉ cho những người đi đò cách nhận mặt từng vị trong phương.",
+      "Bên bến mọc lên một quầy thuốc nhỏ. Trên đòn cân khắc bốn chữ do bà lão nhờ người viết hộ. Người qua cứ lấy."
+    ]
+  ],
+  "effects": [
+    "Mỗi bậc tế luyện tăng 15% công và thủ gốc của pháp bảo.",
+    "Mỗi bậc thân thiết tăng 20% công và thủ gốc của linh thú.",
+    "Mỗi bậc tay nghề cộng 1 vào lần gieo luyện đan."
+  ],
+  "work": "Nhận việc",
+  "season": "1 mùa",
+  "pay": "linh thạch",
+  "level": "Tay nghề",
+  "upgrade": [
+    "Tế luyện",
+    "Kết khế"
+  ],
+  "need": [
+    "Hãy trang bị pháp bảo để tế luyện.",
+    "Hãy cho một linh thú đồng hành."
+  ],
+  "limit": "Đã đạt bậc cao nhất.",
+  "locked": "Cần nâng tay nghề trước.",
+  "done": "Hoàn thành",
+  "tier": "Bậc",
+  "arena": "Đài thử chiêu",
+  "duel": "Giao đấu với mộc nhân",
+  "duelHint": "Tốn một mùa. Thua không mất mạng. Mỗi cảnh giới chỉ nhận thưởng lần đầu.",
+  "dummy": "Mộc nhân giữ đài",
+  "won": "Đã lĩnh thưởng",
+  "skill": "Tuyệt kỹ",
+  "spent": "Đã dùng trong trận này",
+  "once": "Một lần mỗi trận",
+  "unlock": "Khi ngươi định đạo qua cốt truyện, võ đài sẽ mở.",
+  "ready": "Sẵn sàng",
+  "pet": "Cần linh thú đồng hành",
+  "blood": "Không đủ sinh lực",
+  "mana": "Không đủ thần thức",
+  "seal": "Phong ấn",
+  "venom": "Cổ độc",
+  "hurt": "sát thương",
+  "turn": "lượt",
+  "half": "Dưới nửa sinh lực",
+  "full": "Trên nửa sinh lực",
+  "arts": {
+    "phap_tu": [
+      "Lôi ấn tam tiêu",
+      "Tốn 12 thần thức. Đòn đánh mạnh gấp đôi và xuyên giáp."
+    ],
+    "the_tu": [
+      "Thiết cốt hồi sơn",
+      "Chặn phản công lượt này. Càng trọng thương, lực đánh càng lớn, tối đa gấp ba."
+    ],
+    "kiem_tu": [
+      "Nhất tuyến đoạn giang",
+      "Địch còn hơn nửa sinh lực đánh ×1,2. Từ nửa trở xuống đánh ×3."
+    ],
+    "ma_tu": [
+      "Nhiên huyết",
+      "Đổi 15% sinh lực tối đa lấy đòn ×3 và thêm 5 tâm ma."
+    ],
+    "co_tu": [
+      "Kim tàm thực tủy",
+      "Gieo cổ gây thêm 7% sinh lực tối đa của địch trong ba lượt tấn công, kể cả lượt này."
+    ],
+    "quy_tu": [
+      "Dẫn hồn đăng",
+      "Đánh ×1,4. Hút lại nửa sát thương thực gây ra thành sinh lực."
+    ],
+    "dan_phu_tu": [
+      "Lưỡng nghi hộ phù",
+      "Tốn 8 thần thức. Chặn hai lần phản công kế tiếp kể từ lượt này."
+    ],
+    "ngu_thu_tu": [
+      "Song ảnh đồng tâm",
+      "Cùng linh thú đánh ×1,6, thêm ×0,4 mỗi bậc thân thiết."
+    ]
+  }
+}

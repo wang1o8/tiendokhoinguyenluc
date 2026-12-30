@@ -1,0 +1,15 @@
+.kin{border:1px solid #af975e88;border-radius:10px;padding:clamp(12px,2vw,22px);background:linear-gradient(130deg,#173b38,#101d21);color:#f8e8ce;margin-bottom:16px;line-height:1.65;overflow-wrap:anywhere}
+.kin .kin-tabs,.kin .kin-people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-bottom:10px}
+.kin button{font-size:14px;background:#122725;color:#f7dfab;border:1px solid #c3ab7366;border-radius:6px;min-height:44px;padding:8px;cursor:pointer;line-height:1.5;max-width:100%}
+.kin button[aria-pressed=true],.kin button:enabled:hover{background:#ebcc92;color:#222c29}
+.kin button:disabled{opacity:.66;cursor:default}
+.kin .kin-people button{background:transparent;border:none;border-bottom:2px solid transparent;color:#d5ded7;border-radius:0}
+.kin .kin-people button[aria-pressed=true]{border-color:#ddbc7b;color:#ffdf9c}
+.kin small{display:block;font-size:13px}
+.kin h3{font-size:1.18rem;color:#f4d69d;margin:.6em 0}
+.kin p{margin:.7em 0}
+.kin-row{border-left:2px solid #ceb47a;padding:8px 14px;margin:12px 0;background:#11242499}
+.kin details{border-top:1px solid #dabb7855;margin-top:14px;padding-top:12px}
+.kin summary{cursor:pointer;color:#e8c788}
+.kin-after{padding:14px 0;border-top:1px solid #96723d;text-align:left}
+@media(max-width:480px){.kin .kin-tabs button,.kin .kin-people button{font-size:13px;padding:5px 2px}}
