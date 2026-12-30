@@ -7,3 +7,6 @@ story_pipeline/
 storydlc/
 nhatniem.zip
 .env*
+
+# Local Netlify folder
+.netlify
