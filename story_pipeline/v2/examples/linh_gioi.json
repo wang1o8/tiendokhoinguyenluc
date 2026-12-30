@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "pack_id": "linh_gioi_common_so_do_01",
+  "world": "linh_gioi",
+  "path_id": "common",
+  "source_chapters": "original_so_do_01",
+  "events": [
+    {
+      "id": "linh_gioi_common_so_do_01_muc",
+      "type": "one_off",
+      "title": "Vết mực bên thành",
+      "weight": 6,
+      "text": "Trước cửa Thiên Uyên Thành, người giữ sổ nhúng bút vào chén nước đục, gạch tên một thiếu niên vừa qua cổng. Ngươi nhận ra nét chữ bên cạnh là tên mình, mực còn chưa ráo. Lão đẩy chén nước sang, bảo chỉ một trong hai người được giữ lại tên trên sổ đêm nay.",
+      "trigger": {
+        "min_realm": 7,
+        "max_realm": 9,
+        "once": true,
+        "require_locations": [
+          "linh_gioi"
+        ]
+      },
+      "choices": [
+        {
+          "label": "Lùi ra ngoài đợi phiên gác sau",
+          "on_success": {
+            "log": "Ngươi thuê một chỗ dưới mái hiên. Trong thành, trống canh đã điểm.",
+            "effects": {
+              "linh_thach": -3
+            }
+          }
+        },
+        {
+          "label": "Soi thần thức vào đáy chén",
+          "roll": {
+            "stat": "than_thuc",
+            "dc": 17
+          },
+          "on_success": {
+            "log": "Hai lớp mực tách ra. Lão lặng lẽ sửa sổ, hoàn tiền vào thành.",
+            "effects": {
+              "linh_thach": 6
+            }
+          },
+          "on_crit": {
+            "log": "Dưới đáy chén còn in dấu của viên quản sự. Lão trả cả phần tiền đã thu của thiếu niên.",
+            "effects": {
+              "linh_thach": 12
+            }
+          },
+          "on_fail": {
+            "log": "Mùi mực xộc lên tận óc. Khi ngươi định thần, cửa đã đóng.",
+            "effects": {
+              "spirit": -4
+            }
+          },
+          "on_fumble": {
+            "log": "Một đạo cấm chế bật ngược. Ngươi lảo đảo rời hàng, máu rịn bên tai.",
+            "effects": {
+              "spirit": -7,
+              "hp": -3
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "proposed_items": [],
+  "proposed_flags": []
+}
